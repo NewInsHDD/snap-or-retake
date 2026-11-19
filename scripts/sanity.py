@@ -54,8 +54,9 @@ def one_batch(cfg: dict, n: int) -> tuple[torch.Tensor, torch.Tensor, float]:
 def fresh(cfg: dict, prior: float, x: torch.Tensor, dev: torch.device) -> torch.nn.Module:
     """A new network as train.py builds it: output bias at the training mean, input standardised."""
     model = build_model(cfg, prior=prior)
-    model.in_mean.fill_(float(x.mean()))
-    model.in_std.fill_(float(x.std()))
+    if hasattr(model, "in_mean"):
+        model.in_mean.fill_(float(x.mean()))
+        model.in_std.fill_(float(x.std()))
     return model.to(dev)
 
 
@@ -64,9 +65,13 @@ def train_steps(model, x, y, steps: int, lr: float, amp: bool, dev) -> list[floa
     model.train()
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.0)
     losses = []
+    features = None
+    if hasattr(model, "encode") and not getattr(model, "train_last_block", False):
+        with autocast(dev, amp):
+            features = model.encode(x).detach()
     for _ in range(steps):
         with autocast(dev, amp):
-            logit = model(x)
+            logit = model(x) if features is None else model.head(features).squeeze(1)
         loss = loss_fn(logit, y)
         opt.zero_grad(set_to_none=True)
         loss.backward()

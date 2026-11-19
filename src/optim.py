@@ -21,7 +21,7 @@ def lr_at(step: int, total: int, warmup: float) -> float:
     return 0.5 * (1 + math.cos(math.pi * (step - w) / max(1, total - w)))
 
 
-def param_groups(model: torch.nn.Module, weight_decay: float) -> list[dict]:
+def param_groups(model: torch.nn.Module, weight_decay: float, base_lr: float | None = None) -> list[dict]:
     """Weight decay on the convolution and linear weights only, not on biases and norms (lab 4).
 
     Tensors with more than one dimension are convolution kernels and linear
@@ -29,6 +29,19 @@ def param_groups(model: torch.nn.Module, weight_decay: float) -> list[dict]:
     scales and shifts. Pulling those towards zero would only fight the
     normalisation, so they get no decay.
     """
+    if getattr(model, "train_last_block", False):
+        if base_lr is None:
+            raise ValueError("base_lr is required for last-block fine-tuning")
+        groups = []
+        for encoder in (False, True):
+            for decay in (False, True):
+                params = [p for name, p in model.named_parameters()
+                          if p.requires_grad and name.startswith("encoder.") == encoder
+                          and (p.ndim > 1) == decay]
+                if params:
+                    groups.append({"params": params, "weight_decay": weight_decay if decay else 0.0,
+                                   "lr": base_lr * (model.encoder_lr_scale if encoder else 1.0)})
+        return groups
     decay = [p for p in model.parameters() if p.ndim > 1]
     no_decay = [p for p in model.parameters() if p.ndim <= 1]
     return [{"params": decay, "weight_decay": weight_decay},

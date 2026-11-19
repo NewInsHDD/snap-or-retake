@@ -64,14 +64,22 @@ class SmallCNN(nn.Module):
         return self.head(self.drop(f)).squeeze(1)
 
 
-def build_model(cfg: dict, prior: float = 0.5) -> SmallCNN:
+def build_model(cfg: dict, prior: float = 0.5, pretrained: bool = True) -> nn.Module:
     m = cfg["model"]
+    kind = m.get("type", "smallcnn")
+    if kind in ("resnet18_frozen", "resnet18_lastblock"):
+        from src.pretrained import FrozenResNet18
+        return FrozenResNet18(prior, m["encoder_micro_batch"], pretrained=pretrained,
+                              train_last_block=kind == "resnet18_lastblock",
+                              encoder_lr_scale=m.get("encoder_lr_scale", 0.01))
+    if kind != "smallcnn":
+        raise ValueError(f"unknown model type {kind!r}")
     return SmallCNN(m["widths"], m["stem_stride"], m["stem_kernel"], m["dropout"], prior)
 
 
 def load_checkpoint(path: str | Path) -> tuple[nn.Module, dict]:
     ck = torch.load(path, map_location="cpu", weights_only=False)
     cfg = ck["config"]
-    model = build_model(cfg)
+    model = build_model(cfg, pretrained=False)  # checkpoints are self-contained: never download at inference
     model.load_state_dict(ck["state_dict"])
     return model, cfg

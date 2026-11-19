@@ -20,8 +20,8 @@ table, marked "no", and the next step builds on the last one that did.
 | 0 | reference (course-provided CV results) | Starting baseline | `configs/reference.yaml` | 0.1691 | 0.1840 | 0.2299 | 0.1781 | 0.1940 | yes |
 | 1 | learning rate 2e-3 -> 1e-3; other settings unchanged | Smaller updates could make optimization more stable and improve generalization | `configs/lr1e-3.yaml` | 0.1791 | 0.1890 | 0.2340 | 0.1821 | 0.1993 | no |
 | 2 | image_size 768 -> 1024; other settings unchanged | Preserve fine text and blur detail lost when resizing | `configs/resolution1024.yaml` | 0.1748 | 0.1699 | 0.2164 | 0.1744 | 0.1870 | yes |
-| 3 | | | | | | | | | |
-| 4 | | | | | | | | | |
+| 3 | frozen ImageNet ResNet-18 on step 2 inputs | Transfer pretrained visual features to the small dataset | `configs/resnet18_frozen1024.yaml` | 0.1792 | 0.1790 | 0.1835 | 0.1792 | 0.1804 | yes |
+| 4 | fine-tune ResNet-18 final block on step3 inputs | Adapt high-level pretrained features to OCR usability | `configs/resnet18_lastblock1024.yaml` | 0.1439 | 0.1400 | 0.1547 | 0.1404 | 0.1454 | yes |
 
 **Step 1 result:** Reducing the learning rate did not improve validation: pooled
 RMSE was 0.1993 on 1,794 scoreable photographs, versus the supplied reference's
@@ -62,4 +62,61 @@ separate out-of-fold estimate of their test-time ensemble.
 1e-3) scored **0.22450**; step 2 (1024 px) scored **0.21037**. Keep/reject
 decisions above use out-of-fold RMSE, rather than the public leaderboard.
 
+**Step 3 result (2026-11-19):** Frozen ImageNet ResNet-18 reduced OOF RMSE
+to **0.180420**, versus step 2's 0.187023 (about 3.5% lower). Keep this change;
+the validated chain is reference -> step 2 -> step 3. The main gain is on
+fold 2; the other three folds are slightly worse than step 2.
+
+Keep the 1024 px grayscale input, safe augmentation, fixed folds, seed 42,
+batch size 32, optimizer and 12-epoch schedule. Replace SmallCNN with
+`ResNet18_Weights.IMAGENET1K_V1`, frozen encoder/BatchNorm, mean/max pooling
+and a trainable linear head. Gray is repeated into three channels internally
+and uses the weights' fixed ImageNet normalization. Encoder microbatch 2
+limits GPU memory while the effective training batch remains 32. Last-epoch
+weights were used; no best-epoch selection.
+
+All four checkpoints and validation CSVs were saved before the last W&B
+upload was interrupted (there was an internet issue during training). Scoring and submission generation were recovered
+from those artifacts without retraining. Each checkpoint reproduced sampled
+stored validation predictions; fold coverage, labels and source hashes were
+verified. Training logs show a late validation plateau, with final scores
+within 0.0003 of their best epochs.
+
+Reproduce the full experiment:
+
+```bash
+docker compose run --rm -e TORCH_HOME=/workspace/.cache/torch dev python scripts/sanity.py --config configs/resnet18_frozen1024.yaml --steps 2000
+docker compose run --rm -e TORCH_HOME=/workspace/.cache/torch dev bash -c 'for k in 0 1 2 3; do python -m src.train --fold $k --config configs/resnet18_frozen1024.yaml --out models/resnet18_frozen1024_20261119 || exit; done'
+docker compose run --rm dev python scripts/oof.py models/resnet18_frozen1024_20261119
+docker compose run --rm dev bash -c 'python -m src.predict models/resnet18_frozen1024_20261119/resnet18_frozen_1024_fold?_seed42.pt --out submissions/resnet18_frozen1024_20261119_folds.csv'
+docker compose run --rm dev python scripts/check_submission.py submissions/resnet18_frozen1024_20261119_folds.csv
+```
+
+**Step 3 submission:** `submissions/resnet18_frozen1024_20261119_folds.csv`,
+averaging the four final fold models. All 1,628 rows passed the submission
+checker. Public RMSE **0.20570**, reported by the user on 2026-11-19; no final submission selected.
+The OOF score evaluates held-out fold models, not a separate ensemble score.
+
 **Selected final submission:** not chosen yet.
+
+**Step 4 (2026-11-19):** Final-block fine-tuning, ImageNet IMAGENET1K_V1; same gray1024 inputs, normalization and pooling as step3. Earlier blocks and all BatchNorm statistics frozen; final block LR2e-5, head LR2e-3, encoder microbatch2, batch32, seed42, 12epochs, last epoch kept. Fresh ImageNet initialization as in step3, not additional training on step3 checkpoints. OOF 0.145403 versus step3 0.180420; keep. Full outputs: models/resnet18_lastblock1024_20261119.
+
+**Step 4 submission:**
+`submissions/resnet18_lastblock1024_20261119_folds.csv`, the per-image mean
+of the four final fold models. All 1,628 rows passed the submission checker
+and an independent check of IDs/order, uniqueness and finite values in [0,1].
+The full run and W&B uploads completed normally. Public RMSE **0.16477**,
+reported by the user on 2026-11-19 after manual upload.
+
+Step 4 lowers pooled RMSE by about 19.4% versus step 3 and improves all four
+folds. The validated chain is reference -> step 2 -> step 3 -> step 4.
+Fold 0 shows some late overfitting, but the predetermined last epoch is kept
+for every fold; no best-epoch selection was used.
+
+Reproduce step 4 training with `configs/resnet18_lastblock1024.yaml` and
+`--out models/resnet18_lastblock1024_20261119` for folds 0,1,2,3. Generate the CSV:
+
+```bash
+docker compose run --rm dev bash -c 'python -m src.predict models/resnet18_lastblock1024_20261119/resnet18_lastblock_1024_fold?_seed42.pt --out submissions/resnet18_lastblock1024_20261119_folds.csv'
+docker compose run --rm dev python scripts/check_submission.py submissions/resnet18_lastblock1024_20261119_folds.csv
+```
