@@ -67,10 +67,11 @@ class SmallCNN(nn.Module):
 def build_model(cfg: dict, prior: float = 0.5, pretrained: bool = True) -> nn.Module:
     m = cfg["model"]
     kind = m.get("type", "smallcnn")
-    if kind in ("resnet18_frozen", "resnet18_lastblock"):
+    if kind in ("resnet18_frozen", "resnet18_lastblock", "resnet18_lasttwo"):
         from src.pretrained import FrozenResNet18
         return FrozenResNet18(prior, m["encoder_micro_batch"], pretrained=pretrained,
-                              train_last_block=kind == "resnet18_lastblock",
+                              train_last_block=kind != "resnet18_frozen",
+                              train_stages=2 if kind == "resnet18_lasttwo" else 1,
                               encoder_lr_scale=m.get("encoder_lr_scale", 0.01))
     if kind != "smallcnn":
         raise ValueError(f"unknown model type {kind!r}")

@@ -22,6 +22,7 @@ table, marked "no", and the next step builds on the last one that did.
 | 2 | image_size 768 -> 1024; other settings unchanged | Preserve fine text and blur detail lost when resizing | `configs/resolution1024.yaml` | 0.1748 | 0.1699 | 0.2164 | 0.1744 | 0.1870 | yes |
 | 3 | frozen ImageNet ResNet-18 on step 2 inputs | Transfer pretrained visual features to the small dataset | `configs/resnet18_frozen1024.yaml` | 0.1792 | 0.1790 | 0.1835 | 0.1792 | 0.1804 | yes |
 | 4 | fine-tune ResNet-18 final block on step3 inputs | Adapt high-level pretrained features to OCR usability | `configs/resnet18_lastblock1024.yaml` | 0.1439 | 0.1400 | 0.1547 | 0.1404 | 0.1454 | yes |
+| 5 | fine-tune ResNet-18 last two stages on step4 inputs | Adapt mid-level features as well as the final stage | `configs/resnet18_lasttwo1024.yaml` | 0.1330 | 0.1368 | 0.1497 | 0.1354 | 0.1395 | yes |
 
 **Step 1 result:** Reducing the learning rate did not improve validation: pooled
 RMSE was 0.1993 on 1,794 scoreable photographs, versus the supplied reference's
@@ -55,10 +56,10 @@ docker compose run --rm dev python scripts/check_submission.py submissions/resol
 
 **Current submission:** `submissions/resolution1024_20261118_folds.csv`,
 the per-image mean of the four fold models. Uploaded manually; public RMSE
-**0.21037**, reported on 2026-11-18. The OOF score evaluates individual held-out fold models, not a
+was **0.21037** on 2026-11-18. The OOF score evaluates individual held-out fold models, not a
 separate out-of-fold estimate of their test-time ensemble.
 
-**Public leaderboard results (reported 2026-11-18):** Step 1 (learning rate
+**Public leaderboard results (2026-11-18):** Step 1 (learning rate
 1e-3) scored **0.22450**; step 2 (1024 px) scored **0.21037**. Keep/reject
 decisions above use out-of-fold RMSE, rather than the public leaderboard.
 
@@ -94,7 +95,7 @@ docker compose run --rm dev python scripts/check_submission.py submissions/resne
 
 **Step 3 submission:** `submissions/resnet18_frozen1024_20261119_folds.csv`,
 averaging the four final fold models. All 1,628 rows passed the submission
-checker. Public RMSE **0.20570**, reported by the user on 2026-11-19; no final submission selected.
+checker. Public RMSE was **0.20570** on 2026-11-19; no final submission selected.
 The OOF score evaluates held-out fold models, not a separate ensemble score.
 
 **Selected final submission:** not chosen yet.
@@ -105,8 +106,7 @@ The OOF score evaluates held-out fold models, not a separate ensemble score.
 `submissions/resnet18_lastblock1024_20261119_folds.csv`, the per-image mean
 of the four final fold models. All 1,628 rows passed the submission checker
 and an independent check of IDs/order, uniqueness and finite values in [0,1].
-The full run and W&B uploads completed normally. Public RMSE **0.16477**,
-reported by the user on 2026-11-19 after manual upload.
+The full run and W&B uploads completed normally. Public RMSE was **0.16477** on 2026-11-19 after manual upload.
 
 Step 4 lowers pooled RMSE by about 19.4% versus step 3 and improves all four
 folds. The validated chain is reference -> step 2 -> step 3 -> step 4.
@@ -119,4 +119,22 @@ Reproduce step 4 training with `configs/resnet18_lastblock1024.yaml` and
 ```bash
 docker compose run --rm dev bash -c 'python -m src.predict models/resnet18_lastblock1024_20261119/resnet18_lastblock_1024_fold?_seed42.pt --out submissions/resnet18_lastblock1024_20261119_folds.csv'
 docker compose run --rm dev python scripts/check_submission.py submissions/resnet18_lastblock1024_20261119_folds.csv
+```
+
+**Step 5 (2026-11-20):** Last-two-stage fine-tuning, ImageNet IMAGENET1K_V1; same gray1024 inputs, normalization and pooling as step4. Stem/layer1/layer2 and all BatchNorm statistics frozen; layer3/layer4 LR2e-5, head LR2e-3, encoder microbatch2, batch32, seed42, 12epochs, last epoch kept. Fresh ImageNet initialization as in step4, not additional training on step4 checkpoints. OOF 0.139482 versus step4 0.145403; keep. Full outputs: models/resnet18_lasttwo1024_20261120.
+
+**Step 5 submission:** `submissions/resnet18_lasttwo1024_20261120_folds.csv`,
+averaging the four final fold models. All 1,628 rows passed the submission
+checker and independent ID/order/range/hash checks. All full runs and W&B
+uploads completed normally. Public RMSE was **0.15292** on 2026-11-20 after manual upload.
+
+Step 5 improves all four folds and reduces pooled RMSE by about 4.1% versus
+step 4. The validated chain is reference -> step 2 -> step 3 -> step 4 -> step 5.
+Reproduce training with `configs/resnet18_lasttwo1024.yaml` for folds 0,1,2,3
+and `--out models/resnet18_lasttwo1024_20261120`; keep all other training settings
+unchanged. Generate and check the submission:
+
+```bash
+docker compose run --rm dev bash -c 'python -m src.predict models/resnet18_lasttwo1024_20261120/resnet18_lasttwo_1024_fold?_seed42.pt --out submissions/resnet18_lasttwo1024_20261120_folds.csv'
+docker compose run --rm dev python scripts/check_submission.py submissions/resnet18_lasttwo1024_20261120_folds.csv
 ```
