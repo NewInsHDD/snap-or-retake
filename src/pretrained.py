@@ -18,8 +18,8 @@ class FrozenResNet18(nn.Module):
         backbone = resnet18(weights=ResNet18_Weights.IMAGENET1K_V1 if pretrained else None)
         self.encoder = nn.Sequential(*list(backbone.children())[:-2])
         self.encoder.requires_grad_(False)
-        if train_stages not in (1, 2):
-            raise ValueError("train_stages must be 1 or 2")
+        if train_stages not in (1, 2, 3):
+            raise ValueError("train_stages must be 1, 2 or 3")
         self.train_stages = train_stages
         self.train_last_block = train_last_block
         self.encoder_lr_scale = encoder_lr_scale
