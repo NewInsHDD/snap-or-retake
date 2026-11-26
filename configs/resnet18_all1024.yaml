@@ -1,0 +1,39 @@
+# Full-parameter fine-tuning, retaining fixed BatchNorm running statistics.
+# The reference solution of the Snap or Retake: Document Photo Usability competition:
+# lab 4's network with a setting from lab 4 that works well enough, trained on all the data.
+# Copy this file to try something: python -m src.train --config configs/my_try.yaml
+# Every number that changes the result is here; the command line only picks the fold.
+
+seed: 42
+
+data:
+  raw: data/raw                  # train.csv, train/, test/, sample_submission.csv
+  work: data/work/reference      # resized copies, written by prepare.py
+  cache_size: 1024               # long side of the resized copies
+  image_size: 1024                # the network sees a grey square of this size, page letterboxed
+
+split:
+  column: group_strict           # never split at random: see the README
+  n_folds: 4                     # the 6 strict units of the training set in 4 folds
+
+model:
+  type: resnet18_all
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  encoder_lr_scale: 0.01        # entire encoder lr=2e-5; head remains 2e-3
+  encoder_micro_batch: 2        # encoder chunks; effective training batch stays32
+
+train:
+  epochs: 12
+  batch_size: 32
+  micro_batch_size: 2           # accumulate gradients, one update per 32 photographs
+  lr: 2.0e-3
+  weight_decay: 0.05             # AdamW, on weights only; biases and norms get none
+  warmup: 0.1                    # fraction of the steps with a linearly rising learning rate
+  max_shift: 16                  # augmentation: mirror and shift only, never blur or brightness
+  precision: fp16              # explicit FP16 with gradient scaling; never emulated BF16
+  progress_every: 10
+  amp: true                      # enable the explicit precision selected above
+  num_workers: 2
+
+wandb:
+  project: snap-or-retake        # where train.py logs; WANDB_MODE in .env turns it offline or off

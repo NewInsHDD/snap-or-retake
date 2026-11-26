@@ -24,6 +24,7 @@ table, marked "no", and the next step builds on the last one that did.
 | 4 | fine-tune ResNet-18 final block on step3 inputs | Adapt high-level pretrained features to OCR usability | `configs/resnet18_lastblock1024.yaml` | 0.1439 | 0.1400 | 0.1547 | 0.1404 | 0.1454 | yes |
 | 5 | fine-tune ResNet-18 last two stages on step4 inputs | Adapt mid-level features as well as the final stage | `configs/resnet18_lasttwo1024.yaml` | 0.1330 | 0.1368 | 0.1497 | 0.1354 | 0.1395 | yes |
 | 6 | fine-tune ResNet-18 last three stages on step5 inputs | Adapt earlier text/blur features while keeping stem and layer1 fixed | `configs/resnet18_lastthree1024.yaml` | 0.1226 | 0.1327 | 0.1466 | 0.1351 | 0.1357 | yes |
+| 7 | fine-tune the entire ResNet-18 encoder on step6 inputs; FP16 | Adapt stem and layer1 features as well as the later stages | `configs/resnet18_all1024.yaml` | 0.1300 | 0.1368 | 0.1402 | 0.1388 | 0.1370 | no |
 
 **Step 1 result:** Reducing the learning rate did not improve validation: pooled
 RMSE was 0.1993 on 1,794 scoreable photographs, versus the supplied reference's
@@ -158,3 +159,18 @@ and `--out models/resnet18_lastthree1024_20261124`. Generate and check the CSV:
 docker compose run --rm dev bash -c 'python -m src.predict models/resnet18_lastthree1024_20261124/resnet18_lastthree_1024_fold?_seed42.pt --out submissions/resnet18_lastthree1024_20261124_folds.csv'
 docker compose run --rm dev python scripts/check_submission.py submissions/resnet18_lastthree1024_20261124_folds.csv
 ```
+
+
+**Step 7 result (2026-11-26):** Full encoder fine-tuning, including stem and
+layer1, completed all four folds for 12 epochs. BatchNorm
+running statistics stayed fixed; grayscale 1024, seed 42, effective batch 32,
+microbatch 2, head LR 2e-3 and encoder LR 2e-5 were retained. Training,
+validation and prediction used explicit FP16 with gradient scaling during
+training; all 48 epoch logs show zero skipped optimizer updates. The last
+epoch was kept for every fold.
+
+Pooled OOF RMSE was **0.137020** on 1,794 scoreable images, versus step 6's
+0.135669. Fold 2 improved, while folds 0, 1 and 3 worsened. Do not keep this
+change; the next experiment builds on step 6. Scores were independently recomputed from the downloaded validation CSVs, with fold assignments, labels and image coverage verified.
+
+The four-model submission `submissions/resnet18_all1024_fp16_20261126_folds.csv` passed the submission checker on all 1,628 rows. No public leaderboard score is recorded for this experiment.

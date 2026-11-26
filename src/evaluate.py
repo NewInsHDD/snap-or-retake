@@ -10,13 +10,13 @@ from src.loss import to_prediction
 
 
 @torch.no_grad()
-def predict(model: nn.Module, loader, amp: bool = True) -> np.ndarray:
+def predict(model: nn.Module, loader, amp: bool = True, precision: str | None = None) -> np.ndarray:
     """Usability in [0, 1] for every photograph of the loader, in order."""
     dev = device()
     model.to(dev).eval()
     out = []
     for x, _ in loader:
-        with autocast(dev, amp):
+        with autocast(dev, amp, precision):
             out.append(to_prediction(model(x.to(dev, non_blocking=True))).cpu())
     return torch.cat(out).numpy()
 

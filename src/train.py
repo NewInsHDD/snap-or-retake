@@ -137,35 +137,70 @@ def main() -> None:
     total = t["epochs"] * len(train_dl)
     sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: lr_at(s, total, t["warmup"]))
 
+    precision = t.get("precision")
+    if precision == "fp16" and (dev.type != "cuda" or not t.get("micro_batch_size") or not t["amp"]):
+        raise ValueError("FP16 training requires CUDA, amp=true and micro_batch_size")
+    scaler = torch.amp.GradScaler("cuda") if precision == "fp16" else None
+    print(f"{name}: precision={precision or 'native BF16 when supported, otherwise FP32'}, "
+          f"effective batch={t['batch_size']}, microbatch={t.get('micro_batch_size', t['batch_size'])}", flush=True)
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
     log = []
     for epoch in range(1, t["epochs"] + 1):
-        model.train()                               # BatchNorm uses batch statistics
-        start, losses = time.time(), []
-        for x, y in train_dl:
-            x, y = x.to(dev, non_blocking=True), y.to(dev, non_blocking=True)
-            # The forward pass in bfloat16 where the GPU supports it (faster,
-            # half the memory); the loss in full precision.
-            with autocast(dev, t["amp"]):
-                logit = model(x)
-            # MSE on the sigmoid of the logit (src/loss.py): the prediction
-            # stays in [0, 1] like the label, the loss is the square of the metric.
-            loss = loss_fn(logit, y)
-            opt.zero_grad(set_to_none=True)
-            loss.backward()
+        model.train()                               # Pretrained encoder keeps BatchNorm statistics fixed
+        start, losses = time.perf_counter(), []
+        skipped_updates = 0
+        for batch_index, (x, y) in enumerate(train_dl, 1):
+            if "micro_batch_size" in t:
+                # Accumulate weighted mean losses; one optimiser/scheduler step
+                # still corresponds to the original effective batch of 32.
+                from src.accumulation import backward_batch
+                opt.zero_grad(set_to_none=True)
+                batch_loss = backward_batch(model, x, y, dev, t["amp"], t["micro_batch_size"],
+                                            scaler=scaler, precision=precision)
+            else:
+                # Preserve the existing execution path for earlier experiments.
+                x, y = x.to(dev, non_blocking=True), y.to(dev, non_blocking=True)
+                with autocast(dev, t["amp"]):
+                    logit = model(x)
+                loss = loss_fn(logit, y)
+                opt.zero_grad(set_to_none=True)
+                loss.backward()
+                batch_loss = loss.item()
             # Clipping the gradient norm at 1 stops a single bad batch from
             # making a huge step; in a normal step it does nothing.
+            if scaler is not None:
+                scaler.unscale_(opt)
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
-            opt.step()
-            sched.step()
-            losses.append(loss.item())
+            skipped = False
+            if scaler is not None:
+                old_scale = scaler.get_scale()
+                scaler.step(opt)
+                scaler.update()
+                skipped = scaler.get_scale() < old_scale
+                skipped_updates += int(skipped)
+            else:
+                opt.step()
+            if not skipped:
+                sched.step()
+            if not math.isfinite(batch_loss):
+                raise FloatingPointError("Non-finite training loss")
+            losses.append(batch_loss)
+            every = t.get("progress_every", 0)
+            if every and (batch_index == 1 or batch_index % every == 0 or batch_index == len(train_dl)):
+                print(f"{name}: epoch {epoch}/{t['epochs']}, batch {batch_index}/{len(train_dl)}, "
+                      f"elapsed {time.perf_counter()-start:.1f}s, skipped updates {skipped_updates}", flush=True)
         # train_rmse is measured on augmented photographs while the weights were
         # still changing, so it is only a rough guide; val_rmse (fold runs) is
         # computed after the epoch on every photograph of the held-out fold.
         row = {"epoch": epoch, "train_rmse": math.sqrt(np.mean(losses)),
-               "seconds": round(time.time() - start)}
+               "seconds": round(time.perf_counter() - start)}
         if val_dl is not None:
-            row["val_rmse"] = rmse(va[TARGET], predict(model, val_dl, t["amp"]))
+            row["val_rmse"] = rmse(va[TARGET], predict(model, val_dl, t["amp"], precision))
+        if scaler is not None:
+            row.update(skipped_updates=skipped_updates, loss_scale=scaler.get_scale())
         log.append(row)
+        pd.DataFrame(log).to_csv(out / f"{name}_log.csv", index=False)
         tracking.log({**row, "lr": sched.get_last_lr()[0]})
         print("  " + "  ".join(f"{k} {v:.4f}" if isinstance(v, float) else f"{k} {v}"
                                for k, v in row.items()), flush=True)
@@ -180,12 +215,13 @@ def main() -> None:
     torch.save({"config": cfg, "state_dict": model.state_dict(), "fold": a.fold},
                out / f"{name}.pt")
     pd.DataFrame(log).to_csv(out / f"{name}_log.csv", index=False)
-    summary = {}
+    summary = {"precision": precision or "automatic_native",
+               "skipped_updates_total": int(sum(r.get("skipped_updates", 0) for r in log))}
     if val_dl is not None:
         # One row per validation photograph: label, prediction and the columns
         # you need for error analysis. Pool the four folds' files for the
         # out-of-fold RMSE in EXPERIMENTS.md.
-        p = predict(model, val_dl, t["amp"])
+        p = predict(model, val_dl, t["amp"], precision)
         res = va[["image_id", TARGET, "eval_ok", "family"]].assign(pred=p)
         res.to_csv(out / f"{name}_val.csv", index=False)
         # The reported score leaves out the 47 photographs with eval_ok = 0,
@@ -193,7 +229,7 @@ def main() -> None:
         # lab 3). The per-epoch val_rmse above counts them all, so the two
         # differ slightly.
         ok = res["eval_ok"] == 1
-        summary = {"val_rmse_eval_ok": rmse(res.loc[ok, TARGET], res.loc[ok, "pred"]), "n_eval_ok": int(ok.sum())}
+        summary.update({"val_rmse_eval_ok": rmse(res.loc[ok, TARGET], res.loc[ok, "pred"]), "n_eval_ok": int(ok.sum())})
         print(f"{name}: validation RMSE {summary['val_rmse_eval_ok']:.4f} "
               f"on {summary['n_eval_ok']} photographs (eval_ok)")
     tracking.finish(summary)

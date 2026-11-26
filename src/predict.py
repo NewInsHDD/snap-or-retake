@@ -39,7 +39,7 @@ def main() -> None:
                              f"run python -m src.prepare first")
         dl = DataLoader(Photos(paths, size=cfg["data"]["image_size"]),
                         batch_size=a.batch_size, num_workers=a.workers)
-        preds.append(predict(model, dl, cfg["train"]["amp"]))
+        preds.append(predict(model, dl, cfg["train"]["amp"], cfg["train"].get("precision")))
         print(f"{ck}: mean {preds[-1].mean():.4f}, sd {preds[-1].std():.4f}")
 
     sub[TARGET] = np.clip(np.mean(preds, axis=0), 0, 1).round(5)
