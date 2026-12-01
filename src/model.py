@@ -67,6 +67,16 @@ class SmallCNN(nn.Module):
 def build_model(cfg: dict, prior: float = 0.5, pretrained: bool = True) -> nn.Module:
     m = cfg["model"]
     kind = m.get("type", "smallcnn")
+    if kind == "efficientnet_b0_tail":
+        from src.efficientnet import EfficientNetB0Regressor
+        return EfficientNetB0Regressor(prior, m["encoder_micro_batch"], pretrained=pretrained,
+                                       encoder_lr_scale=m.get("encoder_lr_scale", 0.01),
+                                       train_from=m.get("train_from", 2))
+    if kind == "convnext_tiny_tail":
+        from src.convnext import ConvNeXtTinyRegressor
+        return ConvNeXtTinyRegressor(prior, m["encoder_micro_batch"], pretrained=pretrained,
+                                    encoder_lr_scale=m.get("encoder_lr_scale", 0.01),
+                                    train_from=m.get("train_from", 2))
     if kind in ("resnet18_frozen", "resnet18_lastblock", "resnet18_lasttwo", "resnet18_lastthree", "resnet18_all"):
         from src.pretrained import FrozenResNet18
         return FrozenResNet18(prior, m["encoder_micro_batch"], pretrained=pretrained,
