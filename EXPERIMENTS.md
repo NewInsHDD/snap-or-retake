@@ -1,4 +1,4 @@
-﻿# Experiment log
+# Experiment log
 
 It is already at the root of your repository; fill it in as you go.
 
@@ -29,6 +29,12 @@ table, marked "no", and the next step builds on the last one that did.
 | 9 | fixed 50/50 per-image average of step6 ResNet and step8 EfficientNet | Combine complementary errors without fitting blend weights | `scripts/blend_submissions.py` | 0.1179 | 0.1311 | 0.1353 | 0.1217 | 0.1268 | yes |
 | 10 | ConvNeXt-Tiny with early stages frozen; FP16 | Test a different pretrained backbone while retaining the input and training recipe | `configs/convnext_tiny_tail1024.yaml` | 0.1315 | 0.1278 | 0.1323 | 0.1205 | 0.1277 | no (ensemble retained) |
 | 11 | equal-thirds ResNet / EfficientNet / ConvNeXt ensemble | Add complementary ConvNeXt predictions using fixed weights | `scripts/blend_submissions.py` | 0.1170 | 0.1258 | 0.1288 | 0.1155 | 0.1218 | yes (OOF) |
+| 12 | ConvNeXt encoder LR 2e-5 -> 1e-5; head LR unchanged | Smaller pretrained-weight updates might reduce late overfitting | `configs/convnext_tiny_tail1024_enc1e-5.yaml` | 0.1326 | 0.1300 | 0.1405 | 0.1275 | 0.1329 | no |
+| 13 | ConvNeXt cache/input resolution 1024 -> 1536 | Preserve finer text and blur detail from the original photos | `configs/convnext_tiny_tail1536.yaml` | 0.1225 | 0.1262 | 0.1309 | 0.1212 | 0.1253 | no (training cost) |
+| 14 | enable native ConvNeXt stochastic depth in trainable stages | Regularize the pretrained features without larger inputs or extra epochs | `convnext_tiny_tail1024_sd.yaml` (notebook source) | 0.1313 | 0.1270 | 0.1313 | 0.1233 | 0.1281 | no |
+| 15 | ConvNeXt whole-page 512px view plus four 512px tiles from each 1024px image | Combine page context with local text features to address sparse-page failures | `convnext_tiny_localviews1024.yaml` (notebook source) | 0.1400 | 0.1414 | 0.1362 | 0.1235 | 0.1342 | no |
+| 16 | ResNet-50 ImageNet V2; freeze stem/layer1 and fine-tune layer2/3/4 | Test a stronger pretrained ResNet with the same whole-page input and fine-tuning strategy | `resnet50_lastthree1024.yaml` (notebook source) | 0.1258 | 0.1418 | 0.1436 | 0.1324 | 0.1362 | no (standalone) |
+| 17 | Add 10% Extra Trees on local stroke features to step 11 | Test whether local contrast, sharpness and stroke coverage help on sparse pages | fixed CPU diagnostic | 0.1166 | 0.1251 | 0.1304 | 0.1165 | 0.1223 | no |
 
 **Step 1 result:** Reducing the learning rate did not improve validation: pooled RMSE was 0.1993 on 1,794 scoreable photographs, versus the supplied reference's 0.1940. All four folds scored worse than the reference. Do not keep this change; the next experiment should build on the reference learning rate of 2e-3.
 
@@ -173,3 +179,98 @@ docker compose run --rm dev python scripts/check_submission.py submissions/resne
 docker compose run --rm dev python scripts/blend_submissions.py submissions/resnet18_lastthree1024_20261124_folds.csv submissions/efficientnet_b0_tail1024_fp16_20261127_folds.csv submissions/convnext_tiny_tail1024_fp16_20261127_folds.csv --out submissions/resnet_efficientnet_convnext_equal_20261127.csv
 docker compose run --rm dev python scripts/check_submission.py submissions/resnet_efficientnet_convnext_equal_20261127.csv
 ```
+
+
+**Step 12 result (2026-12-01):** Halved only ConvNeXt's encoder learning rate
+from 2e-5 to 1e-5 (`encoder_lr_scale: 0.005`); head LR remained 2e-3.
+All other model, input, fold, seed, FP16, batch and 12-epoch/last-checkpoint
+settings matched step 10. All four folds completed with zero skipped updates.
+Independently recomputed OOF RMSE worsened from **0.127716 to 0.132926**, with
+all four folds worse. Replacing only the ConvNeXt component in the unchanged
+equal-thirds ensemble also worsened OOF from **0.121766 to 0.122754**.
+Do not keep this LR change; retain the original ConvNeXt and step 11 ensemble.
+All 1,628 standalone submission rows passed ID/order/range checks; no public
+score is recorded for this candidate.
+
+Reproduce with the step 10 commands using
+`configs/convnext_tiny_tail1024_enc1e-5.yaml` and output folder
+`models/convnext_tiny_tail1024_enc1e-5_fp16_20261201`. The model type and
+checkpoint filename pattern stay `convnext_tiny_tail_1024_fold?_seed42.pt`.
+
+
+**Step 13 result (2026-12-01):** Increased only the ConvNeXt input/cache
+resolution from 1024 to 1536, rebuilding the cache from raw images and using
+the original encoder LR 2e-5. All other step 10 settings remained unchanged;
+all four folds completed 12 epochs with zero skipped updates. Verified OOF
+RMSE improved from **0.127716 to 0.125273** (about 1.9%). Folds 0, 1 and 2
+improved, while fold 3 worsened. Replacing only ConvNeXt in the fixed
+equal-thirds ensemble improved OOF from **0.121766 to 0.121155** (about 0.5%).
+
+Summed training-loop time across all four folds increased from 5,315 to
+11,232 seconds (**2.11x**); these figures exclude preparation, validation,
+prediction and concurrent scheduling. The small ensemble gain does not
+justify the additional training cost for later experiments. Retain the
+1024px model and ensemble as the working baseline; preserve the 1536px
+artifacts as a completed result. Future training stays at 1024px unless a
+larger resolution is explicitly chosen. No public score is recorded.
+
+Reproduce this historical test with the step 10 commands using
+`configs/convnext_tiny_tail1536.yaml`, output folder
+`models/convnext_tiny_tail1536_fp16_20261201`, and checkpoint pattern
+`convnext_tiny_tail_1536_fold?_seed42.pt`. Run preparation with this config to
+build the separate 1536px cache; do not upsample the old 1024px cache.
+
+
+**Step 14 result (2026-12-01):** Enabled ConvNeXt's native stochastic depth
+only in trainable stages (maximum probability 0.1); frozen stages and
+validation/test inference remained deterministic. All other step 10 settings
+were retained, including 1024px input, encoder LR 2e-5, head LR 2e-3,
+FP16 and 12 epochs with the last checkpoint. The executed notebook confirms
+all four folds completed and zero optimizer updates were skipped.
+
+Notebook-reported pooled OOF RMSE was **0.1281**, slightly worse than the
+original ConvNeXt's 0.127716. Folds 0, 1 and 2 improved slightly, while fold 3
+worsened. Do not adopt this regularizer; retain the original 1024px model and
+step 11 ensemble. Scores are transcribed at the four-decimal precision printed
+in the notebook. The results ZIP, trained checkpoints and per-image prediction
+files were not retained locally, so independent CSV rescoring and ensemble
+replacement checks are unavailable. The notebook reports a successful
+1,628-row submission check; no public score is recorded.
+
+
+**Step 15 result (2026-12-02):** A shared ConvNeXt encoder processed one
+512px whole-page view and four fixed 512px tiles from the existing 1024px
+letterbox. A single head combined the global descriptor and mean/max local
+descriptors; the loss remained at photograph level. Other step 10 settings
+were retained, including the fixed four folds, original learning rates,
+FP16, 12 epochs and the last checkpoint. All four runs completed with zero
+skipped optimizer updates.
+
+Pooled OOF RMSE was **0.134197**, versus **0.127716** for the original
+ConvNeXt; all four folds scored worse. Replacing only ConvNeXt in the fixed
+equal-thirds ensemble also worsened OOF RMSE, from **0.121766 to 0.123824**.
+Do not keep this representation; retain the original 1024px model and step 11
+ensemble. No public score is recorded.
+
+
+**Step 16 result (2026-12-02):** ResNet-50 with ImageNet V2 weights completed
+all four fixed folds and 12 epochs, retaining the last checkpoint. The whole
+1024px grayscale page, mean/max pooling, original learning rates and stage
+freezing strategy were retained. FP16 with gradient accumulation followed the
+recent execution setup; the earlier ResNet-18 run used automatic native BF16.
+All 48 epoch records show zero skipped optimizer updates.
+
+Notebook-reported pooled OOF RMSE was **0.1362**, slightly worse than
+ResNet-18's **0.135669**. Folds 2 and 3 improved, while folds 0 and 1 worsened.
+Keep the existing selection. Scores are transcribed at the four-decimal
+precision printed in the executed notebook; raw prediction files are not yet
+available locally, so independent CSV rescoring and the fixed ensemble
+replacement comparison remain pending. The notebook reports a successful
+1,628-row submission check and completed results export. No public score is
+recorded.
+
+**Step 17 result (2026-12-02):** Fit Extra Trees on image-only local stroke
+features using the same four strict folds. Standalone OOF RMSE was **0.16435**.
+The fixed blend of 90% step 11 and 10% Extra Trees scored **0.12233**, versus
+**0.12177** for step 11. Sparse-page RMSE rose from **0.14670 to 0.14863**.
+The CPU check took about four minutes including feature extraction.
