@@ -1,0 +1,13 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+type: test_time_augmentation
+model_config: configs/experiments/32_convnext1024_full/config.yaml
+input_views:
+- original
+- horizontal_flip_after_preprocessing
+activation: sigmoid_float32
+view_average: arithmetic_mean_of_probabilities_float64
+fold_average: arithmetic_mean_of_four_fold_probabilities
+precision: fp16
+inference_batch_size: 2
+encoder_micro_batch: 2

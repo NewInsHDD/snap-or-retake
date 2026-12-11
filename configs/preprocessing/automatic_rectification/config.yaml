@@ -1,0 +1,50 @@
+type: automatic_document_rectification
+model:
+  variant: sam2.1_hiera_small
+  config: configs/sam2.1/sam2.1_hiera_s.yaml
+  weights: weights/sam2.1_hiera_small.pt
+  sha256: 6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38
+  source_commit: 2b90b9f5ceec907a1c18123530e92e794ad901a4
+  frozen: true
+mask_generator:
+  points_per_side: 12
+  points_per_batch: 16
+  pred_iou_thresh: 0.8
+  stability_score_thresh: 0.95
+  crop_n_layers: 0
+  min_mask_region_area: 0
+mask_selection:
+  min_area_fraction: 0.04
+  max_area_fraction: 0.985
+  quad_approx_epsilon_fractions:
+  - 0.005
+  - 0.01
+  - 0.02
+  - 0.03
+  - 0.05
+  - 0.08
+  - 0.12
+  quad_fallback: minimum_area_rotated_rectangle
+  ranking: sqrt(area)*min(solidity,1)**2*mask_quad_iou*(0.7+0.3*centrality)*(0.8+0.2*brightness)*(0.5+0.5*quality)
+geometry:
+  min_page_area_fraction: 0.04
+  min_edge_fraction_of_short_side: 0.025
+  normalized_corner_bounds:
+  - -0.5
+  - 1.5
+  corner_angle_degrees:
+  - 10
+  - 170
+  max_local_anisotropy: 20
+  max_projective_area_scale_ratio: 60
+  orientation: long_axis_portrait_without_OCR
+output:
+  width: 1024
+  height: 1448
+  margin_fraction: 0.02
+  sampling: bilinear_from_original_full_JPEG
+  border_value: 128
+fallback: same_image_original_aspect_preserving_letterbox
+human_per_image_overrides: false
+OCR: false
+enhancement: false

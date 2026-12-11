@@ -1,0 +1,30 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+data:
+  raw: data/raw
+  work: data/work/convnext_stochastic_depth
+  cache_size: 1024
+  image_size: 1024
+split:
+  column: group_strict
+  n_folds: 4
+model:
+  type: convnext_tiny_tail
+  stochastic_depth_training: true
+  train_from: 2
+  weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+  encoder_lr_scale: 0.01
+  encoder_micro_batch: 2
+train:
+  epochs: 12
+  batch_size: 32
+  micro_batch_size: 2
+  lr: 0.002
+  weight_decay: 0.05
+  warmup: 0.1
+  max_shift: 16
+  precision: fp16
+  progress_every: 10
+  amp: true
+  num_workers: 2

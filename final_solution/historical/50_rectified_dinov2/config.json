@@ -1,0 +1,94 @@
+{
+  "experiment": 99,
+  "seed": 42,
+  "model": {
+    "name": "dinov2_vitb14",
+    "weights": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261209_plan99_dinov2b14_rectified/weights/dinov2_vitb14_pretrain.pth",
+    "source_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "num_register_tokens": 0,
+    "all_backbone_trainable": true,
+    "pooling": [
+      "spatial_patch_mean",
+      "spatial_patch_max"
+    ],
+    "head": "Linear(1536,1) logits; sigmoid for predictions",
+    "head_weight_initial_std": 0.001,
+    "head_bias": "logit of outer-fold training target mean",
+    "drop_path_rate": 0.1,
+    "drop_path_schedule": "official linear0..0.1 across12blocks",
+    "gradient_checkpointing": true,
+    "attention": "official torch scaled_dot_product_attention; xFormers disabled"
+  },
+  "data": {
+    "raw": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/data/raw",
+    "cache": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261209_plan99_dinov2b14_rectified/cache",
+    "shape": [
+      1092,
+      770
+    ],
+    "page_shape": [
+      1089,
+      770
+    ],
+    "pad_top": 1,
+    "pad_bottom": 2,
+    "source": "Plan92 original automatic SAM2 full1024x1448 rectified/fallback PNGs",
+    "source_root": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261209_plan92_rectification_benchmark/gallery/all_images",
+    "sam_configuration": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261209_plan92_rectification_benchmark/full_corpus/configuration.json",
+    "gray": true,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "no_manual_overrides": true,
+    "all_labeled_photographs": true
+  },
+  "train": {
+    "epochs": 12,
+    "effective_batch": 32,
+    "microbatch": 32,
+    "precision": "bf16",
+    "loss": "BCEWithLogitsLoss continuous targets, reduction mean over effective batch",
+    "optimizer": "AdamW",
+    "head_lr": 0.001,
+    "last_block_lr": 0.0001,
+    "llrd": 0.75,
+    "weight_decay": 0.05,
+    "no_decay": "bias parameters and parameters owned by LayerNorm modules",
+    "warmup": 0.1,
+    "gradient_clip": 1.0,
+    "max_shift": 16,
+    "horizontal_flip": 0.5,
+    "train_rmse_epochs": [
+      6,
+      12
+    ],
+    "num_workers": 2,
+    "drop_last": true,
+    "early_stopping": false,
+    "microbatch_selection_policy": "preflight maximum safe integer <=32 with>=2GiB GPU memory headroom"
+  },
+  "folds": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "split": "Original group_strict on full1841 rows before eval_ok metric filtering",
+  "report": {
+    "scored_n": 1794,
+    "fixed_ensemble_weights": [
+      0.2,
+      0.5
+    ],
+    "hard100": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261208_plan66_distribution_experts/inputs/fixed_hardest100.csv"
+  },
+  "inspiration": "Discussion with another student, as described by the user. Implementation independently written here; no student code, weights or predictions received.",
+  "network_during_training_or_inference": false
+}

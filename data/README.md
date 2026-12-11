@@ -1,17 +1,17 @@
-# data
+# Dataset and work directories
 
-Nothing in here is tracked by git. The directory layout is, so that everyone's
-paths match. You download the files of `raw/` yourself (`../README.md`,
-"The data"):
+Obtain the released course files separately; no photographs or per-image predictions belong in Git. From the repository root:
 
-```
-raw/train.csv                   the labels and the grouping columns    } the training dataset
-raw/train/                      1841 training photographs (.jpg)       } released earlier
-raw/test/                       1628 test photographs                  } the competition's
-raw/sample_submission.csv       the image_id of every test photograph  } Data tab
-work/reference/                 resized copies, written by python -m src.prepare
+```text
+data/raw/train.csv                   original labels and training metadata (1,841 rows)
+data/raw/train/<image_id>.jpg        training photographs
+data/raw/sample_submission.csv       test image IDs and required output order (1,628 rows)
+data/raw/test/<image_id>.jpg         test photographs
+data/work/<new_run>/                fresh generated caches, predictions and verification
 ```
 
-Treat `raw/` as read only. If a script needs a different form of the data it
-writes it to `work/`, so that deleting `work/` and regenerating it is always
-safe.
+Inference requires only the test photographs and sample CSV. Training also needs the full training CSV/images. Pass another raw-data directory using `--raw` when necessary. Treat the raw files as read-only; the final launcher generates its own image-derived caches inside its explicit `--work` directory. No original historical cache or prediction table is an inference input.
+
+The original model archive belongs outside Git; extract it under `models/final/` using the command in [README.md](../README.md#final-solution-setup-and-prediction). All original checkpoints and private research archives must be preserved. In particular, existing `data/work` contains research notes and recovery archives, so deleting the entire directory is unsafe. Clear only a deliberately selected disposable output directory when appropriate.
+
+See [the reproduction guide](../docs/REPRODUCING.md) for supported final commands.

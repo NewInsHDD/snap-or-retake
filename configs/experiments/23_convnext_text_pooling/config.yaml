@@ -1,0 +1,51 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+data:
+  raw: data/raw
+  work: data/work/convnext_text_pooling
+  cache_size: 1024
+  image_size: 1024
+split:
+  column: group_strict
+  n_folds: 4
+model:
+  type: convnext_tiny_textaware
+  train_from: 2
+  weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+  encoder_lr_scale: 0.01
+  encoder_micro_batch: 2
+train:
+  epochs: 12
+  batch_size: 32
+  micro_batch_size: 2
+  lr: 0.002
+  weight_decay: 0.05
+  warmup: 0.1
+  max_shift: 16
+  precision: fp16
+  progress_every: 10
+  amp: true
+  num_workers: 2
+execution:
+  torch: 2.11.0+cu130
+  torchvision: 0.26.0+cu130
+  python: 3.13.16
+  gpus:
+  - Tesla T4
+  - Tesla T4
+  source_sha256: 2cc1e05e04393fb7421695ef3d0dee3dce7de4c3a0ffafc32549c954ac9cbcc4
+  batchnorm_running_statistics: fixed
+  effective_batch_size: 32
+  gradient_micro_batch_size: 2
+  precision: fp16
+  gradient_scaler: true
+  bf16_enabled: false
+  compute_capability:
+  - 7
+  - 5
+evaluation:
+  split_column: group_strict
+  n_folds: 4
+  filter: eval_ok == 1
+  checkpoint: last_epoch_12

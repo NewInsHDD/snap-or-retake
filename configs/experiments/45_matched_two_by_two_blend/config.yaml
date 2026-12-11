@@ -1,0 +1,19 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+type: probability_ensemble
+members:
+- config: configs/experiments/41_tiny_labelled_only/config.yaml
+  weight: 0.25
+- config: configs/experiments/42_small_labelled_only/config.yaml
+  weight: 0.25
+- config: configs/experiments/43_tiny_pseudo_labelled/config.yaml
+  weight: 0.25
+- config: configs/experiments/44_small_pseudo_labelled/config.yaml
+  weight: 0.25
+join: image_id
+fold_prediction: mean_of_four_fold_probability_predictions
+evaluation:
+  split_column: group_strict
+  filter: eval_ok == 1
+  pooled_metric: sqrt(mean((prediction-usability)**2))
+unlabeled_pool: competition_test_images_for_pseudo_labelled_members; outer_validation_images_not_added

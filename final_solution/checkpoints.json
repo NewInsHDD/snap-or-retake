@@ -1,0 +1,133 @@
+{
+  "files": [
+    {
+      "path": "mobile/mobile1536_fold0_seed42.pt",
+      "bytes": 12106498,
+      "sha256": "d2990f1f58fca00588fbc9fe059f2a9e984296dbad3b39bbaf74b720e997d89a",
+      "original_filename": "mobile1536_fold0_seed42.pt"
+    },
+    {
+      "path": "mobile/mobile1536_fold1_seed42.pt",
+      "bytes": 12106498,
+      "sha256": "f2e95fdb8c4aec67768470c68acf57100c64b84221a7f4ad10e0a3e7fb5bcf02",
+      "original_filename": "mobile1536_fold1_seed42.pt"
+    },
+    {
+      "path": "mobile/mobile1536_fold2_seed42.pt",
+      "bytes": 12106498,
+      "sha256": "aed9f5dc6031c17a1ad71ae736fed18a22fa5c81f28a06d4eaf648970e7a198f",
+      "original_filename": "mobile1536_fold2_seed42.pt"
+    },
+    {
+      "path": "mobile/mobile1536_fold3_seed42.pt",
+      "bytes": 12106498,
+      "sha256": "07f33f786d44fcb64af5b2b411351fc2b7b4855cce35371fac5351576240cc8e",
+      "original_filename": "mobile1536_fold3_seed42.pt"
+    },
+    {
+      "path": "convnext1536/convnext1536_fold0_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "94428d145d7b71ef1dd2946ce20ef3b1ad3e13f4da5198a916aa484cf7217725",
+      "original_filename": "convnext1536_fold0_seed42.pt"
+    },
+    {
+      "path": "convnext1536/convnext1536_fold1_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "404462292fb7cedee66ce9cad3ff5f7154a02e876a8cb60130c41ebbd95554fc",
+      "original_filename": "convnext1536_fold1_seed42.pt"
+    },
+    {
+      "path": "convnext1536/convnext1536_fold2_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "b30a612a8b4a195e8807eb2980830ba0db6e8ddbe19cd7ab2363b40b5088a5d8",
+      "original_filename": "convnext1536_fold2_seed42.pt"
+    },
+    {
+      "path": "convnext1536/convnext1536_fold3_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "176bcfc86347e7d3cf4cf5c8c2040f4b3087708165a598c8138d4eeb87619b8b",
+      "original_filename": "convnext1536_fold3_seed42.pt"
+    },
+    {
+      "path": "convnext1024/convnext1024_fold0_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "828b1de13e63ee6f563d7b7ccb987c4a07230f96e03a44f6ecb5681b2f0608db",
+      "original_filename": "convnext1024_fold0_seed42.pt"
+    },
+    {
+      "path": "convnext1024/convnext1024_fold1_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "0548d8f0a5d04c7a2dd203183d6ff9ae4a69d9976b8dc68011467d99d1b3285f",
+      "original_filename": "convnext1024_fold1_seed42.pt"
+    },
+    {
+      "path": "convnext1024/convnext1024_fold2_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "e0b1a83df990ca4ab1497dcf0559b8c954264be1ce7262f7958c0c449b9e69b2",
+      "original_filename": "convnext1024_fold2_seed42.pt"
+    },
+    {
+      "path": "convnext1024/convnext1024_fold3_seed42.pt",
+      "bytes": 111361402,
+      "sha256": "935cd5db13949ff0b8b3a43c9e85406b5c1ac725e72a708ab9919b40561273f6",
+      "original_filename": "convnext1024_fold3_seed42.pt"
+    },
+    {
+      "path": "dino/dinov2b14_fold0_epoch12.pt",
+      "bytes": 346403836,
+      "sha256": "f3d39ae1d969dc9a5315467b72fb99758b61e6d881038593cce3b44c41fbaff3",
+      "original_filename": "dinov2b14_fold0_epoch12.pt"
+    },
+    {
+      "path": "dino/dinov2b14_fold1_epoch12.pt",
+      "bytes": 346403836,
+      "sha256": "6a0c1fb973515ccf7d31bc07d0f98be6d1c92d25fffb89989cb88883e96111aa",
+      "original_filename": "dinov2b14_fold1_epoch12.pt"
+    },
+    {
+      "path": "dino/dinov2b14_fold2_epoch12.pt",
+      "bytes": 346403836,
+      "sha256": "93a38087f412fa8f7bc7903c96ffd38e4e96d5c2e189dde2fb1721aef4a5604c",
+      "original_filename": "dinov2b14_fold2_epoch12.pt"
+    },
+    {
+      "path": "dino/dinov2b14_fold3_epoch12.pt",
+      "bytes": 346403836,
+      "sha256": "6fa2da6a4377de9aa06ba25689fff084ba780c75bc3999a26649b56c27d475f4",
+      "original_filename": "dinov2b14_fold3_epoch12.pt"
+    },
+    {
+      "path": "weights/sam2.1_hiera_small.pt",
+      "bytes": 184416285,
+      "sha256": "6d1aa6f30de5c92224f8172114de081d104bbd23dd9dc5c58996f0cad5dc4d38",
+      "original_filename": "sam2.1_hiera_small.pt"
+    }
+  ],
+  "combined_bytes": 2509348837,
+  "archive": "snap-final-checkpoints.tar",
+  "download_url": "https://bmeedu-my.sharepoint.com/:u:/r/personal/soma_szatmari_edu_bme_hu/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsoma%5Fszatmari%5Fedu%5Fbme%5Fhu%2FDocuments%2Fsnap%2Dor%2Dretake%2Fsnap%2Dfinal%2Dcheckpoints%2Etar&parent=%2Fpersonal%2Fsoma%5Fszatmari%5Fedu%5Fbme%5Fhu%2FDocuments%2Fsnap%2Dor%2Dretake&share=cQpGN1JhMd8fR5Jz6wgAfrTzEgUD5b8rWaK5KqyqRR8a%5FCTyEQ",
+  "download_status": "Share page provided in README; unauthenticated HEAD returned HTTP 200 on 2026-12-11. Download archive in browser and verify its recorded SHA-256.",
+  "archive_bytes": 2509383680,
+  "archive_sha256": "e01af825aaa69dbe01884a9e8e2193a2abef0e7861af5fd62b1a6195be847ee6",
+  "initialization_files": [
+    {
+      "path": "pretrained/dinov2_vitb14_pretrain.pth",
+      "bytes": 346378731,
+      "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+      "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth"
+    },
+    {
+      "path": "pretrained/hub/checkpoints/convnext_tiny-983f1562.pth",
+      "bytes": 114419221,
+      "sha256": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+      "url": "https://download.pytorch.org/models/convnext_tiny-983f1562.pth"
+    },
+    {
+      "path": "pretrained/hub/checkpoints/mobilenet_v3_large-5c1a4163.pth",
+      "bytes": 22132113,
+      "sha256": "5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997",
+      "url": "https://download.pytorch.org/models/mobilenet_v3_large-5c1a4163.pth"
+    }
+  ],
+  "download_url_kind": "browser_share_link"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vitb14/dinov2_vitb14_pretrain.pth",
+  "bytes": 346378731,
+  "sha256": "0b8b82f85de91b424aded121c7e1dcc2b7bc6d0adeea651bf73a13307fad8c73",
+  "license": "Apache-2.0 explicitly covers DINOv2 standard code and model weights in official README / MODEL_CARD",
+  "license_source": "https://github.com/facebookresearch/dinov2#license",
+  "competition": "Public pretrained weights permitted by course2026_dl_lab1.pdf slide9, origin documented.",
+  "source_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+}

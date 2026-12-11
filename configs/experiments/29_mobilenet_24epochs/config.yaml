@@ -1,0 +1,30 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+data:
+  cache_size: 1536
+  image_size: 1536
+  raw: data/raw
+  work: data/work/mobilenet_24epochs
+model:
+  encoder_lr_scale: 1.0
+  encoder_micro_batch: 2
+  train_from: 4
+  type: mobilenet_v3_large
+  weights: MobileNet_V3_Large_Weights.IMAGENET1K_V2
+  weights_sha256: 5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997
+seed: 42
+split:
+  column: group_strict
+  n_folds: 4
+train:
+  amp: true
+  batch_size: 32
+  epochs: 24
+  lr: 0.0003
+  max_shift: 16
+  micro_batch_size: 2
+  num_workers: 2
+  precision: fp16
+  progress_every: 10
+  warmup: 0.1
+  weight_decay: 0.01

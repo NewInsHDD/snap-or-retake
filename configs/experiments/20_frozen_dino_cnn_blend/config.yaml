@@ -1,0 +1,18 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+type: probability_ensemble
+members:
+- config: configs/experiments/18_resnet_page_crop/config.yaml
+  weight: 0.25
+- config: configs/efficientnet_b0_tail1024.yaml
+  weight: 0.25
+- config: configs/convnext_tiny_tail1024.yaml
+  weight: 0.25
+- config: configs/experiments/19_frozen_dinov2/config.yaml
+  weight: 0.25
+join: image_id
+fold_prediction: mean_of_four_fold_probability_predictions
+evaluation:
+  split_column: group_strict
+  filter: eval_ok == 1
+  pooled_metric: sqrt(mean((prediction-usability)**2))

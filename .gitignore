@@ -53,3 +53,7 @@ kaggle.json
 
 # Weights & Biases local run directory
 wandb/
+
+# External sources are fetched inside Docker images, not committed.
+final_solution/upstream/
+final_solution/historical/*/source/vendor/

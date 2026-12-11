@@ -1,0 +1,24 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+type: stroke_feature_regression_blend
+features:
+  count: 90
+  input: existing_1024px_grayscale_cache
+  morphological_blackhat_sizes:
+  - 5
+  - 13
+  statistics: Coverage, contrast and Laplacian statistics; tile-level quantiles; stroke-rich
+    regions
+regressor:
+  type: ExtraTreesRegressor
+  n_estimators: 256
+  min_samples_leaf: 8
+  max_features: 0.75
+  random_state: 42
+split:
+  column: group_strict
+  n_folds: 4
+prediction:
+  neural_ensemble_config: configs/experiments/11_three_backbone_blend/config.yaml
+  neural_weight: 0.9
+  feature_regressor_weight: 0.1

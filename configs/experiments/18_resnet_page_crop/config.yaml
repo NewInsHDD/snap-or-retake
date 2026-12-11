@@ -1,0 +1,30 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+data:
+  raw: data/raw
+  work: data/work/resnet_page_crop
+  cache_extension: png
+  crop_detector: edge_bright_text_region
+  cache_size: 1024
+  image_size: 1024
+split:
+  column: group_strict
+  n_folds: 4
+model:
+  type: resnet18_lastthree
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  encoder_lr_scale: 0.01
+  encoder_micro_batch: 8
+train:
+  epochs: 12
+  batch_size: 32
+  lr: 0.002
+  weight_decay: 0.05
+  warmup: 0.1
+  max_shift: 16
+  amp: true
+  num_workers: 2
+  micro_batch_size: 8
+  precision: fp16
+  progress_every: 10

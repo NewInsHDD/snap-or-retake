@@ -1,0 +1,75 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+model:
+  name: dinov2_vitb14
+  weights: weights/dinov2_vitb14_pretrain.pth
+  num_register_tokens: 0
+  all_backbone_trainable: true
+  pooling:
+  - spatial_patch_mean
+  - spatial_patch_max
+  head: Linear(1536,1) logits; sigmoid for predictions
+  head_weight_initial_std: 0.001
+  head_bias: logit of outer-fold training target mean
+  drop_path_rate: 0.1
+  drop_path_schedule: official linear0..0.1 across12blocks
+  gradient_checkpointing: true
+  attention: official torch scaled_dot_product_attention; xFormers disabled
+  source_commit: 7764ea0f912e53c92e82eb78a2a1631e92725fc8
+data:
+  raw: data/raw
+  cache: data/work/rectified_dinov2
+  shape:
+  - 1092
+  - 770
+  page_shape:
+  - 1089
+  - 770
+  pad_top: 1
+  pad_bottom: 2
+  source: Original automatic SAM2 rectified or deterministic fallback PNGs
+  source_root: data/work/automatic_rectification/full_page
+  sam_configuration: configs/preprocessing/automatic_rectification/config.yaml
+  gray: true
+  mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  std:
+  - 0.229
+  - 0.224
+  - 0.225
+  no_manual_overrides: true
+  all_labeled_photographs: true
+train:
+  epochs: 12
+  effective_batch: 32
+  microbatch: 32
+  precision: bf16
+  loss: BCEWithLogitsLoss continuous targets, reduction mean over effective batch
+  optimizer: AdamW
+  head_lr: 0.001
+  last_block_lr: 0.0001
+  llrd: 0.75
+  weight_decay: 0.05
+  no_decay: bias parameters and parameters owned by LayerNorm modules
+  warmup: 0.1
+  gradient_clip: 1.0
+  max_shift: 16
+  horizontal_flip: 0.5
+  train_rmse_epochs:
+  - 6
+  - 12
+  num_workers: 2
+  drop_last: true
+  early_stopping: false
+  microbatch_selection_policy: preflight maximum safe integer <=32 with>=2GiB GPU
+    memory headroom
+folds:
+- 0
+- 1
+- 2
+- 3
+split: Original group_strict on full1841 rows before eval_ok metric filtering
+preprocessing_config: configs/preprocessing/automatic_rectification/config.yaml

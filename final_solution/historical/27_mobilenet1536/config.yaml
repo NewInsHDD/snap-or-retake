@@ -1,0 +1,43 @@
+data:
+  cache_size: 1536
+  image_size: 1536
+  raw: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/data/raw
+  work: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261203_plan26_mobilenetv3_1536/features/resize_cache
+description: MobileNetV3 Large 1536 with course-style fine-tuning
+experiment_number: 34
+model:
+  encoder_lr_scale: 1.0
+  encoder_micro_batch: 2
+  train_from: 4
+  type: mobilenet_v3_large
+  weights: MobileNet_V3_Large_Weights.IMAGENET1K_V2
+  weights_sha256: 5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997
+report:
+  bias_definition: prediction_minus_target
+  diagnostic_ids: inputs/photo_audit_ids.txt
+  target_bin_edges:
+  - 0.0
+  - 0.2
+  - 0.4
+  - 0.6
+  - 0.8
+  - 1.0
+  train_metric: epoch_end_unaugmented_all_training_rows
+seed: 42
+split:
+  column: group_strict
+  n_folds: 4
+train:
+  amp: true
+  batch_size: 32
+  epochs: 12
+  lr: 0.0003
+  max_shift: 16
+  micro_batch_size: 2
+  num_workers: 2
+  precision: fp16
+  progress_every: 10
+  warmup: 0.1
+  weight_decay: 0.01
+wandb:
+  mode: disabled

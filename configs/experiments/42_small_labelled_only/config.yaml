@@ -1,0 +1,29 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+epochs: 12
+head: meanmax
+lr: 0.0001
+seed: 42
+cache_size: 1024
+image_size: 1024
+channels_last: true
+batch_size: 32
+micro_batch_size: 4
+weight_decay: 0.01
+warmup: 0.1
+max_shift: 16
+precision: fp16
+torch: 2.10.0+cu128
+compile: true
+arch: convnext_small
+pretrained_weights:
+  variant: ConvNeXt_Small_Weights.IMAGENET1K_V1
+  sha256: 0c510722adfd92966a2bd72b92f785ca05966bbac03cafe2f7a90b1f54bfab9a
+split:
+  column: group_strict
+  n_folds: 4
+checkpoint_selection: last_epoch
+data_pipeline:
+  cache_dtype: uint8
+  normalization: ImageNet_mean_std
+  augmentation: horizontal_flip_p0.5_and_shift16_gray128_on_GPU

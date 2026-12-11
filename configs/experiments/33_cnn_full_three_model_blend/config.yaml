@@ -1,0 +1,16 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+type: probability_ensemble
+members:
+- config: configs/experiments/30_convnext1536_partial/config.yaml
+  weight: 0.5
+- config: configs/experiments/32_convnext1024_full/config.yaml
+  weight: 0.3
+- config: configs/experiments/27_mobilenet1536/config.yaml
+  weight: 0.2
+join: image_id
+fold_prediction: mean_of_four_fold_probability_predictions
+evaluation:
+  split_column: group_strict
+  filter: eval_ok == 1
+  pooled_metric: sqrt(mean((prediction-usability)**2))

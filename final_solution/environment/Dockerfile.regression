@@ -1,0 +1,10 @@
+FROM pytorch/pytorch:2.4.1-cuda12.4-cudnn9-runtime
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends libgl1 libglib2.0-0 && rm -rf /var/lib/apt/lists/*
+COPY final_solution/environment/requirements.txt /tmp/requirements.txt
+RUN pip install --no-cache-dir -r /tmp/requirements.txt
+COPY final_solution/environment/fetch_sources.py final_solution/dependencies.json /opt/dependency_tools/
+RUN python /opt/dependency_tools/fetch_sources.py dinov2 --root /opt/dinov2
+ENV PYTHONPATH=/opt/dinov2
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 OMP_NUM_THREADS=4 XFORMERS_DISABLED=1
+WORKDIR /repo

@@ -1,0 +1,29 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+data:
+  raw: data/raw
+  work: data/work/convnext1536_full
+  cache_size: 1536
+  image_size: 1536
+split:
+  column: group_strict
+  n_folds: 4
+model:
+  type: convnext_tiny_tail
+  train_from: 0
+  weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+  encoder_lr_scale: 1.0
+  encoder_micro_batch: 2
+train:
+  epochs: 12
+  batch_size: 32
+  micro_batch_size: 2
+  lr: 0.0003
+  weight_decay: 0.01
+  warmup: 0.1
+  max_shift: 16
+  precision: fp16
+  progress_every: 10
+  amp: true
+  num_workers: 2

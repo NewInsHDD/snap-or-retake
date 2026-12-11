@@ -1,0 +1,44 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+data:
+  cache_size: 1024
+  image_size: 1024
+  raw: data/raw
+  work: data/work/rectified_convnext_strict_geometry
+  rectified_cache: data/work/rectified_convnext_strict_geometry/rectified
+  tensor_shape:
+  - 1024
+  - 1024
+model:
+  encoder_lr_scale: 1.0
+  encoder_micro_batch: 2
+  train_from: 0
+  type: convnext_tiny_tail
+  weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+seed: 42
+split:
+  column: group_strict
+  n_folds: 4
+train:
+  amp: true
+  batch_size: 32
+  epochs: 12
+  lr: 0.0003
+  max_shift: 16
+  micro_batch_size: 2
+  num_workers: 2
+  precision: fp16
+  progress_every: 10
+  warmup: 0.1
+  weight_decay: 0.01
+geometry_experiment:
+  arm: A_strict1024
+  geometry_policy: v2
+  native_page_canvas:
+  - 1024
+  - 724
+  padding_top_bottom: 0
+preprocessing_config: configs/preprocessing/automatic_rectification/config.yaml
+evaluation:
+  completed_folds:
+  - 0

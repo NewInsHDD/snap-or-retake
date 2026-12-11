@@ -1,0 +1,28 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+seed: 42
+data:
+  raw: data/raw
+  work: data/work/resnet50_lastthree
+  cache_size: 1024
+  image_size: 1024
+split:
+  column: group_strict
+  n_folds: 4
+model:
+  type: resnet50_lastthree
+  weights: ResNet50_Weights.IMAGENET1K_V2
+  encoder_lr_scale: 0.01
+  encoder_micro_batch: 2
+train:
+  epochs: 12
+  batch_size: 32
+  lr: 0.002
+  weight_decay: 0.05
+  warmup: 0.1
+  max_shift: 16
+  amp: true
+  precision: fp16
+  micro_batch_size: 2
+  progress_every: 10
+  num_workers: 2

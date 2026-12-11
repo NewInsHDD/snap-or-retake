@@ -1,0 +1,37 @@
+# Historical configuration record; not an executable entry point.
+# See docs/REPRODUCING.md for implementation availability and required adaptation.
+epochs: 5
+head: meanmax
+lr: 0.0002
+seed: 44
+cache_size: 1024
+image_size: 1024
+channels_last: true
+batch_size: 32
+micro_batch_size: 8
+weight_decay: 0.01
+warmup: 0.1
+max_shift: 16
+precision: fp16
+torch: 2.10.0+cu128
+compile: true
+pseudo_labels:
+  teacher_configs:
+  - configs/experiments/supporting/tiny_5epochs_seed42/config.yaml
+  - configs/experiments/supporting/tiny_5epochs_seed43/config.yaml
+  - configs/experiments/supporting/tiny_8epochs_seed42/config.yaml
+  teacher_average: equal_mean_of_matching_fold_models
+  unlabeled_pool: competition_test_images_only
+  exclude_outer_validation_images_from_training_pool: true
+  loss_weight: 0.5
+pretrained_weights:
+  variant: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+  sha256: 983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d
+split:
+  column: group_strict
+  n_folds: 4
+checkpoint_selection: last_epoch
+data_pipeline:
+  cache_dtype: uint8
+  normalization: ImageNet_mean_std
+  augmentation: horizontal_flip_p0.5_and_shift16_gray128_on_GPU

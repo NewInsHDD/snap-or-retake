@@ -1,0 +1,332 @@
+{
+  "files": [
+    {
+      "path": "historical/27_mobilenet1536/config.yaml",
+      "sha256": "39d78d4a286e646dcbde6eaea91983a7d1f10310433df0d0d3b9fbb9c702c28d",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/config.yaml"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/config.yaml",
+      "sha256": "fcd5de13028857b7d9b064307f5be43e895ba17173d1a83fba1b1fbdbf385cce",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/config.yaml"
+    },
+    {
+      "path": "historical/32_convnext1024_full/config.yaml",
+      "sha256": "1cf57daf161d8be3e5e4503a0d0e39fb5e3e19255da1dce79f0b36f2beae02c0",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/config.yaml"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/config.json",
+      "sha256": "2d35cfff5c0f631d257ab864b399582d04a74c44cdbd2097fbe6dbb87257e589",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/config.json"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/train_fold.py",
+      "sha256": "5564c8e70f4b0ef2e144ab73a173039e677e40ac0c5958f48d68637df36aa7cd",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/train_fold.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/accumulation.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/config.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/data.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/evaluate.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/loss.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/mobile.py",
+      "sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/mobile.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/model.py",
+      "sha256": "80724ddbf08be073e54f76fd970bd749cb198f558cd74a82902879ea14ac46ca",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/model.py",
+      "original_sha256": "80280c2cdecc9002e91317eaba4cf86310b7f7681bc42c3cbb807284ba4f997a",
+      "adaptation": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/optim.py"
+    },
+    {
+      "path": "historical/27_mobilenet1536/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan34/source/src/__init__.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/train_fold.py",
+      "sha256": "231eba4bb95fdb459c47f08a8c2f74fff6ba7bcd2372bc88eb216df73cb3bc87",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/train_fold.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/accumulation.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/config.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/convnext.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/data.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/evaluate.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/loss.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/model.py",
+      "sha256": "3c7537a17f3cf3ae86ff9b0381445bcfc70ac3a9bd5d4831dc5a42e0fa5cfbc2",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/model.py",
+      "original_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "adaptation": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/optim.py"
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan36/source/src/__init__.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/train_fold.py",
+      "sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/train_fold.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/accumulation.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/config.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/convnext.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/data.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/evaluate.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/loss.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/model.py",
+      "sha256": "3c7537a17f3cf3ae86ff9b0381445bcfc70ac3a9bd5d4831dc5a42e0fa5cfbc2",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/model.py",
+      "original_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "adaptation": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/optim.py"
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan38/source/src/__init__.py"
+    },
+    {
+      "path": "historical/automatic_rectification/source/common92.py",
+      "sha256": "9eddafd3298072766a709ac36b2c3ca943e097431697706cde8ab01d8ceac5b9",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan92/source/common92.py"
+    },
+    {
+      "path": "historical/automatic_rectification/source/onnx92.py",
+      "sha256": "cdee9c9e45586e435ffa19a9ca7c945d7c7de6846bbfd5ca39fa28e1aae4e44a",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan92/source/onnx92.py"
+    },
+    {
+      "path": "historical/automatic_rectification/source/segment92.py",
+      "sha256": "59c370a3253364ab010ba561d1680ec7b62f0c3069b6db2d1745358c1793f3d3",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan92/source/segment92.py"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/licenses/pretrained_weights_manifest.json",
+      "sha256": "9b1af34c3910584435178a853f2d9ef22c6bb89c1d66d8d20f5c581615711d53",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/licenses/pretrained_weights_manifest.json"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/source/core99.py",
+      "sha256": "00d703cfae50079abb963bb299874614d15b948a3414b2088103685553854143",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/source/core99.py"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/source/train99.py",
+      "sha256": "c53b7cac0a3d671a2098245988a731858559b549c9d0265928dc7943a3558a58",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/source/train99.py"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/source/src/data.py"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/source/src/optim.py"
+    },
+    {
+      "path": "historical/50_rectified_dinov2/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "Stage1 verified original source export; RTX5000 original experiment identified by original_path",
+      "original_path": "historical/plan99/source/src/__init__.py"
+    },
+    {
+      "path": "licenses/SAM2_LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "origin": "Preserved license for hash-pinned upstream dependency"
+    },
+    {
+      "path": "licenses/DINOV2_LICENSE",
+      "sha256": "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7",
+      "origin": "Preserved license for hash-pinned upstream dependency"
+    },
+    {
+      "path": "licenses/CLIP_LICENSE",
+      "sha256": "893951b3bf94db8df1b13e05da5cdeb499400960e4d44a3962a8b33ed0b4f28e",
+      "origin": "Preserved license for hash-pinned upstream dependency"
+    }
+  ],
+  "dinov2_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "portability_changes": "Final model-local source packages are retained independently. Unused dispatch branches were removed with unchanged selected constructor/loader ASTs; remaining network/data/loss/optimizer/training source bytes are unchanged. Runtime mounts, raw-derived caches and dependency-path reports are in the adapter.",
+  "historical_directory_mapping": {
+    "plan34": "27_mobilenet1536",
+    "plan36": "30_convnext1536_partial",
+    "plan38": "32_convnext1024_full",
+    "plan38_mirror_tta": "36_convnext1024_mirror_tta",
+    "plan92": "automatic_rectification",
+    "plan99": "50_rectified_dinov2",
+    "plan100": "final_blends"
+  },
+  "external_dependencies": {
+    "dinov2": {
+      "repository": "https://github.com/facebookresearch/dinov2",
+      "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "archive_url": "https://codeload.github.com/facebookresearch/dinov2/tar.gz/7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+      "archive_sha256": "c27dcdaf50e9fb5bbdf2bb529da357716372e19c6afab17d5350f3f0094aed4b",
+      "verified_source_files": 147,
+      "manifest": "dependencies.json"
+    },
+    "sam2": {
+      "repository": "https://github.com/facebookresearch/sam2",
+      "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "archive_url": "https://codeload.github.com/facebookresearch/sam2/tar.gz/2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "archive_sha256": "1f2fbfad3ffa38110368abac76c6ef9df9c282a66d5c2807bc94abf4d2fb30f8",
+      "verified_source_files": 38,
+      "manifest": "dependencies.json"
+    }
+  },
+  "source_adaptations": [
+    {
+      "path": "historical/27_mobilenet1536/source/src/model.py",
+      "original_sha256": "80280c2cdecc9002e91317eaba4cf86310b7f7681bc42c3cbb807284ba4f997a",
+      "sha256": "80724ddbf08be073e54f76fd970bd749cb198f558cd74a82902879ea14ac46ca",
+      "reason": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    },
+    {
+      "path": "historical/30_convnext1536_partial/source/src/model.py",
+      "original_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "sha256": "3c7537a17f3cf3ae86ff9b0381445bcfc70ac3a9bd5d4831dc5a42e0fa5cfbc2",
+      "reason": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    },
+    {
+      "path": "historical/32_convnext1024_full/source/src/model.py",
+      "original_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "sha256": "3c7537a17f3cf3ae86ff9b0381445bcfc70ac3a9bd5d4831dc5a42e0fa5cfbc2",
+      "reason": "Only selected model construction retained; selected constructor expression and checkpoint-loader AST unchanged."
+    }
+  ]
+}

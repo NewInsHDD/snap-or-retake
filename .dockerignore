@@ -16,3 +16,10 @@ notebooks/*.ipynb
 .pytest_cache
 .ruff_cache
 .ipynb_checkpoints
+
+# Credentials are never build inputs.
+.env
+
+# External sources are fetched inside Docker images, not committed.
+final_solution/upstream/
+final_solution/historical/*/source/vendor/
