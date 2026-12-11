@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "wandb": "disabled",
+  "fold": 2,
+  "control_rmse": 0.12544041463374497,
+  "pseudo_rmse": 0.12301524499753685,
+  "candidate_minus_control": -0.0024251696362081188,
+  "parent_exp38_rmse": 0.12544041463374497,
+  "reference_blend_rmse": 0.12145752219550503,
+  "scope": "One held-out fold pilot; no full OOF estimate"
+}

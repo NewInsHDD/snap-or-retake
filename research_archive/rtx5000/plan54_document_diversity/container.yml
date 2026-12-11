@@ -1,0 +1,34 @@
+services:
+  experiment:
+    command:
+    - bash
+    - -c
+    - exec python -u /workspace/run54.py > /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan54_page_diversity_fold0/logs/run.log
+      2>&1
+    devices:
+    - /dev/nvidia0:/dev/nvidia0
+    - /dev/nvidiactl:/dev/nvidiactl
+    - /dev/nvidia-uvm:/dev/nvidia-uvm
+    environment:
+      EXPERIMENT_DIR: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan54_page_diversity_fold0
+      NVIDIA_VISIBLE_DEVICES: void
+      OMP_NUM_THREADS: '4'
+      PYTHONDONTWRITEBYTECODE: '1'
+      PYTHONPATH: /workspace
+      TMPDIR: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e54
+      TORCH_HOME: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/.cache/torch
+      WANDB_DISABLED: 'true'
+      WANDB_MODE: disabled
+      XFORMERS_DISABLED: '1'
+    image: dl2026-student:latest
+    init: true
+    network_mode: none
+    shm_size: 8gb
+    user: 1010:1001
+    volumes:
+    - /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan54_page_diversity_fold0/source:/workspace:ro
+    - /mnt/10TB/szatmaris/snap-or-retake-temp-20261202:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202:ro
+    - /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan54_page_diversity_fold0:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan54_page_diversity_fold0
+    - /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/.cache/nvidia-driver-580.196.07:/usr/local/nvidia/lib64:ro
+    - /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e54:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e54
+    working_dir: /workspace

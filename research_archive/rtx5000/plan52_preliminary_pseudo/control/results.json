@@ -1,0 +1,11 @@
+{
+  "stage": "complete",
+  "fold": 2,
+  "pseudo_weight": 0.0,
+  "val_rmse": 0.12544041489434868,
+  "total_seconds": 472.1633441349986,
+  "checkpoint_reload": "exact first 8 validation predictions",
+  "real_training_rows": 1315,
+  "pseudo_training_rows": 0,
+  "skipped_updates_total": 0
+}

@@ -1,0 +1,452 @@
+{
+  "52": [
+    {
+      "original_path": "source/analysis_report.py",
+      "expected_sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/preflight52.py",
+      "expected_sha256": "d8fc736bbe51492915f8477618f579e8edce069ef9af32049096921a9da3ec75",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/report52.py",
+      "expected_sha256": "4d055ebe2735e16412ff61c8ecc05ab490ec2120b84ce971434f7d5360b755bd",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/run52.py",
+      "expected_sha256": "f80370c3e8f0a84e7bb5dfffb8da6a001d8743dd5ef6e14c984ff66d1d7b1927",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/student52.py",
+      "expected_sha256": "e78fc65a1442e3224d13a1183abb7d9348e1d94e38efb9f262db1a603d95c007",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/train_fold.py",
+      "expected_sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/worker.py",
+      "expected_sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/scripts/check_submission.py",
+      "expected_sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/scripts/sanity.py",
+      "expected_sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/accumulation.py",
+      "expected_sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/config.py",
+      "expected_sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/convnext.py",
+      "expected_sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/data.py",
+      "expected_sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/efficientnet.py",
+      "expected_sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/evaluate.py",
+      "expected_sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/loss.py",
+      "expected_sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/mobile.py",
+      "expected_sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/model.py",
+      "expected_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/optim.py",
+      "expected_sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/prepare.py",
+      "expected_sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/pretrained.py",
+      "expected_sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "available": true,
+      "match": true
+    }
+  ],
+  "54": [
+    {
+      "original_path": "source/analysis_report.py",
+      "expected_sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/data_sampling.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/preflight54.py",
+      "expected_sha256": "50c2e65553335e17d8c9d34757fa961708002e51495d048f57b857a85da4e2eb",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/report54.py",
+      "expected_sha256": "16a51e8180c5e2a8e473c46dde418a14aba6382fe903709e8dc7e0ef8e8373e0",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/run54.py",
+      "expected_sha256": "c506b55ef0c2b7d7f353e26f938565b1f512f2070ab7a7b4ccd4f61b08b2d644",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/select54.py",
+      "expected_sha256": "eac052f5678bb3aaab2815007b748b14eef0be3b1c3521f86a48376863d73d9d",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/train_fold.py",
+      "expected_sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/train_reduced.py",
+      "expected_sha256": "a3b8dcc4545708b9cd5fa6914f621e4d2ca2c32326bdc105e5d4f25fb1752e99",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/worker.py",
+      "expected_sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/scripts/check_submission.py",
+      "expected_sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/scripts/sanity.py",
+      "expected_sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/accumulation.py",
+      "expected_sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/config.py",
+      "expected_sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/convnext.py",
+      "expected_sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/data.py",
+      "expected_sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/efficientnet.py",
+      "expected_sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/evaluate.py",
+      "expected_sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/loss.py",
+      "expected_sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/mobile.py",
+      "expected_sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/model.py",
+      "expected_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/optim.py",
+      "expected_sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/prepare.py",
+      "expected_sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/pretrained.py",
+      "expected_sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "source/src/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "available": true,
+      "match": true
+    }
+  ],
+  "56": [
+    {
+      "original_path": "analysis_report.py",
+      "expected_sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "finalize56.py",
+      "expected_sha256": "75960027135344bffa888e642cae6fcd40337a7765fe73e37fd30358794db811",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "preflight52.py",
+      "expected_sha256": "d8fc736bbe51492915f8477618f579e8edce069ef9af32049096921a9da3ec75",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "preflight56.py",
+      "expected_sha256": "ad0855bbe90b6d172635d9cdce1903c50574dbf781526d43ce3f9cbb0a99ddb0",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "report52.py",
+      "expected_sha256": "4d055ebe2735e16412ff61c8ecc05ab490ec2120b84ce971434f7d5360b755bd",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "report56.py",
+      "expected_sha256": "6e7a4974819cd453b66d56cc690b052b62103a9d1e5018eb3742d7acf63786ec",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "run52.py",
+      "expected_sha256": "f80370c3e8f0a84e7bb5dfffb8da6a001d8743dd5ef6e14c984ff66d1d7b1927",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "run56.py",
+      "expected_sha256": "c07b4084a1daae6175631f20cc19cb6a2d77d73dedf2f7b6050bd9d28b4167a0",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "smoke56.py",
+      "expected_sha256": "7b5fe25e001f3c528534c8be0bbd9df8c3a21516b15079932156f97a7c6290dc",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "student52.py",
+      "expected_sha256": "e78fc65a1442e3224d13a1183abb7d9348e1d94e38efb9f262db1a603d95c007",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "student56.py",
+      "expected_sha256": "2ccd0bc8fd15868e5621eb8a7d22dccd58aa283164e85f8489afc4625739b1e5",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "train_fold.py",
+      "expected_sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "worker.py",
+      "expected_sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "scripts/check_submission.py",
+      "expected_sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "scripts/sanity.py",
+      "expected_sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/accumulation.py",
+      "expected_sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/config.py",
+      "expected_sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/convnext.py",
+      "expected_sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/data.py",
+      "expected_sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/efficientnet.py",
+      "expected_sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/evaluate.py",
+      "expected_sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/loss.py",
+      "expected_sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/mobile.py",
+      "expected_sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/model.py",
+      "expected_sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/optim.py",
+      "expected_sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/prepare.py",
+      "expected_sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/pretrained.py",
+      "expected_sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "available": true,
+      "match": true
+    },
+    {
+      "original_path": "src/__init__.py",
+      "expected_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "available": true,
+      "match": true
+    }
+  ]
+}

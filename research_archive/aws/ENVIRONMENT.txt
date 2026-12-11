@@ -1,0 +1,9 @@
+python 3.10.20
+torch 2.10.0+cu128 cuda 12.8 cudnn 92000
+torchvision 0.25.0+cu128
+opencv 5.0.0
+pillow 12.3.0
+numpy 2.2.6
+pandas 2.3.3
+name, driver_version
+NVIDIA L4, 595.112.07

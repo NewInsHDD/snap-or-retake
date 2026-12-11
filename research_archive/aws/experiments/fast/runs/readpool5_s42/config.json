@@ -1,0 +1,21 @@
+{
+ "name": "readpool5_s42",
+ "note": "readability-weighted spatial pooling head (softmax text-mass x local readability)",
+ "epochs": 5,
+ "head": "readpool",
+ "lr": 0.0001,
+ "seed": 42,
+ "cache_size": 1024,
+ "image_size": 1024,
+ "channels_last": false,
+ "batch_size": 32,
+ "micro_batch_size": 2,
+ "weight_decay": 0.01,
+ "warmup": 0.1,
+ "max_shift": 16,
+ "precision": "fp16",
+ "workers": 3,
+ "source_hash": "b1650230676e9b8a",
+ "weights_sha256_prefix": "983f1562",
+ "torch": "2.10.0+cu128"
+}

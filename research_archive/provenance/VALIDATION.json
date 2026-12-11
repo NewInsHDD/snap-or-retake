@@ -1,0 +1,25 @@
+{
+  "base_commit": "bafa836025ce7947ea45daa979ae50dcbb3bcadf",
+  "main_branch_and_working_directory_unchanged": true,
+  "changes_additive_under_research_archive_only": true,
+  "historical_copies_verified_in_worktree_and_staged_git_blobs": 562,
+  "rtx_source_hash_records_passed": 74,
+  "aws_finished_run_records": 41,
+  "aggregate_csv_files_reviewed": 148,
+  "python_sources_parsed_without_importing_or_running": 96,
+  "restricted_file_content_and_extension_scan": "passed",
+  "training_or_historical_pipeline_execution": "none",
+  "network_upload_or_push": "none",
+  "archive_privacy": "Local branch only; no hosted repository visibility was changed or assumed. Branches inherit repository visibility if later pushed.",
+  "staged_file_count_before_this_report": 569,
+  "bytes_before_this_report": 1199969,
+  "original_whitespace_preserved": {
+    "research_archive/analysis/teacher_imitation_checks.json": 21,
+    "research_archive/analysis/verify_evidence.py": 145,
+    "research_archive/aws/experiments/fast/queue1.sh": 1,
+    "research_archive/rtx5000/plan52_preliminary_pseudo/source/worker.py": 1,
+    "research_archive/rtx5000/plan54_document_diversity/source/worker.py": 1,
+    "research_archive/rtx5000/plan56_pseudo_weighting/source/worker.py": 1
+  },
+  "whitespace_note": "Default diff --check flags original CRLF/trailing whitespace/blank EOF lines. Each flagged file is a verified byte-for-byte historical copy; no original source was reformatted. New authored documentation passes."
+}

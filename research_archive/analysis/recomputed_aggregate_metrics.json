@@ -1,0 +1,3018 @@
+{
+  "origin": "Selected entries from 2026-12-11_stage1_evidence/recomputed_metrics.json; values unchanged. Recomputed by the saved verify_evidence.py, using private prediction files omitted here.",
+  "metrics": {
+    "Plan52_control": {
+      "name": "Plan52_control",
+      "scope": "partial strict-fold pilot",
+      "rows": 526,
+      "scored_n": 526,
+      "folds": [
+        2
+      ],
+      "pooled": {
+        "n": 526,
+        "rmse": 0.12544041463374497,
+        "bias": -0.02194872041825095
+      },
+      "per_fold": {
+        "2": {
+          "n": 526,
+          "rmse": 0.12544041463374497,
+          "bias": -0.02194872041825095
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan52_pseudo_fold2\\control\\predictions\\fold2_val.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan52_pseudo": {
+      "name": "Plan52_pseudo",
+      "scope": "partial strict-fold pilot",
+      "rows": 526,
+      "scored_n": 526,
+      "folds": [
+        2
+      ],
+      "pooled": {
+        "n": 526,
+        "rmse": 0.12301524499753685,
+        "bias": -0.015471643631178708
+      },
+      "per_fold": {
+        "2": {
+          "n": 526,
+          "rmse": 0.12301524499753685,
+          "bias": -0.015471643631178708
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan52_pseudo_fold2\\pseudo_weight02\\predictions\\fold2_val.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan54_half": {
+      "name": "Plan54_half",
+      "scope": "partial strict-fold pilot",
+      "rows": 380,
+      "scored_n": 380,
+      "folds": [
+        0
+      ],
+      "pooled": {
+        "n": 380,
+        "rmse": 0.13378461164289246,
+        "bias": 0.049867984105263156
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.13378461164289246,
+          "bias": 0.049867984105263156
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan54_page_diversity_fold0\\half_pages\\predictions\\fold0_val.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan54_all_matched": {
+      "name": "Plan54_all_matched",
+      "scope": "partial strict-fold pilot",
+      "rows": 380,
+      "scored_n": 380,
+      "folds": [
+        0
+      ],
+      "pooled": {
+        "n": 380,
+        "rmse": 0.12651367539071023,
+        "bias": 0.020004360236842107
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12651367539071023,
+          "bias": 0.020004360236842107
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan54_page_diversity_fold0\\all_pages_matched_images\\predictions\\fold0_val.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan56_weight02": {
+      "name": "Plan56_weight02",
+      "scope": "partial pseudo-label pilot; completed folds only",
+      "rows": 380,
+      "scored_n": 380,
+      "folds": [
+        0
+      ],
+      "pooled": {
+        "n": 380,
+        "rmse": 0.11985342452473967,
+        "bias": 0.027213396210526316
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11985342452473967,
+          "bias": 0.027213396210526316
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan56_pseudo_weights\\weight02\\oof_completed_folds.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan56_weight05": {
+      "name": "Plan56_weight05",
+      "scope": "partial pseudo-label pilot; completed folds only",
+      "rows": 380,
+      "scored_n": 380,
+      "folds": [
+        0
+      ],
+      "pooled": {
+        "n": 380,
+        "rmse": 0.11703177205003673,
+        "bias": 0.019236955289473685
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11703177205003673,
+          "bias": 0.019236955289473685
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan56_pseudo_weights\\weight05\\oof_completed_folds.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "Plan56_weight10": {
+      "name": "Plan56_weight10",
+      "scope": "partial pseudo-label pilot; completed folds only",
+      "rows": 380,
+      "scored_n": 380,
+      "folds": [
+        0
+      ],
+      "pooled": {
+        "n": 380,
+        "rmse": 0.11785405555060254,
+        "bias": 0.019818135342105265
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11785405555060254,
+          "bias": 0.019818135342105265
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\server_supplement\\20261206_plan56_pseudo_weights\\weight10\\oof_completed_folds.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_c2_s42": {
+      "name": "AWS_c2_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11750356535751935,
+        "bias": 0.00043245243538449256
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11878655910402401,
+          "bias": 0.02493919960473713
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11577593862141364,
+          "bias": -0.0034549911082887956
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1253211000819167,
+          "bias": -0.01582452941965241
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10981436029481403,
+          "bias": 0.001332657287044456
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_c2_s43": {
+      "name": "AWS_c2_s43",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.1226962424659612,
+        "bias": -0.004895775624302319
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11674249530114414,
+          "bias": 0.025691000714364805
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11895628628042937,
+          "bias": -0.012807519124183186
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14171199015693117,
+          "bias": -0.033136552457619074
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10879647024076616,
+          "bias": 0.005443907625861863
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s43\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s43\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s43\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c2_s43\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_c5_s42": {
+      "name": "AWS_c5_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.12839225217125425,
+        "bias": -0.014676041368669759
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11985145422359426,
+          "bias": 0.024437152073822525
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.13422471218624027,
+          "bias": -0.042932721041953156
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_c5_s43": {
+      "name": "AWS_c5_s43",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.12687953243654504,
+        "bias": -0.016114797461690755
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11465140873530374,
+          "bias": 0.022231606500964417
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.13502629916484044,
+          "bias": -0.04381752275790552
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s43\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s43\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_c5_s44": {
+      "name": "AWS_c5_s44",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13559972188704766,
+        "bias": -0.021085245516310726
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11502084352002458,
+          "bias": 0.017255001504421236
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14870517145364984,
+          "bias": -0.04878352283166842
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s44\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\c5_s44\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_cnxs12_s42": {
+      "name": "AWS_cnxs12_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11474913215493865,
+        "bias": 0.0025021970709032033
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12075701948600231,
+          "bias": 0.02720274845731886
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11447950104521853,
+          "bias": -0.01291226601403184
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11625463324160738,
+          "bias": -0.017617329568509366
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10918345470444843,
+          "bias": 0.013572973674429691
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_cnxs12plTS_s42": {
+      "name": "AWS_cnxs12plTS_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11230129823758521,
+        "bias": 0.002190200004862037
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11608094910463755,
+          "bias": 0.025279095954267604
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.1126525845590814,
+          "bias": -0.00440418904273788
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1149565640071617,
+          "bias": -0.024112591367076105
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.1068517875340095,
+          "bias": 0.015021621055365458
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12plTS_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12plTS_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12plTS_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs12plTS_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_cnxs_s42": {
+      "name": "AWS_cnxs_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11847975469931116,
+        "bias": -0.003124018479775692
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1200702416334351,
+          "bias": 0.017859159634552504
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.12199749539515678,
+          "bias": -0.0032452994539693835
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1176840898632049,
+          "bias": -0.023698108259534657
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.11604343291690697,
+          "bias": 0.002014595645305524
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxs_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_cnxspl7_s47": {
+      "name": "AWS_cnxspl7_s47",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11576045789126355,
+        "bias": -0.0036331235211164
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11632117562106037,
+          "bias": 0.02110154145353719
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11209470433627991,
+          "bias": -0.005100152347204877
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12866794502130632,
+          "bias": -0.0302004707447023
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10413522436588629,
+          "bias": 0.005358875316148126
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxspl7_s47\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxspl7_s47\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxspl7_s47\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\cnxspl7_s47\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_dp1_s42": {
+      "name": "AWS_dp1_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.1281082441540101,
+        "bias": -0.002584013909088328
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12421418317196543,
+          "bias": 0.03205761069241323
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.13084936247422024,
+          "bias": -0.027610282632606564
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\dp1_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\dp1_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_e8_s42": {
+      "name": "AWS_e8_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11897176652555123,
+        "bias": 0.0038135101452719004
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1257909375438818,
+          "bias": 0.030142878730297088
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.12100755370705653,
+          "bias": 0.0018490212707431754
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12682484270347763,
+          "bias": -0.011137595346490694
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10457398214792418,
+          "bias": 0.0011436610339799374
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\e8_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\e8_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\e8_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\e8_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_h12_s42": {
+      "name": "AWS_h12_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11598868308231057,
+        "bias": 0.007680237963220879
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1285268165824268,
+          "bias": 0.03603348444662596
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11325602516283044,
+          "bias": -0.005865958445496356
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11840280698055093,
+          "bias": -0.016080049319231012
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10589719537889708,
+          "bias": 0.01860503774278953
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_h12plTS_s42": {
+      "name": "AWS_h12plTS_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11275340635578739,
+        "bias": 0.0045686499950612
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11927389299067415,
+          "bias": 0.030481815052910855
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11217842918898509,
+          "bias": -0.008856133461217941
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11605258489966364,
+          "bias": -0.021141279937921822
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10516109740732595,
+          "bias": 0.018897653250422766
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12plTS_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12plTS_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12plTS_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\h12plTS_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_llrd75_s42": {
+      "name": "AWS_llrd75_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13098027667430337,
+        "bias": -0.01721770929229707
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12182865705629094,
+          "bias": 0.0267043850816551
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1372124739970274,
+          "bias": -0.04894849990465795
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\llrd75_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\llrd75_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_lr2_s42": {
+      "name": "AWS_lr2_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.1262743915463768,
+        "bias": -0.0031008368531073426
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12136215875236635,
+          "bias": 0.02152423508568814
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12970745921114876,
+          "bias": -0.020890812778472902
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_lr2_s43": {
+      "name": "AWS_lr2_s43",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.12144485330165122,
+        "bias": -0.009979089029235293
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11362773973791818,
+          "bias": 0.025486389144721785
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12679269807553584,
+          "bias": -0.03560053713969858
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s43\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s43\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_lr2_s44": {
+      "name": "AWS_lr2_s44",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13103090386909697,
+        "bias": -0.02031245537591033
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11573991756947309,
+          "bias": 0.017377029191757504
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14105001230770653,
+          "bias": -0.047540600120613334
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s44\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr2_s44\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_lr3_s42": {
+      "name": "AWS_lr3_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13227370695445212,
+        "bias": -0.005913575155240284
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12633137183351084,
+          "bias": 0.0261078525815512
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1364056820070686,
+          "bias": -0.029046925991705615
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr3_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\lr3_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_pl3t_s44": {
+      "name": "AWS_pl3t_s44",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11734998464715174,
+        "bias": -0.003042150171199106
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1182242651633561,
+          "bias": 0.024449867979727292
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11339688887595413,
+          "bias": -0.008625088625744078
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12775046822197964,
+          "bias": -0.025100803430588074
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10851270774662312,
+          "bias": 0.0022530858666447123
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl3t_s44\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl3t_s44\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl3t_s44\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl3t_s44\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_pl4t_s45": {
+      "name": "AWS_pl4t_s45",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11464123054790111,
+        "bias": -0.004526970074022627
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1151111237015191,
+          "bias": 0.019010609220768276
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11081642714978424,
+          "bias": -0.010526242215062945
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1219141746313778,
+          "bias": -0.028373778641269234
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10935986829075987,
+          "bias": 0.005357200552899641
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl4t_s45\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl4t_s45\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl4t_s45\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl4t_s45\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_pl5_s42": {
+      "name": "AWS_pl5_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.12600431563980857,
+        "bias": -0.014968342809803439
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1177127618868215,
+          "bias": 0.025518024192295576
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1316699518444099,
+          "bias": -0.044217049009038466
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl5_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl5_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_pl5_s43": {
+      "name": "AWS_pl5_s43",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.1280225755920124,
+        "bias": -0.017811026492050415
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11369873603557808,
+          "bias": 0.018750820729544287
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.13744496012365714,
+          "bias": -0.044224528287118835
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl5_s43\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl5_s43\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_pl7t_s48": {
+      "name": "AWS_pl7t_s48",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11471691580824221,
+        "bias": -0.0035050009948487007
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11150919023532235,
+          "bias": 0.013031400454922727
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11382979757792168,
+          "bias": -0.0010116012669048444
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.12440054502755525,
+          "bias": -0.029501743738007638
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10770815672288146,
+          "bias": 0.008198923952978275
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl7t_s48\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl7t_s48\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl7t_s48\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\pl7t_s48\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_r1536_s42": {
+      "name": "AWS_r1536_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13298117284706204,
+        "bias": -0.009484370724307517
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12196723245250414,
+          "bias": 0.03301999391405206
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14040148063133656,
+          "bias": -0.04019094593833155
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r1536_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r1536_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_r15_s42": {
+      "name": "AWS_r15_s42",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.12867346726048243,
+        "bias": -0.005506122194830257
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11606459395249062,
+          "bias": 0.019622870171007358
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.12533025298830916,
+          "bias": -0.005410145043083497
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14707889092407206,
+          "bias": -0.027561120897236887
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.11994063112288098,
+          "bias": -0.0019107064172890697
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r15_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r15_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r15_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\r15_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_readpool5_s42": {
+      "name": "AWS_readpool5_s42",
+      "scope": "partial strict-fold pilot",
+      "rows": 906,
+      "scored_n": 906,
+      "folds": [
+        0,
+        2
+      ],
+      "pooled": {
+        "n": 906,
+        "rmse": 0.13030373429139996,
+        "bias": -0.013502927519680385
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11201737832986038,
+          "bias": 0.02532954261986833
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.14205734311884977,
+          "bias": -0.041556803285894284
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\readpool5_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\readpool5_s42\\fold2\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_x2h12_s42": {
+      "name": "AWS_x2h12_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.1120401366777363,
+        "bias": 0.00615839306876279
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12115797063417397,
+          "bias": 0.03235071202353427
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11238030219136579,
+          "bias": -0.010262881788958806
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11396627548984171,
+          "bias": -0.015211847241885765
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10326465645067474,
+          "bias": 0.017975120478380614
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_x2h12a_s42": {
+      "name": "AWS_x2h12a_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11200723824576612,
+        "bias": 0.007447184441719565
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12172479945197412,
+          "bias": 0.03320490642309189
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11234268397265516,
+          "bias": -0.009420144195059328
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11287928584394258,
+          "bias": -0.013042040802498735
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10383958470540777,
+          "bias": 0.018991930457960243
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_x2h12b_s42": {
+      "name": "AWS_x2h12b_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11206603711118054,
+        "bias": 0.005463610762776339
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12191532451714725,
+          "bias": 0.034000631842424994
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11230507079633632,
+          "bias": -0.011495618927186254
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11325728145240736,
+          "bias": -0.01797899114750184
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10352887730534116,
+          "bias": 0.01794661694332374
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xcnxs12_s42": {
+      "name": "AWS_xcnxs12_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11260514695613466,
+        "bias": 0.005390463321410954
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12056941598325568,
+          "bias": 0.03647943314464469
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11370048729610877,
+          "bias": -0.010350975351318997
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11351313746915326,
+          "bias": -0.018544093719272108
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10530100610979407,
+          "bias": 0.015901989082764044
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xcnxs12a_s42": {
+      "name": "AWS_xcnxs12a_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11228168029277578,
+        "bias": 0.00468814801329886
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11990782932098262,
+          "bias": 0.03477919367294562
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11357272903930975,
+          "bias": -0.010947269450886851
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11354341658550414,
+          "bias": -0.019625526370703042
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10475721939593313,
+          "bias": 0.016167759167469268
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xcnxs12b_s42": {
+      "name": "AWS_xcnxs12b_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11262248292107119,
+        "bias": 0.006877910089638986
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12409259539001363,
+          "bias": 0.03657329128472429
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.1125884430551046,
+          "bias": -0.010188046740461714
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11247546747307079,
+          "bias": -0.014371456510485806
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10432342995423993,
+          "bias": 0.01658684942085972
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xh12_s42": {
+      "name": "AWS_xh12_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11183189651733647,
+        "bias": 0.005476175938535024
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12095409868268178,
+          "bias": 0.030778313025298862
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11143662214734561,
+          "bias": -0.010021030137729066
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11412913228134082,
+          "bias": -0.015198408717483628
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10313049186444792,
+          "bias": 0.01670768593312158
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xh12a_s42": {
+      "name": "AWS_xh12a_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11251452038886066,
+        "bias": 0.005807474302581056
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12288104156886379,
+          "bias": 0.03362463750832959
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11102074174992742,
+          "bias": -0.00819376395618989
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1143780701902157,
+          "bias": -0.017642286747172758
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.1039590772988302,
+          "bias": 0.01706807210746609
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xh12b_s42": {
+      "name": "AWS_xh12b_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11273292391737702,
+        "bias": 0.006048355020315219
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12252661494556803,
+          "bias": 0.029739884786166643
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11301749976031548,
+          "bias": -0.010563333262183184
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11404753925149715,
+          "bias": -0.012640597854095721
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10408895184136412,
+          "bias": 0.01715692847407161
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xk12_s42": {
+      "name": "AWS_xk12_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11290634787386228,
+        "bias": 0.0053712191777484436
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12194389434888586,
+          "bias": 0.032972359607345174
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11424020732422459,
+          "bias": -0.0071832431268107
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11552383163029703,
+          "bias": -0.020961701143422513
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10284628630491026,
+          "bias": 0.018637122090516142
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xk12a_s42": {
+      "name": "AWS_xk12a_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11230294200780883,
+        "bias": 0.00449447773754796
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12135173883667456,
+          "bias": 0.03139775115904055
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11259561299769404,
+          "bias": -0.008324898654185923
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11611369414656333,
+          "bias": -0.020814748951282793
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10163412129590746,
+          "bias": 0.017427798096734858
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xk12b_s42": {
+      "name": "AWS_xk12b_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11291022423360847,
+        "bias": 0.006319663975656099
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12360439922540624,
+          "bias": 0.0346810065494713
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11401646182384331,
+          "bias": -0.007387292314745899
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11374132144222567,
+          "bias": -0.01833891835597985
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10352089292169211,
+          "bias": 0.018172994721317632
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xks12_s42": {
+      "name": "AWS_xks12_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11187851301869968,
+        "bias": 0.004418833820091571
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11722349389676309,
+          "bias": 0.027462201554775235
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11461569436224381,
+          "bias": -0.006427106922243276
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11542144012360157,
+          "bias": -0.019929608871320358
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10283713747958867,
+          "bias": 0.017918082571878123
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xks12a_s42": {
+      "name": "AWS_xks12a_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11223657307608666,
+        "bias": 0.005015870032209484
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1169793476754919,
+          "bias": 0.028008097281832445
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11568425356045044,
+          "bias": -0.007199941706291738
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11661573983370892,
+          "bias": -0.019187155285307664
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10231412799369305,
+          "bias": 0.019208218055178687
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_xks12b_s42": {
+      "name": "AWS_xks12b_s42",
+      "scope": "transductive outer-validation pseudo-label diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11195196758228496,
+        "bias": 0.004741567313976776
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12150725769435425,
+          "bias": 0.028924102796002438
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11239877142752332,
+          "bias": -0.008630891850974664
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11339140251701806,
+          "bias": -0.01749573504498703
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10326256273446195,
+          "bias": 0.016960213658139375
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold0\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold1\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold2\\val_private.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold3\\val_private.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_labelled_teacher": {
+      "name": "AWS_labelled_teacher",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11301374762883246,
+        "bias": 0.005091217517062041
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1222611064447315,
+          "bias": 0.03161811645197241
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11146593135655462,
+          "bias": -0.009389112229764098
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11505832576681195,
+          "bias": -0.01684868944387019
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.1051956264332772,
+          "bias": 0.016089005708609612
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_labelled_teacher.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_2x2": {
+      "name": "AWS_2x2",
+      "scope": "strict OOF",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11149281234427104,
+        "bias": 0.004235321258511829
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11879782627709655,
+          "bias": 0.02974928597778082
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11080667048620982,
+          "bias": -0.008009636740871004
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11385649109561044,
+          "bias": -0.019737812548184578
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.1043221426219167,
+          "bias": 0.016524321430751863
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_2x2.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_tiny": {
+      "name": "AWS_halfmean_tiny",
+      "scope": "transductive cross-half plain mean diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11184965221066283,
+        "bias": 0.005927914661448137
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12185082737661711,
+          "bias": 0.03168226114724812
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11132129337742099,
+          "bias": -0.009378548609186537
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1133620473809326,
+          "bias": -0.01514144230063424
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10334208156539613,
+          "bias": 0.01711250029076885
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_tiny.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xh12a_s42": {
+      "name": "AWS_flip_xh12a_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11167994662363157,
+        "bias": 0.005753694425365465
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12180876450912236,
+          "bias": 0.032797800934879405
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.10963085345883335,
+          "bias": -0.008355917523828754
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11411702526176191,
+          "bias": -0.017420367776259722
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10305990045589546,
+          "bias": 0.01734182563511078
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12a_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xh12b_s42": {
+      "name": "AWS_flip_xh12b_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.1131362042493747,
+        "bias": 0.005782986162870358
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12169421207311555,
+          "bias": 0.02936692883805225
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11272285780438075,
+          "bias": -0.01197303284260393
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11549100925164109,
+          "bias": -0.012504123019673526
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10483897310114478,
+          "bias": 0.017251995787841146
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xh12b_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_TTA_tiny": {
+      "name": "AWS_halfmean_TTA_tiny",
+      "scope": "transductive cross-half mean+mirror diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11157582747492069,
+        "bias": 0.005848127477783024
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12124588157312961,
+          "bias": 0.03138231301685697
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11066778881740844,
+          "bias": -0.00977151189620144
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11352358882667431,
+          "bias": -0.015051843849300433
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.103119223454758,
+          "bias": 0.017204705501122408
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_TTA_tiny.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_small": {
+      "name": "AWS_halfmean_small",
+      "scope": "transductive cross-half plain mean diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11159292284462077,
+        "bias": 0.005783029051468922
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12116641508970377,
+          "bias": 0.035676242478834955
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11241048657363006,
+          "bias": -0.010567658095674282
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11189946813835527,
+          "bias": -0.016998491440594423
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10380719091667744,
+          "bias": 0.016377304294164494
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_small.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xcnxs12a_s42": {
+      "name": "AWS_flip_xcnxs12a_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11227994968915764,
+        "bias": 0.0050130744946308625
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11936827563405643,
+          "bias": 0.032985842217206955
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11251215153991335,
+          "bias": -0.007481446855858062
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11475551660621179,
+          "bias": -0.019047729426055808
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10459551792563887,
+          "bias": 0.01586635756929574
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12a_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xcnxs12b_s42": {
+      "name": "AWS_flip_xcnxs12b_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11342500228825649,
+        "bias": 0.006448588099673706
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12211904780636494,
+          "bias": 0.03437559940808698
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11358389754145448,
+          "bias": -0.011593242376347995
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11552851311292615,
+          "bias": -0.01435204423520955
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10492329304489198,
+          "bias": 0.017499308822333175
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xcnxs12b_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_TTA_small": {
+      "name": "AWS_halfmean_TTA_small",
+      "scope": "transductive cross-half mean+mirror diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11159645209877216,
+        "bias": 0.005756930174310604
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1202837437291023,
+          "bias": 0.034678481645740965
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11223696401888233,
+          "bias": -0.010052501355888655
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11276550532672767,
+          "bias": -0.016849189135613552
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10374515798178263,
+          "bias": 0.016530068744989475
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_TTA_small.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_tiny2": {
+      "name": "AWS_halfmean_tiny2",
+      "scope": "transductive cross-half plain mean diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11146499508913425,
+        "bias": 0.006455397602247953
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12117593105839282,
+          "bias": 0.03360276913275844
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11188473281718488,
+          "bias": -0.010457881561122791
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11248404247090601,
+          "bias": -0.015510515975000288
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10309666248902648,
+          "bias": 0.01846927370064199
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_tiny2.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_x2h12a_s42": {
+      "name": "AWS_flip_x2h12a_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11092273644840636,
+        "bias": 0.007501336715067243
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12031452115684367,
+          "bias": 0.0329989555527662
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11070729172391174,
+          "bias": -0.008432083575125853
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11270818887882612,
+          "bias": -0.013703356715934811
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10241784911376736,
+          "bias": 0.01934985735738829
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12a_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_x2h12b_s42": {
+      "name": "AWS_flip_x2h12b_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11224498248344211,
+        "bias": 0.005146880974976913
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12133025418445184,
+          "bias": 0.03185160221733545
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11158470986833106,
+          "bias": -0.012782358833470961
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11528921780409164,
+          "bias": -0.017033415243924797
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.1029635778830365,
+          "bias": 0.01825003741020834
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\x2h12b_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_TTA_tiny2": {
+      "name": "AWS_halfmean_TTA_tiny2",
+      "scope": "transductive cross-half mean+mirror diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11103858212381308,
+        "bias": 0.006389753223635016
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12045117062976152,
+          "bias": 0.03301402400890464
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.1110311859256991,
+          "bias": -0.010532551382710599
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11275983994781354,
+          "bias": -0.015439450977465047
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10245335894793768,
+          "bias": 0.018634610542220154
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_TTA_tiny2.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_tiny22k": {
+      "name": "AWS_halfmean_tiny22k",
+      "scope": "transductive cross-half plain mean diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11145814937800545,
+        "bias": 0.00540707085660203
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12120090438499921,
+          "bias": 0.03303937885425593
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11218546614227295,
+          "bias": -0.00785609548446591
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11350225063392408,
+          "bias": -0.01957683365363132
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10181113775698283,
+          "bias": 0.017800396409026243
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_tiny22k.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xk12a_s42": {
+      "name": "AWS_flip_xk12a_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11219323821614872,
+        "bias": 0.004820331737256236
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12137599576946788,
+          "bias": 0.033038760710954664
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11394043012707968,
+          "bias": -0.01003034194649363
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.1140991791163632,
+          "bias": -0.01971354418702905
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10249018405686774,
+          "bias": 0.017317013849482418
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12a_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xk12b_s42": {
+      "name": "AWS_flip_xk12b_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11356697450970163,
+        "bias": 0.0058692922847725475
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12288688116835315,
+          "bias": 0.03431514869106443
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11624280559479656,
+          "bias": -0.009908483358468017
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11476343524845324,
+          "bias": -0.017281719383676696
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10389898661396824,
+          "bias": 0.017455700759701032
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xk12b_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_TTA_tiny22k": {
+      "name": "AWS_halfmean_TTA_tiny22k",
+      "scope": "transductive cross-half mean+mirror diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.1114475581865358,
+        "bias": 0.00537594143380821
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1208039077102491,
+          "bias": 0.03335816677763274
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11288601874807734,
+          "bias": -0.008912754068473368
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11320731965693988,
+          "bias": -0.019037232719492096
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10195122167479696,
+          "bias": 0.017593376856808986
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_TTA_tiny22k.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_small22k": {
+      "name": "AWS_halfmean_small22k",
+      "scope": "transductive cross-half plain mean diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11084323061794359,
+        "bias": 0.0048787186730931305
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1179049727347313,
+          "bias": 0.028466100038917443
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11296827918745882,
+          "bias": -0.007915416778633201
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11350982284539324,
+          "bias": -0.01834144516514735
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10177505368314282,
+          "bias": 0.01808421585665903
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_small22k.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xks12a_s42": {
+      "name": "AWS_flip_xks12a_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11186023446053707,
+        "bias": 0.004970337374593103
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.1173097032498395,
+          "bias": 0.029580900258390528
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11411115172152676,
+          "bias": -0.006199844239167642
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11480073590535465,
+          "bias": -0.020792223948081636
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10367949977818754,
+          "bias": 0.01892153411119434
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12a_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_flip_xks12b_s42": {
+      "name": "AWS_flip_xks12b_s42",
+      "scope": "transductive cross-half mirrored-view diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.1122111854508721,
+        "bias": 0.0049499646299393015
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.12062605724958826,
+          "bias": 0.029628842783852628
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11225869909576418,
+          "bias": -0.008810580794284682
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11450861374190249,
+          "bias": -0.016610197307990984
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10379241731464256,
+          "bias": 0.016424358382895323
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold0\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold1\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold2\\val_private_flip.csv",
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\aws_export\\snap_or_retake_finished_experiments_20261209_1923\\experiments\\fast\\runs\\xks12b_s42\\fold3\\val_private_flip.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_halfmean_TTA_small22k": {
+      "name": "AWS_halfmean_TTA_small22k",
+      "scope": "transductive cross-half mean+mirror diagnostic",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11069107407059031,
+        "bias": 0.004919434837679666
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11763245427659151,
+          "bias": 0.02903548578001951
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11239421551022719,
+          "bias": -0.007710314647679682
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11320640124750683,
+          "bias": -0.01852132789659183
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10214397108818145,
+          "bias": 0.01787858105185193
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_halfmean_TTA_small22k.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_public0p12380": {
+      "name": "AWS_public0p12380",
+      "scope": "transductive cross-half ensemble diagnostic; actual public record separately verified",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11043453814491919,
+        "bias": 0.005840874943917898
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11946563065776802,
+          "bias": 0.033683557477426074
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11124884973974708,
+          "bias": -0.00983260226902425
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11190110811538823,
+          "bias": -0.017108624277523608
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10189219576104103,
+          "bias": 0.017586018714672823
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_public0p12380.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    },
+    "AWS_later22k_small_ensemble": {
+      "name": "AWS_later22k_small_ensemble",
+      "scope": "transductive cross-half ensemble diagnostic; no later public score established",
+      "rows": 1841,
+      "scored_n": 1794,
+      "folds": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "pooled": {
+        "n": 1794,
+        "rmse": 0.11006631874808692,
+        "bias": 0.0055617098317075845
+      },
+      "per_fold": {
+        "0": {
+          "n": 380,
+          "rmse": 0.11850708467505537,
+          "bias": 0.031802558855518914
+        },
+        "1": {
+          "n": 326,
+          "rmse": 0.11123794111051226,
+          "bias": -0.009051873366287926
+        },
+        "2": {
+          "n": 526,
+          "rmse": 0.11193486557264376,
+          "bias": -0.01766600386451637
+        },
+        "3": {
+          "n": 562,
+          "rmse": 0.10134796956354317,
+          "bias": 0.01803552281696031
+        }
+      },
+      "prediction_column": "pred",
+      "files": [
+        "data\\work\\round_notes\\2026-12-11_stage1_evidence\\recomputed_predictions\\AWS_later22k_small_ensemble.csv"
+      ],
+      "validation": "IDs/uniqueness/official folds/targets/eval_ok/finite range/scored coverage checked"
+    }
+  }
+}

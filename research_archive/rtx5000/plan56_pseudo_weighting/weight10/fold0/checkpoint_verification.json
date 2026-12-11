@@ -1,0 +1,8 @@
+{
+  "checkpoint_reload_batch2": "exact",
+  "fp16_batch1_vs2_max_difference": 0.00017327070236206055,
+  "fp16_absolute_tolerance": 0.0005,
+  "fp32_batch1_vs2_max_difference": 4.172325134277344e-07,
+  "fp32_absolute_tolerance": 2e-05,
+  "final_test_batch_size": 1
+}

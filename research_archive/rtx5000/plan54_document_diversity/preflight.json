@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "official_validation_images": 380,
+  "reduced_images_each": 733,
+  "all_settings_match_parent": true,
+  "initialization": "fresh verified ImageNet V1 features, new head as parent",
+  "reduced_updates_each": 264,
+  "joint_family_usability_bin_counts_identical": true,
+  "arms": {
+    "half_pages": {
+      "images": 733,
+      "pages": 25,
+      "steps_per_epoch": 22,
+      "training_prior_mean": 0.75786343792633,
+      "ids_sha256": "19a5c26ef36545bdbb84086a5a54c73fdabd8f690262bea108b7b9a9fb7acbb0"
+    },
+    "all_pages_matched_images": {
+      "images": 733,
+      "pages": 50,
+      "steps_per_epoch": 22,
+      "training_prior_mean": 0.7556577080491133,
+      "ids_sha256": "3c07695435fbae739d7723c5da2daafbcaa89d45c8a1a3b32c6c568d062dcc37"
+    }
+  }
+}

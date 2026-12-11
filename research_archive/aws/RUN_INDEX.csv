@@ -1,0 +1,42 @@
+run,runner,arch,epochs,lr,seed,folds,pooled_rmse_reported,pseudo_teacher,source_hash,note
+c2_s42,fast2,convnext_tiny,5,0.0002,42,123,0.117504,,53be9b35888b5dfd,"fast2 control: LR 2e-4, 5 ep, 4 folds"
+c2_s43,fast2,convnext_tiny,5,0.0002,43,123,0.122696,,53be9b35888b5dfd,fast2 control seed 43 (ensemble member / noise)
+c5_s42,fast,convnext_tiny,5,0.0001,42,2,0.128392,,b1650230676e9b8a,"control: parent ConvNeXt1024 LR1e-4, 5 epochs"
+c5_s43,fast,convnext_tiny,5,0.0001,43,2,0.12688,,660c66190860c38c,control seed 43 (noise floor)
+c5_s44,fast,convnext_tiny,5,0.0001,44,2,0.1356,,0764a178ff50fc33,"control seed 44 (noise floor, ensemble check)"
+cnxs12_s42,fast2,convnext_small,12,0.0001,42,123,0.114749,,53be9b35888b5dfd,"ConvNeXt-Small with the long recipe (LR 1e-4, 12 ep)"
+cnxs12plTS_s42,fast2,convnext_small,12,0.0001,42,123,0.112301,h12_s42+cnxs12_s42,53be9b35888b5dfd,Small long recipe + fold-safe pseudo-labels; teacher = mean of labelled-only Tiny+Small
+cnxs_s42,fast2,convnext_small,5,0.0002,42,123,0.11848,,53be9b35888b5dfd,"ConvNeXt-Small backbone, LR 2e-4, mb 4, 5 ep (architecture-diverse member)"
+cnxspl7_s47,fast2,convnext_small,5,0.0002,47,123,0.11576,c2_s42+c2_s43+e8_s42+pl3t_s44+cnxs_s42+h12_s42+pl4t_s45,53be9b35888b5dfd,"ConvNeXt-Small + fold-safe pseudo-labels (7-member teacher), weight .5"
+dp1_s42,fast,convnext_tiny,5,0.0001,42,2,0.128108,,0764a178ff50fc33,stochastic depth 0.1 (linear per block) during training
+e8_s42,fast2,convnext_tiny,8,0.0002,42,123,0.118972,,53be9b35888b5dfd,8 epochs instead of 5 (LR 2e-4)
+h12_s42,fast2,convnext_tiny,12,0.0001,42,123,0.115989,,53be9b35888b5dfd,"matched-machine handoff recipe: LR 1e-4, 12 ep (fast2 pipeline)"
+h12plTS_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112753,h12_s42+cnxs12_s42,53be9b35888b5dfd,"Tiny long recipe + fold-safe pseudo-labels; teacher = mean of labelled-only Tiny+Small (h12_s42, cnxs12_s42)"
+llrd75_s42,fast,convnext_tiny,5,0.0001,42,2,0.13098,,0764a178ff50fc33,layer-wise LR decay 0.75 per ConvNeXt stage
+lr2_s42,fast,convnext_tiny,5,0.0002,42,2,0.126274,,0764a178ff50fc33,LR 2e-4 instead of 1e-4 (slower fitting hurt in dp1/llrd/r1536)
+lr2_s43,fast,convnext_tiny,5,0.0002,43,2,0.121445,,0764a178ff50fc33,"seed check: LR 2e-4, seed 43"
+lr2_s44,fast,convnext_tiny,5,0.0002,44,2,0.131031,,0764a178ff50fc33,"seed check: LR 2e-4, seed 44"
+lr3_s42,fast,convnext_tiny,5,0.0003,42,2,0.132274,,8bd51cf457cd644d,LR 3e-4 (LR trend check after lr2 pass)
+pl3t_s44,fast2,convnext_tiny,5,0.0002,44,123,0.11735,c2_s42+c2_s43+e8_s42,53be9b35888b5dfd,"fold-safe pseudo-labels, 3-model teacher c2_s42+c2_s43+e8_s42, weight .5"
+pl4t_s45,fast2,convnext_tiny,5,0.0002,45,123,0.114641,c2_s42+c2_s43+e8_s42+pl3t_s44,53be9b35888b5dfd,"pseudo-label round 2: 4-model teacher incl. pl3t_s44, weight .5"
+pl5_s42,fast,convnext_tiny,5,0.0001,42,2,0.126004,c5_s42,0764a178ff50fc33,"fold-safe pseudo-labelled test photos (teacher c5_s42), weight .5"
+pl5_s43,fast,convnext_tiny,5,0.0001,43,2,0.128023,c5_s43,0764a178ff50fc33,"seed check: pseudo-labels, student seed 43, teacher c5_s43, weight .5"
+pl7t_s48,fast2,convnext_tiny,5,0.0002,48,123,0.114717,c2_s42+c2_s43+e8_s42+pl3t_s44+cnxs_s42+h12_s42+pl4t_s45,53be9b35888b5dfd,"pseudo-label round 3: teacher = all 7 completed members, weight .5"
+r1536_s42,fast,convnext_tiny,5,0.0001,42,2,0.132981,,660c66190860c38c,input/cache 1536 instead of 1024
+r15_s42,fast2,convnext_tiny,5,0.0002,42,123,0.128673,,53be9b35888b5dfd,"1536 input, LR 2e-4, mb 4, 5 ep"
+readpool5_s42,fast,convnext_tiny,5,0.0001,42,2,0.130304,,b1650230676e9b8a,readability-weighted spatial pooling head (softmax text-mass x local readability)
+x2h12_s42,fast2,convnext_tiny,12,0.0001,42,123,0.11204,xh12_s42+xcnxs12_s42,cd4170a75d211627,cross-half pseudo combination of x2h12a_s42 + x2h12b_s42 (each photo predicted by the run that never saw it)
+x2h12a_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112007,xh12_s42+xcnxs12_s42,cd4170a75d211627,"cross-half pseudo round 2 (teacher xh12+xcnxs12 routed), half 0, Tiny long recipe; val contaminated, use xps_combine"
+x2h12b_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112066,xh12_s42+xcnxs12_s42,cd4170a75d211627,"cross-half pseudo round 2 (teacher xh12+xcnxs12 routed), half 1, Tiny long recipe; val contaminated, use xps_combine"
+xcnxs12_s42,fast2,convnext_small,12,0.0001,42,123,0.112605,h12_s42+cnxs12_s42,cd4170a75d211627,cross-half pseudo combination of xcnxs12a_s42 + xcnxs12b_s42 (each photo predicted by the run that never saw it)
+xcnxs12a_s42,fast2,convnext_small,12,0.0001,42,123,0.112282,h12_s42+cnxs12_s42,cd4170a75d211627,"cross-half pseudo, half 0, Small long recipe; val score contaminated, use xps_combine"
+xcnxs12b_s42,fast2,convnext_small,12,0.0001,42,123,0.112622,h12_s42+cnxs12_s42,cd4170a75d211627,"cross-half pseudo, half 1, Small long recipe; val score contaminated, use xps_combine"
+xh12_s42,fast2,convnext_tiny,12,0.0001,42,123,0.111832,h12_s42+cnxs12_s42,cd4170a75d211627,cross-half pseudo combination of xh12a_s42 + xh12b_s42 (each photo predicted by the run that never saw it)
+xh12a_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112515,h12_s42+cnxs12_s42,cd4170a75d211627,"cross-half pseudo, half 0 (pool = test + fold-k val), Tiny long recipe; val score here is contaminated, use xps_combine"
+xh12b_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112733,h12_s42+cnxs12_s42,cd4170a75d211627,"cross-half pseudo, half 1 (pool = test + fold-k val), Tiny long recipe; val score here is contaminated, use xps_combine"
+xk12_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112906,h12_s42+cnxs12_s42,ba67b6902c2b25f3,cross-half pseudo combination of xk12a_s42 + xk12b_s42 (each photo predicted by the run that never saw it)
+xk12a_s42,fast2,convnext_tiny,12,0.0001,42,123,0.112303,h12_s42+cnxs12_s42,ba67b6902c2b25f3,"ImageNet-22k init; cross-half pseudo half 0, Tiny long recipe; val contaminated, use xps_combine"
+xk12b_s42,fast2,convnext_tiny,12,0.0001,42,123,0.11291,h12_s42+cnxs12_s42,ba67b6902c2b25f3,"ImageNet-22k init; cross-half pseudo half 1, Tiny long recipe; val contaminated, use xps_combine"
+xks12_s42,fast2,convnext_small,12,0.0001,42,0123,0.111879,h12_s42+cnxs12_s42,4211cae074f32e25,cross-half pseudo combination of xks12a_s42 + xks12b_s42 (each photo predicted by the run that never saw it)
+xks12a_s42,fast2,convnext_small,12,0.0001,42,123,0.112237,h12_s42+cnxs12_s42,4211cae074f32e25,"ImageNet-22k init Small; cross-half pseudo half 0; val contaminated, use xps_combine"
+xks12b_s42,fast2,convnext_small,12,0.0001,42,123,0.111952,h12_s42+cnxs12_s42,4211cae074f32e25,"ImageNet-22k init Small; cross-half pseudo half 1; val contaminated, use xps_combine"

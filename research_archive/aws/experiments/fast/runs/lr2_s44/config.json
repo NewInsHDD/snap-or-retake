@@ -1,0 +1,21 @@
+{
+ "name": "lr2_s44",
+ "note": "seed check: LR 2e-4, seed 44",
+ "epochs": 5,
+ "head": "meanmax",
+ "lr": 0.0002,
+ "seed": 44,
+ "cache_size": 1024,
+ "image_size": 1024,
+ "channels_last": false,
+ "batch_size": 32,
+ "micro_batch_size": 2,
+ "weight_decay": 0.01,
+ "warmup": 0.1,
+ "max_shift": 16,
+ "precision": "fp16",
+ "workers": 3,
+ "source_hash": "0764a178ff50fc33",
+ "weights_sha256_prefix": "983f1562",
+ "torch": "2.10.0+cu128"
+}

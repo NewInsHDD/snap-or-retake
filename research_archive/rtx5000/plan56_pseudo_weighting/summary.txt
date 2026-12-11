@@ -1,0 +1,23 @@
+Experiment56: strict-fold pseudo-label weight comparison, parent Exp52. Separate mean(real squared error) + weight*mean(pseudo squared error). Original Exp52 used pseudo SSE/real batch size, so the normalized0.2 control is rerun. Ordinary controls reuse matching Exp38 final checkpoints/predictions; original52 historical outputs included separately. Training RMSE is in-sample, validation RMSE uses untouched official folds and eval_ok=1 unless marked all. Pseudo loss measures agreement with teacher estimates, not measured usability. Unfamiliarity quartiles are fixed from the584-feature audit. Teacher36/38/34 weights50/30/20 are fold-specific; no all-data teacher. Strongest available fixed local OOF reference is25%36+50%38+15%32+10%34; public0.12481 teacher from other workspace is unavailable. Ensemble comparisons are validation-only exploratory results, not public scores. Test inference uses frozen checkpoint, batch1, no network and no other photograph. Confidence variant is prepared, not launched; all1628 photos retained. Teacher agreement cannot detect shared teacher errors. New model weights remain on HDD and are listed with hashes in checkpoint_manifest.json; analysis ZIP contains results, configurations, code and predictions. Partial fold results are not full OOF. Full-four-fold results after choosing a weight on folds0/2 are adaptive exploratory results. Existing checkpoints/submissions unchanged.
+
+       fold    model   scope   n     rmse      bias
+          0 ordinary     all 380 0.120401  0.018649
+          0 ordinary eval_ok 380 0.120401  0.018649
+          0 weight02     all 380 0.119853  0.027213
+          0 weight02 eval_ok 380 0.119853  0.027213
+          0 weight05     all 380 0.117032  0.019237
+          0 weight05 eval_ok 380 0.117032  0.019237
+          0 weight10     all 380 0.117854  0.019818
+          0 weight10 eval_ok 380 0.117854  0.019818
+          1 ordinary     all 373 0.119625  0.002700
+          1 ordinary eval_ok 326 0.118386 -0.002720
+          2 ordinary     all 526 0.125440 -0.021949
+          2 ordinary eval_ok 526 0.125440 -0.021949
+          3 ordinary     all 562 0.108208  0.018786
+          3 ordinary eval_ok 562 0.108208  0.018786
+completed_0 ordinary eval_ok 380 0.120401  0.018649
+completed_0 weight02 eval_ok 380 0.119853  0.027213
+completed_0 ordinary eval_ok 380 0.120401  0.018649
+completed_0 weight05 eval_ok 380 0.117032  0.019237
+completed_0 ordinary eval_ok 380 0.120401  0.018649
+completed_0 weight10 eval_ok 380 0.117854  0.019818

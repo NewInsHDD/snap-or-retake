@@ -1,0 +1,34 @@
+{
+  "parent": 52,
+  "pilot_order": [
+    [
+      0,
+      "weight02"
+    ],
+    [
+      0,
+      "weight05"
+    ],
+    [
+      0,
+      "weight10"
+    ],
+    [
+      2,
+      "weight02"
+    ],
+    [
+      2,
+      "weight05"
+    ],
+    [
+      2,
+      "weight10"
+    ]
+  ],
+  "ordinary_control": "Reuse exact successful Exp38 matching folds. Exp52 fold2 ordinary control reproduced38 exactly.",
+  "extension_rule": "Extend best add20 ensemble candidate among0.5/1.0 if no pilot fold degrades >0.002 vs0.2 AND either pooled standalone improves both ordinary and0.2 by0.0005 OR fixed20% ensemble addition improves reference and0.2 addition by0.0002. Extend selected higher weight and0.2 control to folds1/3.",
+  "confidence_status": "Prepared only; separate experiment using per-image teacher disagreement. Base weight0.5; floor raw reliability0.25, SD scale0.05, mean normalization. All1628 retained.",
+  "inference": "Frozen model; one photograph per batch; offline; no cross-photo features.",
+  "preservation": "New HDD directory; existing artifacts read-only."
+}

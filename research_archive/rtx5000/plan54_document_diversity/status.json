@@ -1,0 +1,15 @@
+{
+  "stage": "complete",
+  "fold": 0,
+  "wandb": "disabled",
+  "scores": {
+    "full_baseline": 0.12040145502165783,
+    "half_pages": 0.13378461164289246,
+    "all_pages_matched_images": 0.12651367539071023
+  },
+  "all_pages_minus_half_pages_rmse": -0.007270936252182225,
+  "controlled_reduced_updates_each": 264,
+  "full_baseline_updates": 540,
+  "validation_n": 380,
+  "interpretation": "One selection seed and one held-out fold. The reduced-data comparison controls photo count and optimizer updates. The full baseline comparison also changes optimizer opportunities."
+}

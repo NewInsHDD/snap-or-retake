@@ -1,0 +1,9 @@
+{
+  "stage": "stopped_by_user",
+  "wandb": "disabled",
+  "updated_unix": 1796599923.7361627,
+  "variant": "weight02",
+  "fold": 2,
+  "stopped_unix": 1796600469.0250442,
+  "reason": "User cancelled remaining pseudo-label GPU work; preserve all completed artifacts."
+}

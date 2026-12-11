@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "parent_fold2_batch_stream_exact": true,
+  "real_loss": 0.12978699803352356,
+  "pseudo_loss": 0.09753537674744923,
+  "pseudo_contribution": 0.04876768837372462,
+  "gpu_name": "NVIDIA RTX 5000 Ada Generation",
+  "peak_gpu_bytes": 2900307456,
+  "full_encoder_gradient": true,
+  "baseline_report_passed": true
+}

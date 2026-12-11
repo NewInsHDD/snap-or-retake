@@ -1,0 +1,6 @@
+{
+  "stage": "failed",
+  "wandb": "disabled",
+  "updated_unix": 1796596911.5034986,
+  "error": "Traceback (most recent call last):\n  File \"/workspace/run56.py\", line 19, in <module>\n    for variant in ['weight02','weight05','weight10']:train(variant,fold)\n                                                      ^^^^^^^^^^^^^^^^^^^\n  File \"/workspace/run56.py\", line 12, in train\n    run('student56.py',{**os.environ,'EXPERIMENT_DIR':str(dest)},dest/f'logs/fold{fold}.log')\n  File \"/workspace/run56.py\", line 7, in run\n    with log.open('w') as stream:subprocess.run([sys.executable,'-u',script],env=env,stdout=stream,stderr=subprocess.STDOUT,check=True)\n                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/opt/conda/lib/python3.11/subprocess.py\", line 571, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command '['/opt/conda/bin/python', '-u', 'student56.py']' returned non-zero exit status 1.\n"
+}

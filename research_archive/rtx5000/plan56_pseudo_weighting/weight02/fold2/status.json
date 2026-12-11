@@ -1,0 +1,6 @@
+{
+  "stage": "training",
+  "fold": 2,
+  "epoch": 8,
+  "pseudo_weight": 0.2
+}

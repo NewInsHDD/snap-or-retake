@@ -1,0 +1,47 @@
+{
+  "passed": true,
+  "fold": 2,
+  "real_training_images": 1315,
+  "heldout_images": 526,
+  "pseudo_training_images": 1628,
+  "updates_per_epoch": 41,
+  "pseudo_batch_size": 40,
+  "real_batch_size": 32,
+  "epochs": 12,
+  "total_optimizer_updates": 492,
+  "teacher_components": [
+    {
+      "experiment": 36,
+      "weight": 0.5,
+      "fold": 2,
+      "test_predictions": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261204_plan36_convnext1536/predictions/fold2_test.csv",
+      "prediction_sha256": "0b15266cecb1bd7339f1d6401426347fdcaf2f16b6730e876430b994eccc0716",
+      "checkpoint": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261204_plan36_convnext1536/checkpoints/convnext1536_fold2_seed42.pt",
+      "checkpoint_sha256": "b30a612a8b4a195e8807eb2980830ba0db6e8ddbe19cd7ab2363b40b5088a5d8"
+    },
+    {
+      "experiment": 38,
+      "weight": 0.3,
+      "fold": 2,
+      "test_predictions": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261205_plan38_convnext_full1024/predictions/fold2_test.csv",
+      "prediction_sha256": "872d56f78d9581f1c51adbc548560fb84b4ae42acec367630c595a4f8a6aaa5b",
+      "checkpoint": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261205_plan38_convnext_full1024/checkpoints/convnext1024_fold2_seed42.pt",
+      "checkpoint_sha256": "e0b1a83df990ca4ab1497dcf0559b8c954264be1ce7262f7958c0c449b9e69b2"
+    },
+    {
+      "experiment": 34,
+      "weight": 0.2,
+      "fold": 2,
+      "test_predictions": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261204_plan34_mobile1536_course/predictions/fold2_test.csv",
+      "prediction_sha256": "8471ef10794a65de950c67c47177da0a1b2b1e46af2509a7d576794e58815ce6",
+      "checkpoint": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261204_plan34_mobile1536_course/checkpoints/mobile1536_fold2_seed42.pt",
+      "checkpoint_sha256": "aed9f5dc6031c17a1ad71ae736fed18a22fa5c81f28a06d4eaf648970e7a198f"
+    }
+  ],
+  "weighted_gradients_match_full_objective": true,
+  "teacher_uses_heldout_fold_labels": false,
+  "all_data_teacher_used": false,
+  "objective": "(sum(real squared errors)+0.2*sum(pseudo squared errors))/real_batch_size",
+  "control_pseudo_weight": 0,
+  "candidate_pseudo_weight": 0.2
+}

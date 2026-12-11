@@ -1,0 +1,22 @@
+{
+  "stage": "complete",
+  "fold": 0,
+  "pseudo_weight": 0.5,
+  "val_rmse": 0.1170317732391243,
+  "training_epochs_seconds": 916.7900698379672,
+  "finalization_seconds": 12.127336828998523,
+  "checkpoint_reload": {
+    "checkpoint_reload_batch2": "exact",
+    "fp16_batch1_vs2_max_difference": 0.0001105964183807373,
+    "fp16_absolute_tolerance": 0.0005,
+    "fp32_batch1_vs2_max_difference": 2.384185791015625e-07,
+    "fp32_absolute_tolerance": 2e-05,
+    "final_test_batch_size": 1
+  },
+  "peak_gpu_bytes": 3137709568,
+  "supervised_contribution": 0.00081631387273,
+  "pseudo_contribution": 0.0001758542422112,
+  "real_training_rows": 1461,
+  "pseudo_training_rows": 1628,
+  "skipped_updates_total": 0
+}

@@ -1,0 +1,54 @@
+data:
+  cache_size: 1024
+  image_size: 1024
+  raw: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/data/raw
+  work: /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/data/work/reference
+description: weight05 fold3
+experiment_number: 56
+model:
+  encoder_lr_scale: 1.0
+  encoder_micro_batch: 2
+  train_from: 0
+  type: convnext_tiny_tail
+  weights: ConvNeXt_Tiny_Weights.IMAGENET1K_V1
+pseudo_label:
+  fold: 3
+  weight: 0.5
+  confidence: false
+  objective: mean(real squared errors) + weight * mean(confidence * pseudo squared
+    errors)
+  sampling: one shuffled pass over all test photos per epoch; one batch per labeled
+    optimizer update
+  teacher: 'fold3: 50% Exp36 + 30% Exp38 + 20% Exp34'
+report:
+  bias_definition: prediction_minus_target
+  diagnostic_ids: inputs/photo_audit_ids.txt
+  target_bin_edges:
+  - 0.0
+  - 0.2
+  - 0.4
+  - 0.6
+  - 0.8
+  - 1.0
+  train_metric: epoch_end_unaugmented_all_training_rows
+  train_rmse_epochs:
+  - 6
+  - 12
+seed: 42
+split:
+  column: group_strict
+  n_folds: 4
+train:
+  amp: true
+  batch_size: 32
+  epochs: 12
+  lr: 0.0003
+  max_shift: 16
+  micro_batch_size: 2
+  num_workers: 2
+  precision: fp16
+  progress_every: 10
+  warmup: 0.1
+  weight_decay: 0.01
+wandb:
+  project: snap-or-retake

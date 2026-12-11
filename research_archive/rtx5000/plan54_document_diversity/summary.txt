@@ -1,0 +1,14 @@
+Fold0 page-diversity pilot. Both reduced runs start from ImageNet V1 and use the fully fine-tuned ConvNeXt1024 recipe, 12 epochs, LR0.0003, weight decay0.01, batch32/micro2, identical augmentations and last-epoch policy. Half-pages arm contains733 photos from25 pages, and all-pages arm733 photos from50 pages. The50% page subset was chosen with fixed seed42 using training-only family/target balance among2000 candidates. Photograph selection uses seed43 and exact family-by-usability-decile counts matched to the half-pages arm, with every page represented. Selected IDs and metadata are exported. Both have22 updates/epoch and264 total updates; skipped updates were checked to be zero. The original full training baseline has1461 photos from50 pages and540 total updates. A full-versus-reduced comparison therefore includes both image count and update-count effects. Data-dependent head-bias initialization follows the parent training-target mean in each subset; its value is recorded. Official validation IDs, labels and fold assignment stay fixed. Common unfamiliarity quartiles come from the full training-portion feature audit, so every arm is compared on identical validation subgroups. Real training RMSE is evaluated at epochs6 and12; validation every epoch. Successful old checkpoints remain separate from this experiment.
+{
+  "fold": 0,
+  "scores": {
+    "full_baseline": 0.12040145502165783,
+    "half_pages": 0.13378461164289246,
+    "all_pages_matched_images": 0.12651367539071023
+  },
+  "all_pages_minus_half_pages_rmse": -0.007270936252182225,
+  "controlled_reduced_updates_each": 264,
+  "full_baseline_updates": 540,
+  "validation_n": 380,
+  "interpretation": "One selection seed and one held-out fold. The reduced-data comparison controls photo count and optimizer updates. The full baseline comparison also changes optimizer opportunities."
+}

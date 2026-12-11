@@ -1,0 +1,22 @@
+{
+  "h12plTS_s42": {
+    "pseudo_pool_seen": {
+      "n": 6512,
+      "rms_student_minus_teacher": 0.014775742068392222
+    },
+    "outer_validation_unseen": {
+      "n": 1794,
+      "rms_student_minus_teacher": 0.02784737934420616
+    }
+  },
+  "cnxs12plTS_s42": {
+    "pseudo_pool_seen": {
+      "n": 6512,
+      "rms_student_minus_teacher": 0.014988649911807697
+    },
+    "outer_validation_unseen": {
+      "n": 1794,
+      "rms_student_minus_teacher": 0.030573139589151813
+    }
+  }
+}

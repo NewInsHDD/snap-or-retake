@@ -1,0 +1,5 @@
+{
+  "cause": "Post-training cross-batch FP16 tolerance2e-6 rejected3.0517578e-5 numerical difference; batch2 checkpoint reload passed exactly.",
+  "change": "Separate checkpoint finalization supports resuming trained checkpoints. Same-batch exact reload, cross-batch FP16 tolerance5e-4 plus FP32 cross-batch tolerance2e-5. Training and validation recipe unchanged.",
+  "preserved": "First completed12-epoch checkpoint, validation predictions, curves and all original failure logs."
+}

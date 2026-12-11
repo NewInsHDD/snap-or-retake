@@ -1,0 +1,10 @@
+Fold 2 pseudo-label pilot. Student is fully fine-tuned ImageNet ConvNeXt-Tiny 1024, initialized from pretrained weights in both runs. Teacher uses only fold-2 checkpoints from Exp36 (50%), Exp38 (30%) and Exp34 (20%), so its training labels exclude student validation fold2. Each run retains 41 labeled optimizer updates/epoch, effective labeled batch32, microbatch2 and the parent 12-epoch cosine schedule. The candidate visits all 1628 pseudo-labeled test photos once per epoch in 41 batches of up to40. Objective=(sum real squared error +0.2 sum pseudo squared error)/32. This retains the real-data loss scale and weights each pseudo photo at0.2. The control uses the same labeled batches and seed with no pseudo-label gradient. Pseudo examples add compute per optimizer update. Training RMSE at epochs6 and12 measures only real-labeled training photos. Pseudo-step RMSE measures agreement with teacher estimates, not measured OCR accuracy. Validation is on526 held-out fold2 photos; no all-data teacher is used. Final test predictions come from a single fold model and do not form a four-fold submission. Review this pilot before training additional folds.
+{
+  "fold": 2,
+  "control_rmse": 0.12544041463374497,
+  "pseudo_rmse": 0.12301524499753685,
+  "candidate_minus_control": -0.0024251696362081188,
+  "parent_exp38_rmse": 0.12544041463374497,
+  "reference_blend_rmse": 0.12145752219550503,
+  "scope": "One held-out fold pilot; no full OOF estimate"
+}

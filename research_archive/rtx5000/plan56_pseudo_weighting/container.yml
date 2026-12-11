@@ -1,0 +1,41 @@
+{
+  "services": {
+    "experiment": {
+      "image": "dl2026-student:latest",
+      "user": "1010:1001",
+      "working_dir": "/workspace",
+      "init": true,
+      "network_mode": "none",
+      "shm_size": "8gb",
+      "devices": [
+        "/dev/nvidia0:/dev/nvidia0",
+        "/dev/nvidiactl:/dev/nvidiactl",
+        "/dev/nvidia-uvm:/dev/nvidia-uvm"
+      ],
+      "environment": {
+        "EXPERIMENT_DIR": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan56_pseudo_weights",
+        "NVIDIA_VISIBLE_DEVICES": "void",
+        "OMP_NUM_THREADS": "4",
+        "PYTHONDONTWRITEBYTECODE": "1",
+        "PYTHONPATH": "/workspace",
+        "TMPDIR": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e56",
+        "TORCH_HOME": "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/.cache/torch",
+        "WANDB_DISABLED": "true",
+        "WANDB_MODE": "disabled",
+        "XFORMERS_DISABLED": "1"
+      },
+      "volumes": [
+        "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan56_pseudo_weights/source:/workspace:ro",
+        "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202:ro",
+        "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan56_pseudo_weights:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan56_pseudo_weights",
+        "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/.cache/nvidia-driver-580.196.07:/usr/local/nvidia/lib64:ro",
+        "/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e56:/mnt/10TB/szatmaris/snap-or-retake-temp-20261202/tmp/e56"
+      ],
+      "command": [
+        "bash",
+        "-c",
+        "exec python -u /workspace/run56.py > /mnt/10TB/szatmaris/snap-or-retake-temp-20261202/exploratory/20261206_plan56_pseudo_weights/run.log 2>&1"
+      ]
+    }
+  }
+}

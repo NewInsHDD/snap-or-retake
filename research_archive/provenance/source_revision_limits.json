@@ -1,0 +1,25 @@
+{
+  "aws_recorded_run_hashes": [
+    "0764a178ff50fc33",
+    "4211cae074f32e25",
+    "53be9b35888b5dfd",
+    "660c66190860c38c",
+    "8bd51cf457cd644d",
+    "b1650230676e9b8a",
+    "ba67b6902c2b25f3",
+    "cd4170a75d211627"
+  ],
+  "aws_available_source": "Archive-time snapshots only, preserved byte-for-byte; exact earlier revisions were not separately versioned.",
+  "aws_original_archive_statement": "Archive README reports archive-time combined source hash f7af6d57d69f8e15; verify the combined hash using the original runner function, not a single-file hash.",
+  "rtx_hash_mismatches": {
+    "52": [],
+    "54": [],
+    "56": []
+  },
+  "plan56_recovery": "Both source/ and recovery_20261207/source_run56.py + source_student56.py are retained with original fix.json; do not silently replace one with the other.",
+  "omitted_sensitive_records": [],
+  "not_included": "Raw data, image/page/photographer selections, OCR transcripts, per-image predictions, weights, feature matrices, caches, raw logs, notebooks with outputs and complete ZIP archives.",
+  "limitations": "No historical training was executed or certified. Source may retain absolute original paths, unused optional branches and dependencies requiring original private inputs. Some configs were prepared but never run.",
+  "aws_available_combined_hash_verified": "f7af6d57d69f8e15",
+  "aws_hash_verification_method": "Execute only the AST-extracted original source_hash function with pathlib/hashlib; no training modules imported. Archive-time fast2 combined hash matches its original README statement. Recorded earlier run hashes differ; those exact revisions are absent."
+}

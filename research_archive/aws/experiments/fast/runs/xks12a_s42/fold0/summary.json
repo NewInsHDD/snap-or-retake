@@ -1,0 +1,11 @@
+{
+ "fold": 0,
+ "val_rmse": 0.11697934767549191,
+ "trainable_params": 49456225,
+ "optimizer_lrs": [
+  0.0001
+ ],
+ "checkpoint_sha256": "2473ae86059558379007e6e441a1682b30381af1bebb28792bc639b237ddc336",
+ "amp_retries_total": 0,
+ "minutes": 37.738271166433215
+}

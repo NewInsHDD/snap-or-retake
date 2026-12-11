@@ -1,0 +1,3939 @@
+{
+  "base_commit": "bafa836025ce7947ea45daa979ae50dcbb3bcadf",
+  "files": [
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/analysis_report.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/analysis_report.py",
+      "sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "bytes": 9054,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/preflight52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/preflight52.py",
+      "sha256": "d8fc736bbe51492915f8477618f579e8edce069ef9af32049096921a9da3ec75",
+      "bytes": 4609,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/report52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/report52.py",
+      "sha256": "4d055ebe2735e16412ff61c8ecc05ab490ec2120b84ce971434f7d5360b755bd",
+      "bytes": 3470,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/run52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/run52.py",
+      "sha256": "f80370c3e8f0a84e7bb5dfffb8da6a001d8743dd5ef6e14c984ff66d1d7b1927",
+      "bytes": 1218,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/student52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/student52.py",
+      "sha256": "e78fc65a1442e3224d13a1183abb7d9348e1d94e38efb9f262db1a603d95c007",
+      "bytes": 5603,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/train_fold.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/train_fold.py",
+      "sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "bytes": 8425,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/worker.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/worker.py",
+      "sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "bytes": 2826,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/scripts/check_submission.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/scripts/check_submission.py",
+      "sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "bytes": 2868,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/scripts/sanity.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/scripts/sanity.py",
+      "sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "bytes": 7255,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/accumulation.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "bytes": 1180,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/config.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "bytes": 1451,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/convnext.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "bytes": 4073,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/data.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "bytes": 4616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/efficientnet.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/efficientnet.py",
+      "sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "bytes": 2576,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/evaluate.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "bytes": 810,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/loss.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "bytes": 1129,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/mobile.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/mobile.py",
+      "sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "bytes": 2584,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/model.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/model.py",
+      "sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "bytes": 4869,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/optim.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "bytes": 2260,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/prepare.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/prepare.py",
+      "sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "bytes": 1814,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/pretrained.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/pretrained.py",
+      "sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "bytes": 3006,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source/src/__init__.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/comparison.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/comparison.csv",
+      "sha256": "6245a1a145bd7304f2119b3b30cfc241d5396ee74248a933eb615f14b263d848",
+      "bytes": 551,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/container.yml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/container.yml",
+      "sha256": "810c88e149905f750eda017164fe86470a1566ed2e6e8a24f5f8e80e9b9b46ce",
+      "bytes": 1613,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/preflight.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/preflight.json",
+      "sha256": "4327b536a8910e6e7db59e6839b4aefe8e0371f4111191b1ec3abc08c5da5a1f",
+      "bytes": 2279,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/results.json",
+      "sha256": "6b25059cc4865de8db2e783f668faabea6527bfbf9e8a42b2f416c3a17d4cc8f",
+      "bytes": 296,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/source_sha256.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/source_sha256.json",
+      "sha256": "49f3edefce12a62beb16d78847525ac348aa442c9cd8505094a532f5c7180b1f",
+      "bytes": 2099,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/status.json",
+      "sha256": "07b5e199bd1778846a68af0cb778cb15c00810b0a611055a96e6af11afaeb3db",
+      "bytes": 342,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/summary.txt",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/summary.txt",
+      "sha256": "169244a04d423efeaa28ad65a320c8f0fcbb9f4d5eac1889b458bcf3885604e2",
+      "bytes": 1457,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/control/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/control/config.yaml",
+      "sha256": "065fbd1d36e8015ecbdb01f9453e62c375b7adfcee1e5d3524b7b9ed031bb3e4",
+      "bytes": 1217,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/control/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/control/results.json",
+      "sha256": "1de8be9a210824e16d007154f6ecd480319486f2b4a5e8f9c6c8e755e73347e0",
+      "bytes": 287,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/control/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/control/status.json",
+      "sha256": "1de8be9a210824e16d007154f6ecd480319486f2b4a5e8f9c6c8e755e73347e0",
+      "bytes": 287,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/pseudo_weight02/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/pseudo_weight02/config.yaml",
+      "sha256": "f39ca6ba6243129673051ee5d78e870a7964adebde35144810911dc4af4cc0e8",
+      "bytes": 1225,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/pseudo_weight02/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/pseudo_weight02/results.json",
+      "sha256": "cc88802a3e189bbbf9811696f48f4f739ec9aab4b81b3758a8b19090a7634eda",
+      "bytes": 290,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/pseudo_weight02/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/pseudo_weight02/status.json",
+      "sha256": "cc88802a3e189bbbf9811696f48f4f739ec9aab4b81b3758a8b19090a7634eda",
+      "bytes": 290,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/control/logs/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/control/logs/fold2_epochs.csv",
+      "sha256": "1280030194150ef0b2de2af8f809fb06b0122c41c51ed9868bb06ddc969f0109",
+      "bytes": 1684,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan52_preliminary_pseudo/pseudo_weight02/logs/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan52_pseudo_fold2/pseudo_weight02/logs/fold2_epochs.csv",
+      "sha256": "e250f258fc652716079a215b37e81b28b79f73bd605b64397d707bae52e052bd",
+      "bytes": 1949,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/analysis_report.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/analysis_report.py",
+      "sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "bytes": 9054,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/data_sampling.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/data_sampling.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/preflight54.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/preflight54.py",
+      "sha256": "50c2e65553335e17d8c9d34757fa961708002e51495d048f57b857a85da4e2eb",
+      "bytes": 3813,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/report54.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/report54.py",
+      "sha256": "16a51e8180c5e2a8e473c46dde418a14aba6382fe903709e8dc7e0ef8e8373e0",
+      "bytes": 4778,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/run54.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/run54.py",
+      "sha256": "c506b55ef0c2b7d7f353e26f938565b1f512f2070ab7a7b4ccd4f61b08b2d644",
+      "bytes": 1375,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/select54.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/select54.py",
+      "sha256": "eac052f5678bb3aaab2815007b748b14eef0be3b1c3521f86a48376863d73d9d",
+      "bytes": 7170,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/train_fold.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/train_fold.py",
+      "sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "bytes": 8425,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/train_reduced.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/train_reduced.py",
+      "sha256": "a3b8dcc4545708b9cd5fa6914f621e4d2ca2c32326bdc105e5d4f25fb1752e99",
+      "bytes": 8669,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/worker.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/worker.py",
+      "sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "bytes": 2826,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/scripts/check_submission.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/scripts/check_submission.py",
+      "sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "bytes": 2868,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/scripts/sanity.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/scripts/sanity.py",
+      "sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "bytes": 7255,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/accumulation.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "bytes": 1180,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/config.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "bytes": 1451,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/convnext.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "bytes": 4073,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/data.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "bytes": 4616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/efficientnet.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/efficientnet.py",
+      "sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "bytes": 2576,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/evaluate.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "bytes": 810,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/loss.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "bytes": 1129,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/mobile.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/mobile.py",
+      "sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "bytes": 2584,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/model.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/model.py",
+      "sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "bytes": 4869,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/optim.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "bytes": 2260,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/prepare.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/prepare.py",
+      "sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "bytes": 1814,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/pretrained.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/pretrained.py",
+      "sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "bytes": 3006,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source/src/__init__.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/comparison.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/comparison.csv",
+      "sha256": "f276c511c3eaf3ecf240defd8d736f17bc57d0b456209cd4bb32798a75e2d554",
+      "bytes": 303,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/container.yml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/container.yml",
+      "sha256": "09066b42b39903032e3b46411eab7b7f4a8ac281bd925e9c2c49b8f5cff12bac",
+      "bytes": 1658,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/preflight.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/preflight.json",
+      "sha256": "5fd1ed06351ba49e1c1a4cc53d313019842abbe3288eb20fd75c05bef237241f",
+      "bytes": 781,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/results.json",
+      "sha256": "bf6b6b377e018085aa24bb053fa88fafc033248f6a6b35aa5ef4496082a8cf22",
+      "bytes": 528,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/source_sha256.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/source_sha256.json",
+      "sha256": "45c9eecbe71643405b439c8808abc1c5fa606edde540ecfd09a93b928979341e",
+      "bytes": 2292,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/status.json",
+      "sha256": "6e96fc74c4a3e51fb9c408e1c1d0268f2a643ea4245ec798fdec51c7080fe7da",
+      "bytes": 574,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/summary.txt",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/summary.txt",
+      "sha256": "5d2651d578f19e3884413b50be2469b76f1adf3908f9417f9e5329c4ec55e4e1",
+      "bytes": 1862,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/all_pages_matched_images/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/all_pages_matched_images/config.yaml",
+      "sha256": "baec56cc22a98dac53788016104f0c3da7fd145d26e1f167c02a0b578a282568",
+      "bytes": 1132,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/all_pages_matched_images/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/all_pages_matched_images/status.json",
+      "sha256": "2a154e5307efdd4a5d3f2428bab51ffb9ba80b99f8406b3f3e610cb322539e49",
+      "bytes": 29,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/half_pages/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/half_pages/config.yaml",
+      "sha256": "aca4c1adf369917ad6c33d64e0d474211bb263a3e8f02d2432d7829ddf955743",
+      "bytes": 1104,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/half_pages/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/half_pages/status.json",
+      "sha256": "2a154e5307efdd4a5d3f2428bab51ffb9ba80b99f8406b3f3e610cb322539e49",
+      "bytes": 29,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/inputs/full_baseline_curve.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/inputs/full_baseline_curve.csv",
+      "sha256": "bba157296639d2c41f88bade362e530f0e39a68c84dc73f5eaf3d990a7aaee97",
+      "bytes": 2761,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/all_pages_matched_images/logs/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/all_pages_matched_images/logs/fold0_epochs.csv",
+      "sha256": "42740ba7f06d84d03c6e8508899e52b14714567d72013009eb9a753307e88b5f",
+      "bytes": 2758,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan54_document_diversity/half_pages/logs/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan54_page_diversity_fold0/half_pages/logs/fold0_epochs.csv",
+      "sha256": "bbcc0dbc11a28c26b4b8ae6b8ffdd4764ea9313708bbd6a200cea8fc444a7c22",
+      "bytes": 2760,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/analysis_report.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/analysis_report.py",
+      "sha256": "b1e70a336dd384bca6ab2b5b133dad66976b57e398a07105327115acd56e30ea",
+      "bytes": 9054,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/finalize56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/finalize56.py",
+      "sha256": "75960027135344bffa888e642cae6fcd40337a7765fe73e37fd30358794db811",
+      "bytes": 3460,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/preflight52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/preflight52.py",
+      "sha256": "d8fc736bbe51492915f8477618f579e8edce069ef9af32049096921a9da3ec75",
+      "bytes": 4609,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/preflight56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/preflight56.py",
+      "sha256": "ad0855bbe90b6d172635d9cdce1903c50574dbf781526d43ce3f9cbb0a99ddb0",
+      "bytes": 9054,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/report52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/report52.py",
+      "sha256": "4d055ebe2735e16412ff61c8ecc05ab490ec2120b84ce971434f7d5360b755bd",
+      "bytes": 3470,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/report56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/report56.py",
+      "sha256": "6e7a4974819cd453b66d56cc690b052b62103a9d1e5018eb3742d7acf63786ec",
+      "bytes": 9138,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/run52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/run52.py",
+      "sha256": "f80370c3e8f0a84e7bb5dfffb8da6a001d8743dd5ef6e14c984ff66d1d7b1927",
+      "bytes": 1218,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/run56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/run56.py",
+      "sha256": "c07b4084a1daae6175631f20cc19cb6a2d77d73dedf2f7b6050bd9d28b4167a0",
+      "bytes": 1439,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/smoke56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/smoke56.py",
+      "sha256": "7b5fe25e001f3c528534c8be0bbd9df8c3a21516b15079932156f97a7c6290dc",
+      "bytes": 2247,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/student52.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/student52.py",
+      "sha256": "e78fc65a1442e3224d13a1183abb7d9348e1d94e38efb9f262db1a603d95c007",
+      "bytes": 5603,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/student56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/student56.py",
+      "sha256": "2ccd0bc8fd15868e5621eb8a7d22dccd58aa283164e85f8489afc4625739b1e5",
+      "bytes": 7211,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/train_fold.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/train_fold.py",
+      "sha256": "93a404a0865b2545af14e121f9abcc0fcd2ae4313628a57441256963119fda66",
+      "bytes": 8425,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/worker.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/worker.py",
+      "sha256": "87b1c6720f4787d95351d81873c6e518384b691fbe76cccf2aaab554e5ac3a19",
+      "bytes": 2826,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/scripts/check_submission.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/scripts/check_submission.py",
+      "sha256": "69a6a3d0de5186b7282bcf31c6aae5651d25ba4e0219626db6ec03b197a2f540",
+      "bytes": 2868,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/scripts/sanity.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/scripts/sanity.py",
+      "sha256": "210f74067ad1c459f677df294148d98f822cfe7f99b07323bbca22d4e563cbec",
+      "bytes": 7255,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/accumulation.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/accumulation.py",
+      "sha256": "fa0c021d1befa1d277547bbedc78b81f12c2db910adcc94db6b92c75295da6ba",
+      "bytes": 1180,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/config.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "bytes": 1451,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/convnext.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "bytes": 4073,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/data.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "bytes": 4616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/efficientnet.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/efficientnet.py",
+      "sha256": "2e75d319c81abb0cdb0a663138d61b5678dda80ee838381c72eb84d5065ecad6",
+      "bytes": 2576,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/evaluate.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/evaluate.py",
+      "sha256": "a0c671274e4e5c876f808d38c185b1fdc93148ea1c38bcc7e77ec9ca8f5a3b58",
+      "bytes": 810,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/loss.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/loss.py",
+      "sha256": "819bb3b2a4ae9fa652ec37a24405939eeac802709c916737ed2769a67b0266af",
+      "bytes": 1129,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/mobile.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/mobile.py",
+      "sha256": "6216d820130e1cab8b6056befa2ae85f91ca7f4fd1542c7b3490e708ca375e08",
+      "bytes": 2584,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/model.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/model.py",
+      "sha256": "c71917cb377e54c1799e4c780a6ecca006d403571410a92e6499c51f089f75f1",
+      "bytes": 4869,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/optim.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "bytes": 2260,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/prepare.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/prepare.py",
+      "sha256": "d4308fa31e43d4c5eab88c0fb320074c68c1b678cc7bfef380307e2302d69467",
+      "bytes": 1814,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/pretrained.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/pretrained.py",
+      "sha256": "5f8caee6cd57b8a534968a76e1946f0f4585bd2ddab55f6183ca7ab07ea8446e",
+      "bytes": 3006,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source/src/__init__.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/comparison.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/comparison.csv",
+      "sha256": "3b29fd083bafbc9d857b72e96bcafabe8a04f134c668e0b0a2f1a996cc405b3f",
+      "bytes": 1332,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/container.yml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/container.yml",
+      "sha256": "ce832498663ec56cbeb299b72f7f13310b513c710f46094e774b2d98828a9190",
+      "bytes": 1854,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/plan.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/plan.json",
+      "sha256": "1f95f62b60c280eafc6f5f67ed08bc3bdd94465d989f29c1e90bb879ca814250",
+      "bytes": 1065,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/preflight.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/preflight.json",
+      "sha256": "1df0a99a3b716c84856ec9c36ddb94c4ea2b2548d36b6bcc379e83610316d4a7",
+      "bytes": 12326,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/results.json",
+      "sha256": "001bcbe9e42e8f5f7666b6a0848312c27f71017ccbdb6de09d38ca8b0c282d1b",
+      "bytes": 3482,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/smoke.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/smoke.json",
+      "sha256": "d5d11993dd909c76825f6d423d76792795876aa654379501e641252a18c8d5e6",
+      "bytes": 330,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/source_sha256.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/source_sha256.json",
+      "sha256": "b2bd0ac885a47ae78604f4e106482420855fc4e3a620d6f1a697e70f93898c48",
+      "bytes": 2457,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/status.json",
+      "sha256": "2c675a6c7cf2bc0c2a85c1f66e7d6cfb2c7e668ab19f1f47a98da8e4c857a196",
+      "bytes": 266,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/summary.txt",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/summary.txt",
+      "sha256": "dd0ea9a88b4e85b6715500eb72c32061412aa990654b9e00e2cd56a428651021",
+      "bytes": 2518,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/recovery_20261207/fix.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/recovery_20261207/fix.json",
+      "sha256": "4462b2b85c09e3d434e63ed2181328e4dcd5fb1e1fa12270817d05a6d48ab385",
+      "bytes": 483,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/recovery_20261207/source_run56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/recovery_20261207/source_run56.py",
+      "sha256": "c07b4084a1daae6175631f20cc19cb6a2d77d73dedf2f7b6050bd9d28b4167a0",
+      "bytes": 1439,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/recovery_20261207/source_student56.py",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/recovery_20261207/source_student56.py",
+      "sha256": "9071ee0b0cb02e349f09e9cd10acfc226f93c6e1253fba11634e0e484f06f6c8",
+      "bytes": 8544,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/recovery_20261207/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/recovery_20261207/status.json",
+      "sha256": "67d50b4ace78d6ed585c118e4f51d9bf9846440163d06bccf7d88bc268748622",
+      "bytes": 1053,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/confidence05/fold0/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/confidence05/fold0/config.yaml",
+      "sha256": "b9ce3fff5d002cc65358d80b4c394e1eccca7798ff07950d8c0fc3a3b6ada711",
+      "bytes": 1227,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/confidence05/fold1/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/confidence05/fold1/config.yaml",
+      "sha256": "a5604bca4e6a64a86f02017400cd92b6b5e54f6327f829db9513fd60035298d0",
+      "bytes": 1227,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/confidence05/fold2/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/confidence05/fold2/config.yaml",
+      "sha256": "3aa21ad49e7fa212618eddf338c48887504951b77ecf80d5db309bc9bc8da8c9",
+      "bytes": 1227,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/confidence05/fold3/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/confidence05/fold3/config.yaml",
+      "sha256": "66254a734c5682378b4e7eee36aa27dbbabe213ffe27b5da02c6b8d9701c6a5b",
+      "bytes": 1227,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp32/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp32/config.yaml",
+      "sha256": "7b31d626ccefd9f8a5de6a21cebccaef3e823c8c2b743cd19a850cf7c3520c2e",
+      "bytes": 916,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp32/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp32/fold0_epochs.csv",
+      "sha256": "08937f034ac96b9bc061e463696c963b399f0c8ce4d717fed4a9e12052bfac64",
+      "bytes": 3134,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp32/fold1_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp32/fold1_epochs.csv",
+      "sha256": "42e73cee712f534a3d11164ed7e05249b0d7f70f396d89a880fd2c1ceeb23d8e",
+      "bytes": 3140,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp32/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp32/fold2_epochs.csv",
+      "sha256": "158fdf9e974aab0cbed3958303f79209a8b9661894255243d8ee4f07a756be63",
+      "bytes": 3124,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp32/fold3_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp32/fold3_epochs.csv",
+      "sha256": "4291a92b0f1eddabf838ba4c91f337c52d4e0926e31d740c38f862e0bffd51e9",
+      "bytes": 3133,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp34/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp34/config.yaml",
+      "sha256": "39d78d4a286e646dcbde6eaea91983a7d1f10310433df0d0d3b9fbb9c702c28d",
+      "bytes": 1042,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp34/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp34/fold0_epochs.csv",
+      "sha256": "e991506196a4970bbb40764e09dd26a2e9a26713c99023522674598106881987",
+      "bytes": 3138,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp34/fold1_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp34/fold1_epochs.csv",
+      "sha256": "7db031ee5f67827e63d96c4769d0912142757e845029720694f033810cdf5c75",
+      "bytes": 3124,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp34/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp34/fold2_epochs.csv",
+      "sha256": "7911fc73a01bb5ee1168d6cabaffcfd52c082486c8a4710d9e1c406d8f798f68",
+      "bytes": 3154,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp34/fold3_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp34/fold3_epochs.csv",
+      "sha256": "47f29698675a2da5c1f62d75249bb1702d15b07e0bcc036e2b1876cff9b89924",
+      "bytes": 3109,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp36/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp36/config.yaml",
+      "sha256": "fcd5de13028857b7d9b064307f5be43e895ba17173d1a83fba1b1fbdbf385cce",
+      "bytes": 973,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp36/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp36/fold0_epochs.csv",
+      "sha256": "aec214efb865b00a4bec94fc8cccba44e9929396523fe40f8e7cd86cc8396910",
+      "bytes": 2749,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp36/fold1_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp36/fold1_epochs.csv",
+      "sha256": "970d3090042d13802b2d0e9f5caeb5a070e620d11b2ac7cd16ac354a1fed07cf",
+      "bytes": 2756,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp36/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp36/fold2_epochs.csv",
+      "sha256": "32661171f2b5dbaa65543ff72aee5c7cfe3a142f0123d443e79e9228c60a98f5",
+      "bytes": 2768,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp36/fold3_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp36/fold3_epochs.csv",
+      "sha256": "20749ad1462fd28067b69d07c1c6349353848a9fbad3dce4315bb59b06ee161b",
+      "bytes": 2764,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp38/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp38/config.yaml",
+      "sha256": "1cf57daf161d8be3e5e4503a0d0e39fb5e3e19255da1dce79f0b36f2beae02c0",
+      "bytes": 938,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp38/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp38/fold0_epochs.csv",
+      "sha256": "bba157296639d2c41f88bade362e530f0e39a68c84dc73f5eaf3d990a7aaee97",
+      "bytes": 2761,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp38/fold1_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp38/fold1_epochs.csv",
+      "sha256": "852d24f8e59bdc78ceb1eb55326a5ebb0ebebc6f0628205c339d9ecddbe41d06",
+      "bytes": 2752,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp38/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp38/fold2_epochs.csv",
+      "sha256": "4eb3cfedb0216c5fb8006f19e45c13fc67c4dbc802940ebcbe8741376ef56479",
+      "bytes": 2754,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/inputs/exp38/fold3_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/inputs/exp38/fold3_epochs.csv",
+      "sha256": "4502504f8853d248d163ead4d937c389677083fe15cc8896eb7474bc53d725a2",
+      "bytes": 2766,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/checkpoint_verification.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/checkpoint_verification.json",
+      "sha256": "a8ab97db473c7769c4a5d47de4200474e5612f78c2f8235736bfcbb0c07aaf91",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/config.yaml",
+      "sha256": "5ac30ce9eeacf20c520586712ea4df55a8627e4e68ae969ec12aa398acdb6991",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/initialization.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/initialization.json",
+      "sha256": "1381e338bc382a49a8cee53ea09987e3c16e462099cc880ea63cf028990acd0f",
+      "bytes": 583,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/results.json",
+      "sha256": "da00c5e7da9204aecc3c112b55e0807072a7680c140b028deb141ffeea0e44d8",
+      "bytes": 703,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/status.json",
+      "sha256": "da00c5e7da9204aecc3c112b55e0807072a7680c140b028deb141ffeea0e44d8",
+      "bytes": 703,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold1/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold1/config.yaml",
+      "sha256": "389a13ef5fa8d6d050bb2454d3b71b011e07f6024ed65f31bf96da46767101d1",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold2/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold2/config.yaml",
+      "sha256": "a1c4dfaf89d39faa9008d0ef9cae38b3b251baddac6ee47ab4092daaace5d2fd",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold2/initialization.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold2/initialization.json",
+      "sha256": "003eb1fb6913d600d98eeab90be00ecf3cf49860b05bcb7f0c764c0ea5b6006c",
+      "bytes": 583,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold2/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold2/status.json",
+      "sha256": "89a29dfce3c1919f2496ac66a95430416940872d3fd7123a73a6d183ae100901",
+      "bytes": 76,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold3/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold3/config.yaml",
+      "sha256": "6a8c8a4f1e899541ad4183801af4909f27fef27a03b0f2dcfba35b38ffdeb3c0",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold0/logs/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold0/logs/fold0_epochs.csv",
+      "sha256": "4f28198bd9a51095aa1dbcede32bdcbcfcdd7ee2e4af1983173db4a3d93ed03f",
+      "bytes": 2528,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight02/fold2/logs/fold2_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight02/fold2/logs/fold2_epochs.csv",
+      "sha256": "0a638938ef1e0454790a0322030a564b1c7bac5604820ce93159dbe3deb14cf8",
+      "bytes": 1560,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/checkpoint_verification.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/checkpoint_verification.json",
+      "sha256": "1537b43aa1d379b8d50d1d8272c16ac38864beec01a3f5e5189b9d3e3699f09d",
+      "bytes": 262,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/config.yaml",
+      "sha256": "4debbc4a00ad14d6d8e4501b3f1bc5b9204de64b06e488a461ec051d21a26394",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/initialization.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/initialization.json",
+      "sha256": "1381e338bc382a49a8cee53ea09987e3c16e462099cc880ea63cf028990acd0f",
+      "bytes": 583,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/results.json",
+      "sha256": "a30891a7629a4f35965d3d13217aa95fd7a6e19e8d7de1081cab4554e2c7b21a",
+      "bytes": 707,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/status.json",
+      "sha256": "a30891a7629a4f35965d3d13217aa95fd7a6e19e8d7de1081cab4554e2c7b21a",
+      "bytes": 707,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold1/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold1/config.yaml",
+      "sha256": "bd25e10bc9017e3400d7133272895722bfbb9245f9847aab43b031a881e4f917",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold2/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold2/config.yaml",
+      "sha256": "385736b081faffb5f430353eb85ec6d735db44525093daf28b96cfd829f985b7",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold3/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold3/config.yaml",
+      "sha256": "245d8d228895861a5ec6a1cc72c1fd604354ad6324a60342311b3b067eaea572",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight05/fold0/logs/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight05/fold0/logs/fold0_epochs.csv",
+      "sha256": "3363acc903022ec0df5f4f7dae5ec28581351f50c25ab43b07d8f017ff8a6193",
+      "bytes": 2521,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/checkpoint_verification.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/checkpoint_verification.json",
+      "sha256": "768a20db3560e7df0135d2ab60f4046c08e3862cba44c3aa4dfbf18bf9fa1a2e",
+      "bytes": 263,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/config.yaml",
+      "sha256": "56f5ea5e2866f501c71cf89f3592971628eca3742e667d0c783a67c220e74511",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/initialization.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/initialization.json",
+      "sha256": "1381e338bc382a49a8cee53ea09987e3c16e462099cc880ea63cf028990acd0f",
+      "bytes": 583,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/results.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/results.json",
+      "sha256": "9f619250320fce864da52734a9027b2465872b708b2c92ad0fe18456fce9eb60",
+      "bytes": 710,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/status.json",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/status.json",
+      "sha256": "9f619250320fce864da52734a9027b2465872b708b2c92ad0fe18456fce9eb60",
+      "bytes": 710,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold1/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold1/config.yaml",
+      "sha256": "1708d70cede7912fa8a4dceb0bed5cb4f62d8e912119e88e2266b9248a4f1b9c",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold2/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold2/config.yaml",
+      "sha256": "a17ccbe7ce7b275ffc14878d4229fa2c91415498c76c2f43b72ad16aadb4fab7",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold3/config.yaml",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold3/config.yaml",
+      "sha256": "2aef1ac78f4e0a179860d9132024106a257d4c204f54398e853700cf6f4f2da2",
+      "bytes": 1224,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/plan56_pseudo_weighting/weight10/fold0/logs/fold0_epochs.csv",
+      "source": "rtx_export/intermediate_experiments/20261206_plan56_pseudo_weights/weight10/fold0/logs/fold0_epochs.csv",
+      "sha256": "ae1c1a7077e2f53906b211ff7d881ce3d49dc68f084979cadc8917553cf65252",
+      "bytes": 2525,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/fast.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/fast.py",
+      "sha256": "0ab915f89c494311f3c87082905c0223e5bb5d1e4013e604f9c09529603cdd10",
+      "bytes": 18146,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/fast2.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/fast2.py",
+      "sha256": "cd47e7c729c55efb3a4c80d6d11d2f54614b2df77db607a7501e2975cb21172f",
+      "bytes": 17265,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/models.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/models.py",
+      "sha256": "8501bfd700b231f08184b84eccfbfb5507603e666b20f7576e012e9ca1744077",
+      "bytes": 8950,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/crop.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/crop.py",
+      "sha256": "b1f252398e8662c5a5d50981e0a59e5b4af75a249f0cf192d68cfeb3e00a1de3",
+      "bytes": 1992,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/build_cache.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/build_cache.py",
+      "sha256": "3cc94b8d26bec20a1427787279943bab7d26b9fadd785dcfee954e219658dae9",
+      "bytes": 559,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/analyze.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/analyze.py",
+      "sha256": "e16ac1a4009a8fe5b225dbabe09e8cc87c19cb995d73c6a48d8e7b5843e1ed1b",
+      "bytes": 1903,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/ens.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/ens.py",
+      "sha256": "6c5f7586bc3c8385f12464860bbf01b4a631a94ebff055d143b5d45d83477894",
+      "bytes": 2901,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/make_sub.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/make_sub.py",
+      "sha256": "0d12683ed65dea60df27ac767740449eace49eccbe0256d21b416bb74c5774ef",
+      "bytes": 1022,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/predict_final.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/predict_final.py",
+      "sha256": "ef221a2bfd6f4bd55d94a010f51c07c96d8d3a2f90f133355f43076825bfd5b8",
+      "bytes": 5582,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/predict_rect.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/predict_rect.py",
+      "sha256": "4a1aa17be60984339c8986874099aa50123d4626ef6b1f992806ba93e1573edf",
+      "bytes": 6291,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/tta_eval.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/tta_eval.py",
+      "sha256": "6ae0ecc3fc7da8032bbbea6c4173d47252144ef84a5036b295a9a6affdbb48f6",
+      "bytes": 2580,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/tta_report.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/tta_report.py",
+      "sha256": "04c4c96ea4988e78e40afe8a8a200aaa9fe45c39248fecc05456ece8a39bce31",
+      "bytes": 1389,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/xps_combine.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/xps_combine.py",
+      "sha256": "a0bc575d920c61891cd147c997989b722f16b82631660240b577d4f1bd8613f2",
+      "bytes": 1864,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/convert_convnext22k.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/convert_convnext22k.py",
+      "sha256": "f1ace3952f5bc4add4cc13782baf4604c06fe480186a4e194e8fe877340abf49",
+      "bytes": 2670,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/src/config.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/src/config.py",
+      "sha256": "b921626f331eae257b3cf0ab7051cb5ad0f89542834ec88664a4ebea025a5414",
+      "bytes": 1451,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/src/convnext.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/src/convnext.py",
+      "sha256": "86cb275e621a8c3db0c31029e491b4f5f185ab616d6aff6ed56287b89e8d889f",
+      "bytes": 4073,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/src/data.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/src/data.py",
+      "sha256": "f68a7c1dc1fab3080f59a8a44e7a3130157168f1119dc94a9e3b7779a5bae301",
+      "bytes": 4616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/src/optim.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/src/optim.py",
+      "sha256": "af74ba6db9b489f4ba575db7e39b292c357805f39ecc27c6c53d329261e43719",
+      "bytes": 2260,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/src/__init__.py",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue1.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue1.sh",
+      "sha256": "fe2fca99e89d2b82ddb6a0cd2437d162fb5cf115931918c954dbf668b10e764f",
+      "bytes": 463,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue11.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue11.sh",
+      "sha256": "ec814c2e24fe4564f3c126c4a77140f90b6c1e90f3e3cfe3390b7b069fd50382",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue12.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue12.sh",
+      "sha256": "8d0137f24f3a2ce4c4e478b98efb5d9cac7968abc2adbfd7a59c3e189a4baf54",
+      "bytes": 398,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue13.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue13.sh",
+      "sha256": "bdeb2c7e9c41bfee600637e443ec64f7f858ed9ce67d4ad1b3ded33ef02d4042",
+      "bytes": 737,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue14.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue14.sh",
+      "sha256": "e1672fad8fbc236de1453c0b99f97c713e7e563b44e11c10f806041add70bd90",
+      "bytes": 465,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue15.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue15.sh",
+      "sha256": "af332ec52e76dee371c1cf357de4eb9c0419d2f8b379315b12f794b285916b60",
+      "bytes": 653,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue16.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue16.sh",
+      "sha256": "fb2ed1cef2f942c857dfaa010c2b18f73d38819a2776a1982c972d7e6ba2b776",
+      "bytes": 755,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue17.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue17.sh",
+      "sha256": "10946ff89c1ab1e249528d81c07134e7a87345feaa332642fa65dd1ec21844df",
+      "bytes": 795,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue19.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue19.sh",
+      "sha256": "a758fda5aa93d64c17c11fff4d2ad5a3b7587264915743a96a955bdf82ef7da9",
+      "bytes": 831,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue2.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue2.sh",
+      "sha256": "38a1e0587c72380342edf32211d06f49f59f1b24c6e16c0ee912adc1846c071d",
+      "bytes": 273,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue20.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue20.sh",
+      "sha256": "10aeab3fd1ace5a40e3672c5249eb5a69076ab0302fa2bbbeb12e00c58de302e",
+      "bytes": 873,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue21.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue21.sh",
+      "sha256": "2fa0b32959306da41287fb7cfdf44a3d57b9a95d35160b26a9e0f63a45168e4e",
+      "bytes": 1229,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue22.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue22.sh",
+      "sha256": "bd3dd57ce19c1bfa3fc54ad95814bfff0fdfc85561a6f98fe4997fc12b84dec2",
+      "bytes": 2419,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue23.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue23.sh",
+      "sha256": "0995291d2a38dedc5722010893ef2254a5b12c375cd691665c0c90e0de3e4460",
+      "bytes": 1531,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue25.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue25.sh",
+      "sha256": "eafa82ba0cfade47d83cdc3cd18da1a9fcd44221fa181d0a4abb2c7d2206e4e6",
+      "bytes": 2467,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue3.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue3.sh",
+      "sha256": "e63b3f4c19e8dfbce94efaaba8d51a8b15bdea38450ea93faf8c6d5eda233f2e",
+      "bytes": 328,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue4.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue4.sh",
+      "sha256": "19995f9aa90ec64d33e36b4d3fde81fb91259cb689b923725464684982568fbe",
+      "bytes": 410,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue5.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue5.sh",
+      "sha256": "0d19851f8911d870fdb48924a0a9afd74677434e70d11f1fbdfc1ce1af96dbc8",
+      "bytes": 455,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue6.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue6.sh",
+      "sha256": "88802a9db129647c9547d65f3d9b9f8d0a7c77911e3ec65263e35fcd96920d8d",
+      "bytes": 357,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue7.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue7.sh",
+      "sha256": "3e8ee63b32a63ba7caaa7eb12339f15498a3df9defc5141d270aee87a4cbeccf",
+      "bytes": 326,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/queue8.sh",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/queue8.sh",
+      "sha256": "8b619e282e964aa00f98b56765d17ef57be6a6e79440f784ed2e9b065963a276",
+      "bytes": 381,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/config.json",
+      "sha256": "00da0660ea0b55338acc106ca733ae3faafe6f7dd97761d971068b80b822191b",
+      "bytes": 459,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/report.json",
+      "sha256": "ce87b6c9ba7a00ad01ec8ed73076ff62998b2c3962fd2636fce43da1b737ee8d",
+      "bytes": 1991,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/config.json",
+      "sha256": "37aec295d96d0554351d8cdd9342c04d5ddf9e9dae936388c8ddb550cf22760b",
+      "bytes": 469,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/report.json",
+      "sha256": "02ced191a9951afdf416612854cb7e22bb73d9433e01dfec9f6876acc7495dd5",
+      "bytes": 2393,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/config.json",
+      "sha256": "e1ceecb7d4c44de1cb589cf1ba3fc10c25e68f392d259e52fa4a4eb8f07d3ba0",
+      "bytes": 445,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/report.json",
+      "sha256": "59d77e180db2aac78c78fef13814b913eaf41cbd184261fc333375d528ec160c",
+      "bytes": 1631,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/config.json",
+      "sha256": "8f4910eedcf4e21343b1f9defa53f02a2f2cded027d7a904105007141ae969c6",
+      "bytes": 429,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/report.json",
+      "sha256": "605e5eb3db7af9561a0c5759225d45f9cc0dc8cc64f8bfd5129f284954e4ddfd",
+      "bytes": 1961,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/config.json",
+      "sha256": "bb10777c84988782833c8f08b21ba0814e844c042b6861302affb575f0e55eab",
+      "bytes": 445,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/report.json",
+      "sha256": "caae74c9fed3a78a560431885cce7d6cfb16dbbfdb9ca94ca5a80029b70abae3",
+      "bytes": 1960,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/config.json",
+      "sha256": "6c515ca1c04fb1f20c5a1da89dca3c293753f3bdaa6010ce9a688a827941e544",
+      "bytes": 601,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/report.json",
+      "sha256": "92b03b1526368335243d1ce8933e8b198e5d21891acb36317d9fc93060818f6a",
+      "bytes": 2393,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/config.json",
+      "sha256": "99d5d10cbb6e1e1f2c94f8733b1f386dc10d571ce37062accd24a005642a76bb",
+      "bytes": 506,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/report.json",
+      "sha256": "eeea46c48e2250f195a0ee545a11d16c4a9ba311baa518e7666cbcd3cbfc6cc0",
+      "bytes": 2388,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/config.json",
+      "sha256": "89eb8ea8b6fc5410b2832eeb5fadc6036a48073ffc18aa96bb2b7fe1a24258c8",
+      "bytes": 617,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/report.json",
+      "sha256": "a3728d7de950685d5372664627458b472c45081bdab7679380597233d4e0cf35",
+      "bytes": 2401,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/config.json",
+      "sha256": "9464ad08428e1a2af193cbea5c0ded3839325bda3218425762dac464022b044e",
+      "bytes": 525,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/report.json",
+      "sha256": "d35f199daca63d01e2f4808f8bf3906c54d32921fa504615f139e2c4f8b33478",
+      "bytes": 2390,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/config.json",
+      "sha256": "3cfbe01290e82795746e51665e86e21de2229822e849e0a5295c25a1e77697f8",
+      "bytes": 475,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/report.json",
+      "sha256": "f47b9392819345bc5c500cb7196b446a5c6321e1996a059af463daa83c0806d6",
+      "bytes": 1957,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/config.json",
+      "sha256": "abebbcdd155a5f882c771f309c3c29e096e84032a683cefb77611fc839cf34a4",
+      "bytes": 453,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/report.json",
+      "sha256": "58ebf19ea83a0cb09d9990d1d0237212675e60c68ab27bd19bf7873b2d31f333",
+      "bytes": 2395,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/config.json",
+      "sha256": "8fffaa31323706bc474b56e2e08e0bec460bb892f849f7a8d893a58758955092",
+      "bytes": 592,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/report.json",
+      "sha256": "917ca2d8e47a3f6ec8efa86d06ef73d3ecbad4bf4e6e2d8b1b5559a2667a0934",
+      "bytes": 2394,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/config.json",
+      "sha256": "e483477f3cf0aa9863cd3154f7c876d65a77402b977acf71bde6bdd35098d67e",
+      "bytes": 487,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/report.json",
+      "sha256": "88d46ebee468e083d262c98ff2a1d2419eb6a7edb4fa856718c59c2e1bd4f476",
+      "bytes": 2387,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/config.json",
+      "sha256": "26b1a98aff90e2abc5cef106e7766fce7da1bcf8b2a95f4915997b68aec1ee67",
+      "bytes": 462,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/report.json",
+      "sha256": "1796fdfd3f7fa3f6718ab467ce6fad784f61b1e99839d8ca5aa68251c8a44950",
+      "bytes": 1959,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/config.json",
+      "sha256": "3ecb0f905faf63eded42a6a62ba6e0b8332dd2caa02a707814a599878afb556c",
+      "bytes": 464,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/report.json",
+      "sha256": "5668065d0c4481d0492409f019edd835acafeb10fa2cb5b89dd3daa3c4991058",
+      "bytes": 1964,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/config.json",
+      "sha256": "0b7a145a43da54623f52514ad22f78660175aa167da7ebd88a4020036b318865",
+      "bytes": 429,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/report.json",
+      "sha256": "496f9dc1941d0d882090ac42230b0a19fda532762f9e9fb300f072dec43fd25f",
+      "bytes": 1957,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/config.json",
+      "sha256": "03d21507f02558eed96e88d1b37c14158659a20bed45699b096a9745d323f2df",
+      "bytes": 429,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/report.json",
+      "sha256": "29740cf8e73fa0541043388ad6427698d3a5889e44a11262f7b99ac43bb9b5db",
+      "bytes": 1960,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/config.json",
+      "sha256": "68dfe90c1e3dacdbfe0d665a960eec715a07448bd4094fd4f973def8a5244f8f",
+      "bytes": 440,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/report.json",
+      "sha256": "6ceb035a56f3f00557b977bb6b616c5a024ebffe7252b2c8dd6cdd39533058d0",
+      "bytes": 1959,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/config.json",
+      "sha256": "c243c22ae92d3f8885713016283023c36422dd7a1d26d779011d1444c29dede7",
+      "bytes": 554,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/report.json",
+      "sha256": "8660dcaa8bcec70a7331b4ef46adf3ecb823548a5760291877d51824eaf2adb3",
+      "bytes": 2383,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/config.json",
+      "sha256": "33e7085999dc444e709d9d282cecc0edbadf418993011ab813418c1f2fd074a0",
+      "bytes": 554,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/report.json",
+      "sha256": "dcb77a785e18374c860161ca593f0330bb98cbc3c7d07f641015aad33196f1f9",
+      "bytes": 2391,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/config.json",
+      "sha256": "764f9ad35ce53ad8f8907314faef4e287f0176c31a90e4bc3ac1dad7de3eb69f",
+      "bytes": 510,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/report.json",
+      "sha256": "daa6b595b6b7c243c5da3b2e76439b789dbe39787d267864cfde6e0923bd22a4",
+      "bytes": 1957,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/config.json",
+      "sha256": "9e47b56db5b0705418e04df7743abe4048c9e0be2bba5d468ba533714b91cfb6",
+      "bytes": 514,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/report.json",
+      "sha256": "0ff8e135f3fba86dfd69b1c93ebef325725192c0e21c39336b4686e9722a840e",
+      "bytes": 1962,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/config.json",
+      "sha256": "abc4357110b8475d70e5d6caadc4e003f5cfacc45acbe2e3a9168659edb9ed70",
+      "bytes": 583,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/report.json",
+      "sha256": "2f85258cdfec3cfcec3891536d8ce7a5ac76e2cd9d28b955077b005577fd30b0",
+      "bytes": 2394,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/config.json",
+      "sha256": "7343265b9aad2f52851d0e6d143a6931bcd93b7e5019664d38a339271edf835b",
+      "bytes": 435,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/report.json",
+      "sha256": "a89fcc03ce73bd74a14351f0996e96417eeec0891dce70998d9d4119aa22b3f1",
+      "bytes": 1952,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/config.json",
+      "sha256": "28c6887056d684a926294179dd3931e968dc0a485c100a837c6da43a53d9bc7d",
+      "bytes": 454,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/report.json",
+      "sha256": "8aa391e7afef22c11caba04e8e51d0bb65b78f5f1c75e1438ec34b4f4cf2098b",
+      "bytes": 2399,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/config.json",
+      "sha256": "a4eb8af46d2cb55f265cb05c594d316545948441e7bdd4a511037b964135721a",
+      "bytes": 489,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/report.json",
+      "sha256": "ebba0a8d2be4363fcfa22c92e2a4c6f58af623dd31625ae19b2f9ffadece28fb",
+      "bytes": 1965,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/config.json",
+      "sha256": "d2b0f3113ed6d0ee9d904d4a1cb5ac622d45c2ecd3c05a62a567edfcbe02ca67",
+      "bytes": 620,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/report.json",
+      "sha256": "00e7c2ee911b5449dfbcc6affd303ec15568c350fdf0497c4c4e0efc44a03914",
+      "bytes": 1993,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/config.json",
+      "sha256": "4cef9b99e4a5f78184fa391106f9315517733458212428da69c7b2ab14a9720c",
+      "bytes": 620,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/report.json",
+      "sha256": "e4497ce5fa68d7184c213855492a2a6162f212363cc4e12f107a76a855590f50",
+      "bytes": 1992,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/config.json",
+      "sha256": "0f84dfd546da927f59392d3aca2ac157d614e72634cb08427ddec6ad4b52752a",
+      "bytes": 592,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/report.json",
+      "sha256": "97e2339264eaf57a8a3e54eb842b818e36b4836b76dad4b61998af6ef633e1d4",
+      "bytes": 2394,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/config.json",
+      "sha256": "2309237fbd072845559b815a741abefa78412fceefa82719b5b409def047f094",
+      "bytes": 616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/report.json",
+      "sha256": "6d2baa015fedee262022c329f8755414a6763ac5ed88c78f2034c4237043e120",
+      "bytes": 1994,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/config.json",
+      "sha256": "fff7974df618f4b48a376dc8dcc62a5a0e13d6125c1e59a6bf563685bb83fbc6",
+      "bytes": 616,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/report.json",
+      "sha256": "ea9690ec36ccc816f26c899b2fbb8037f80c5f8ac372d168bf30c23ba2c209f8",
+      "bytes": 1991,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/config.json",
+      "sha256": "137235aa8c67abf42abb5932c1f1b78e946de65e16029666b4bd295e73515348",
+      "bytes": 623,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/report.json",
+      "sha256": "09c2a5123e8c2c424e03999f313f16c3aaabd08e5358a4e2d0eabadbf0af63d5",
+      "bytes": 2395,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/config.json",
+      "sha256": "d4fe851d731625d50b5f1f65324403579c43ce6223b75d92ab826eec7599e831",
+      "bytes": 620,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/report.json",
+      "sha256": "4d2c8008661256e3f8ed9e041d0d5ba937034ad36c48e3bbaa40e4b478de5fbd",
+      "bytes": 1985,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/config.json",
+      "sha256": "0f894c1d295c1880a8d943c9fdadc19da653e96776676b9880aa35bfa6421e96",
+      "bytes": 620,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/report.json",
+      "sha256": "b8b5ba08136a65bffc9ea99636214dfa73b0bde8f434f219538d8b5ab9057616",
+      "bytes": 1993,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/config.json",
+      "sha256": "8dc58ca8e41380b9ffb379c166fb7f63f365738e4523b04e41013bdadb489c2f",
+      "bytes": 587,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/report.json",
+      "sha256": "9756c20a6e8ccf16da7845fa7d9e665d2f681b3cf4f431cf03ad2d9aa4a4665b",
+      "bytes": 2396,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/config.json",
+      "sha256": "882852432f7b7ad84f01caefe15ef3eb08535c8d6b505c8cca4b5e30c6c3ffc2",
+      "bytes": 672,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/report.json",
+      "sha256": "11d2450348127ad9ef7417d2e502a2747fc77c3f84b1e9755bf5f1bce12a2525",
+      "bytes": 1993,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/config.json",
+      "sha256": "2ab13c5ee0112f13f1dd75d3a84caa0f7a0474cd6ecb2cb65c9599b7786a4d71",
+      "bytes": 672,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/report.json",
+      "sha256": "581f9a3b5bb55b4c284a9e56b6d089dd92fc2873dcbd42bf67ad5167f840f6a2",
+      "bytes": 1990,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/config.json",
+      "sha256": "0c0dcbdadb7e14d4295414749fed81d34067eedcdaf12ab8b199f88fd4219a9a",
+      "bytes": 662,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/report.json",
+      "sha256": "3781e0ea6b8b3a1945e5e974805568c9600c6498f606bcf8a6eb3b05a40d17c1",
+      "bytes": 2389,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/config.json",
+      "sha256": "eed7d67571500ffe3c6b02c53495f0b5838316814d546aed84bc30789c3cdb50",
+      "bytes": 689,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/report.json",
+      "sha256": "fdf1f4197d0e8630929467d30f92e49832dcde9fef13b67d36bf3db636628a0d",
+      "bytes": 1988,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/config.json",
+      "sha256": "b78e59f616432099b8b5295eb4301fafaa8d19a36cb61b53d07a483d64d5d7cc",
+      "bytes": 689,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/report.json",
+      "sha256": "01cc427b2e2e91aad78b05174a294b706e240c985e3406b641de5dfe3f440c27",
+      "bytes": 1993,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/config.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/config.json",
+      "sha256": "cb9e24f6a06640203596b4cd486985d81b9510eb2287160acd3f681272d996ed",
+      "bytes": 693,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/report.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/report.json",
+      "sha256": "85d140240890ba4caf2450313ccbeb86d674329c02cd5a4afccf0c6c8e34c08d",
+      "bytes": 2399,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold0/epochs.csv",
+      "sha256": "99cb09a1e15e26f0f902308b9b0676aa9efcf2b892f28e1d8b67c92754d2c204",
+      "bytes": 563,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold0/summary.json",
+      "sha256": "42121363993e7ae054c4c43257e6bf567c03a7d473179cafa0ee84ab71880d42",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold1/epochs.csv",
+      "sha256": "c5a7721aecc5b19b93f3777f7ea94744f825ce609a6ddd5db786be2736cf1460",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold1/summary.json",
+      "sha256": "92568e35acb567269dc186b381a8a9a9a5875e0833e107769b014f3b36291a64",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold2/epochs.csv",
+      "sha256": "aa39a253602963fa4f2b2c6e9ff038b71a398cd41ba961cef4756fd5d48cab78",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold2/summary.json",
+      "sha256": "ff8460cde33a61105d6da312ee988677b86fc4cccf7d3c996fd9cc585545c112",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold3/epochs.csv",
+      "sha256": "4f05265efb7fd677eda03370afe4fd0f491c2835ac1a39dec92052e817fdb7fe",
+      "bytes": 564,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s42/fold3/summary.json",
+      "sha256": "e0b2e5b03ce34aeaa58d2e96e18f988273b1e1e0ed59758bde0251241a6ef748",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold0/epochs.csv",
+      "sha256": "e5adc3c4aaf80002f448cb31c98661e81632b61c118231ed1d47abbfb1a957ec",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold0/summary.json",
+      "sha256": "9f5a7d1dfadc24f254fddd946f827bfbaa6ec480b78b7d5db3157f65db4216d3",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold1/epochs.csv",
+      "sha256": "fe8c9cf17e769351c249f180408883573a035279023901b24e364b7ad5931d8f",
+      "bytes": 564,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold1/summary.json",
+      "sha256": "cd2ee45211cdfaa39051e2951556ff41b88f382feec8a4f06bc951f076a7c2dc",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold2/epochs.csv",
+      "sha256": "57fd23d062f6507fc99df0b1d3ed9b40835315dd973e894fd5afa7e51bf67acb",
+      "bytes": 560,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold2/summary.json",
+      "sha256": "4574db5bf11e20ead2e8b730fea8d65ecf5ac494102f7027ff58adda72ce83a1",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold3/epochs.csv",
+      "sha256": "3788ff035d958bdf11af9a955709ca537add3fb7f11c45a77254131eba1475c0",
+      "bytes": 560,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c2_s43/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c2_s43/fold3/summary.json",
+      "sha256": "dfa881bc76edc70c33c83f3aac16022db5ed0298babb8597f52986fb597e9013",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/fold0/epochs.csv",
+      "sha256": "6e2accd67d66ccff1b57ff3dd75427e2bc384fd585b8f6dee311a3ed5a33a60e",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/fold0/summary.json",
+      "sha256": "0e5f64766c712aeb6b382738f85d651c96ff75c826193451e075d34bda74f1ae",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/fold2/epochs.csv",
+      "sha256": "b0bffadc8a85a905fa136f990b764df3b84ac984e9395726269c5b1e96a9af92",
+      "bytes": 563,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s42/fold2/summary.json",
+      "sha256": "c2fb5f91eaaab37fddc7cb8469436348b7353c01ec49db7d42824ab59b936bf5",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/fold0/epochs.csv",
+      "sha256": "fdf424b60aa84f43a939c09c0a657fd7275cd8b85a8c23eaf68d79c830d5317e",
+      "bytes": 561,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/fold0/summary.json",
+      "sha256": "e2d8a8c12af5d3d4f6b1ed6842f3cc94a1632aa86f6876e543217834efb882dd",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/fold2/epochs.csv",
+      "sha256": "20f0ce68f43301d59f227ab835d7a09149a046da8c48701338217d2c2fa8325d",
+      "bytes": 561,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s43/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s43/fold2/summary.json",
+      "sha256": "26e5f1f61fbdb4e27c82b102ab44ddd5c589e152e887d0a799937f392a3062d2",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/fold0/epochs.csv",
+      "sha256": "206d1a583d83c24561aba7d41515ea040646a54dd9f1cb4dbfd39bcf2cab05ed",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/fold0/summary.json",
+      "sha256": "008c998b2684a85c5d04746b69fd8a2d4cd69c6a4cfaf62aa7dba70334b7cd50",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/fold2/epochs.csv",
+      "sha256": "b2301a470b9f05602c25596e783b740e17f07009e7061a5a99a12681030e98d1",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/c5_s44/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/c5_s44/fold2/summary.json",
+      "sha256": "f701bd5e85cbcb0003d2bacf4cb94784738a15cb0b2439ff5fab4b961cf74f15",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold0/epochs.csv",
+      "sha256": "d509b01c29bd17094a3180ae93001aa1821dd92587069276cf68636274992f1c",
+      "bytes": 1291,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold0/summary.json",
+      "sha256": "9fff3828b258ba71459cf3cf7a84216cdde66c91515ff3e0bc0de0bf44cae0d6",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold1/epochs.csv",
+      "sha256": "ed29952970f89636705e57744e303cc2589973e03ba6745336cd96372add7c3f",
+      "bytes": 1297,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold1/summary.json",
+      "sha256": "60419d617e09576784bc4f112fee5e86b70ea0ef7a9a7ffb92338897e014a97a",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold2/epochs.csv",
+      "sha256": "ae145dbf14b573761e6973ffe4246da12d200c8d10f73232c1ff8b783bc263c1",
+      "bytes": 1289,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold2/summary.json",
+      "sha256": "845b173cf823832472862263a0eea1208c0c3cbf2cc32c0ed07557a0baf6d636",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold3/epochs.csv",
+      "sha256": "f65802bd9dfe0de2533290738234287c702d41e06b86e2328482cbe9007929c9",
+      "bytes": 1281,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12plTS_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12plTS_s42/fold3/summary.json",
+      "sha256": "3f1c06788b0d0f17cfdbff881402b72e0c137e4f88ec66504280ed5c5eca80f7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold0/epochs.csv",
+      "sha256": "0c6099c1b83e8a699700a35a90ac8bcd6ee005d1a164645572696d5fc35bdcfa",
+      "bytes": 1276,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold0/summary.json",
+      "sha256": "eb4f3c1a8c1d18cc9fdab15ee29ed7ca91369710f4d5b01ac0899e92be26ac5d",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold1/epochs.csv",
+      "sha256": "4ec9bdd9a8f3bd1a28f356c9f01d312369d7d15f0090512b08562bd4302a3683",
+      "bytes": 1274,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold1/summary.json",
+      "sha256": "4e118f4242c46267cb9ac0dd704f73ce2a09249a46f3b205e2f3f1c8ac897776",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold2/epochs.csv",
+      "sha256": "be08e1f40b16c24c5316efa9eb6c5c1758ac372ad47b1122c047aeb33d1dd8e5",
+      "bytes": 1287,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold2/summary.json",
+      "sha256": "eeee4c48b525f4f57def4484c6b32372f3052ca1b1d83d47372a3b554aa3e234",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold3/epochs.csv",
+      "sha256": "2786b5c0c5f9fe0624757326b6fe27a40933ce8f38c6e58be033ea8d58fb56f4",
+      "bytes": 1280,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs12_s42/fold3/summary.json",
+      "sha256": "6636e6ffa2726de4a4b7750f7661c620605c6543115d49c4aff852aaf092efb8",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold0/epochs.csv",
+      "sha256": "4296de8ecf91f471898807cc31d62558b80913b557515ccdc393209ace8b7e85",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold0/summary.json",
+      "sha256": "6d0c965b945073e4208b0c388ec4e7a9b8545896418e63bac5aff2ecff79ebfd",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold1/epochs.csv",
+      "sha256": "b0107df4c1a54fc08ca6b8eb5245ea0e235c27816079e2e721277360d88f98f4",
+      "bytes": 569,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold1/summary.json",
+      "sha256": "183474f65bd9970d6113db3ea316b2aa13b3b66f3698f43e7c11202b99e98160",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold2/epochs.csv",
+      "sha256": "72a170b69062ba4cf22ffc4ecbb4a23e5e82a8d91310c8bb2eda27bc1a479eaf",
+      "bytes": 560,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold2/summary.json",
+      "sha256": "1f05177ca6b5abc2d3a95cf50e10b7695e1bca25dff7cdf787c5bd381e1087e9",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold3/epochs.csv",
+      "sha256": "72a7cb320c2cbb3f0d374d3e19d033b267f009e5c8b9df2dcce9fa490f2c9642",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxspl7_s47/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxspl7_s47/fold3/summary.json",
+      "sha256": "74bf2442f29b868754d52141ac8268dbc41955048e620558ea4f117d26abe30c",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold0/epochs.csv",
+      "sha256": "754c52541f7f57b72973a8caee9d09551f77832ace35358aae3505b922deff5f",
+      "bytes": 558,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold0/summary.json",
+      "sha256": "fc916d72621b1a46de89640179519c57eb9b83d35d625efc23daf6ded17bc9a1",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold1/epochs.csv",
+      "sha256": "fcd57ba6dfb224e4531812b7811460591af523b10cb742c6e05c6e96432299ee",
+      "bytes": 558,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold1/summary.json",
+      "sha256": "83283c57904758520fa2a734a7932375b44bdf36d72f1e1f5bdaa1126eea777e",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold2/epochs.csv",
+      "sha256": "28eba521c5a51ca9abbcf95e4e24e5d36e50ed57d2bda9ab44d77ce54bcb7d00",
+      "bytes": 563,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold2/summary.json",
+      "sha256": "c36f15194b49ea45f069e151946a498a10d81da11c36ca5897564bc4d9c299b6",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold3/epochs.csv",
+      "sha256": "41549a3581a86a40ee2f8323593e077078ddf55c6a10080cd949d35228317d64",
+      "bytes": 563,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/cnxs_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/cnxs_s42/fold3/summary.json",
+      "sha256": "a9d585feb76011abefc7eeaed9698656792bcb20ee921b4a59ca09058e47e5e7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/fold0/epochs.csv",
+      "sha256": "d3e57dd600aa12c20da1227723bd56dcbd8c8548c094f72bf117fa0c4c4d7257",
+      "bytes": 554,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/fold0/summary.json",
+      "sha256": "50b404cd51281131c748113724519661cdd5def8a7c3c33d572e8d3c1b4fb0f7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/fold2/epochs.csv",
+      "sha256": "fa79ea20b7079bcb69d7486222f70e65c796cc2e588c88880ebb2514009b7e47",
+      "bytes": 556,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/dp1_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/dp1_s42/fold2/summary.json",
+      "sha256": "796660e880a43d7f3ff87cb24110e4a6a45a27aa56e2f74b86367e0bbb349be2",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold0/epochs.csv",
+      "sha256": "a8030db307fa0e2a40589b4b900cb0e28d3b635d5414e9b27dfaa127af619eb0",
+      "bytes": 874,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold0/summary.json",
+      "sha256": "ffbdd734557f17bcd3fa841bb98d2d1bf75a43047c37ba4398967a5749a9b5a5",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold1/epochs.csv",
+      "sha256": "4e2cb99a2df1d361f741899cfe31d8f19b673b8212fe39ef6f7b4bf05b1c29cf",
+      "bytes": 877,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold1/summary.json",
+      "sha256": "71e7251662688adb547d30c1e79d6eb06eedae09004d3d27afb770ea62b2231f",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold2/epochs.csv",
+      "sha256": "1f22cba693ef011c6851fe77ab841a69c2c8d888759b3e5815cb996488f164ec",
+      "bytes": 872,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold2/summary.json",
+      "sha256": "59fda6b0c8edc46ca757fd257221a2da1668e7a819f58393b71730db0f99c0d9",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold3/epochs.csv",
+      "sha256": "db207fc8859cddbcd2d2621e2272e3f1fcdbdfa9aea92d922041ed432399e2e7",
+      "bytes": 877,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/e8_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/e8_s42/fold3/summary.json",
+      "sha256": "e91bf082435ebd4443c78786755b2db0e135c4e5e53bfa89419a8772c773466a",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold0/epochs.csv",
+      "sha256": "736b3851bfd9c7b0d4ac5441ce9cc144d66ca3037e0b7e8c7462df1265a8a381",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold0/summary.json",
+      "sha256": "b38f987ab86a9cd44d7c1cc175cddc0636253adcdcdfd3c6be1d2717319d9cb5",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold1/epochs.csv",
+      "sha256": "bc50c5beb0d6bd4b958d78078710cabd461246887a81243e5bc705d00df244b4",
+      "bytes": 1302,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold1/summary.json",
+      "sha256": "72a6d173466e747c10227464fe95cecd76e49898a55de5c50f7aded7fd75b34f",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold2/epochs.csv",
+      "sha256": "381150308185682fe6b7e0a7eca90618f2f947e900055648431875c100d202aa",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold2/summary.json",
+      "sha256": "ffeeede30873f9de7d07eff6422c3754f4e4d16059e253b84578c655fceb0d69",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold3/epochs.csv",
+      "sha256": "90ad49c196777356a72f5a9c1fba31106e76f42b065519fcba756c1e458404a4",
+      "bytes": 1296,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12plTS_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12plTS_s42/fold3/summary.json",
+      "sha256": "306ea5cc5d34acbea62dfa56b488483463e8804e9eb6a968db3bd54bad5dc3a7",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold0/epochs.csv",
+      "sha256": "827c46499a5b5f5d9150ef0e1aef65cb6deaec3eda5764571e4f64b464e58a08",
+      "bytes": 1289,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold0/summary.json",
+      "sha256": "e0b4610559b5c8e4698e2b791b58451b67c431616657b3e81f99ad488ec14ab2",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold1/epochs.csv",
+      "sha256": "bd6ff4014c73a886227982bf6fcd02724962c578796217f0a63fb2703f8cc4b4",
+      "bytes": 1284,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold1/summary.json",
+      "sha256": "70d11554c1c37e90c507c4f728e00994e918889c2d511b259c97baa509eaed81",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold2/epochs.csv",
+      "sha256": "4d9142636b5b5625a1fe94842fc422a1b98e29535d6c2890cb9523efe7bc99be",
+      "bytes": 1288,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold2/summary.json",
+      "sha256": "7aa54be445ad25f4376fbec0cdd724722e98e25bc8bd6657b48e18789577d6d8",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold3/epochs.csv",
+      "sha256": "67aa70fc429faf93d507141c4f6004a1f766bbb98f1cbf85ed546c5117015a88",
+      "bytes": 1283,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/h12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/h12_s42/fold3/summary.json",
+      "sha256": "0a5a232ee5b364a9190db12fdf3eede6f7ad7599ccd83c463776aef0923bee95",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/fold0/epochs.csv",
+      "sha256": "2507301e22c18db57f74e489b34e98c799d08bd643a35b84ca847eb2c0da92eb",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/fold0/summary.json",
+      "sha256": "4f4968d56466c7106f91f6b98692da5427342173ebde0060ea88df17851b8e4f",
+      "bytes": 341,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/fold2/epochs.csv",
+      "sha256": "6b80e95e567a65d7684fc9b8bc9afce3283f02d694faac26afbd62015bafac65",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/llrd75_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/llrd75_s42/fold2/summary.json",
+      "sha256": "e776bfee156c3c2065fca6cb4061213002d468ae340700625f288bd5c1cf9c8e",
+      "bytes": 341,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/fold0/epochs.csv",
+      "sha256": "70a829105a6cae83ea3c14d0117521cb40fe400f68739c19116514626015192d",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/fold0/summary.json",
+      "sha256": "01957a934ff75f9b09c432544fea4d93859182bbd99a515e0c44324aace5079a",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/fold2/epochs.csv",
+      "sha256": "11d1d19a16f4458927fd76ad7d3733a0072d40cf6ce524c31abee1fea48f1b4f",
+      "bytes": 564,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s42/fold2/summary.json",
+      "sha256": "920a957105446342746517e2917dbb825ad77c830af60c524e3915cf09109bca",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/fold0/epochs.csv",
+      "sha256": "ee61011f761be7652d8d4a0b4d1987f81fc8d55519c7201f664b4f8145dab069",
+      "bytes": 564,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/fold0/summary.json",
+      "sha256": "73231baf5cc6fe9dec32143a94c91506b5f4556112efeefc696a4f03ee3be316",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/fold2/epochs.csv",
+      "sha256": "1cb7293d5a8c585b9603ace2fdbc9472587c0c632555cfa12fdde5c874441af4",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s43/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s43/fold2/summary.json",
+      "sha256": "b186231daecae948447cab2a346b403ba8c07366b7984a1c0ff705028775071f",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/fold0/epochs.csv",
+      "sha256": "98556de7d5ef7821b059af655ce8a73112bc21a7ff2a847afdd5bd762fa514f1",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/fold0/summary.json",
+      "sha256": "e5e847e8d541d08e76e6268d6e061907edb6474f0b924c6013b2040eee0ed7fb",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/fold2/epochs.csv",
+      "sha256": "2cfcdc766dd1171a816764b235323b624822fe2d6a9f3a79e23a8e7c9d870825",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr2_s44/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr2_s44/fold2/summary.json",
+      "sha256": "d92d722bd63d8f314259742f024caa26460843ac11effb423305b168c1a7eadd",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/fold0/epochs.csv",
+      "sha256": "c6629f7d926885d5f5310b3fa0bbd0f5362885fbcc18e6ec40a5656da6978e48",
+      "bytes": 567,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/fold0/summary.json",
+      "sha256": "bcdbca5584ab7b9799810564664d7e580f6536dffda6dd32ff3b78a6513094a2",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/fold2/epochs.csv",
+      "sha256": "a35b5aa2fea952f29fe71bb20a665d4642ac185ecee026d3ca71a1b41d9927ea",
+      "bytes": 563,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/lr3_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/lr3_s42/fold2/summary.json",
+      "sha256": "98df49f518cfa1941130835f6c60c10f154ae069da40596c6b57050d662da0f0",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold0/epochs.csv",
+      "sha256": "4e4c6ed42095a591bd54c8e05403a5cc9937360d7eee1f8f590d3362d8742b00",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold0/summary.json",
+      "sha256": "24d4fe9e9832d1bfe758791c66b310e93a37052cdc744d60a3e31d7eb7410533",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold1/epochs.csv",
+      "sha256": "df87a93381c809175fad565e83f04c24166fdcec33a3f4f37ab97e78b6867c83",
+      "bytes": 571,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold1/summary.json",
+      "sha256": "dcc994df20f08f93dcf6192d7db7d878a1e753f1760345bfeb9925655097c511",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold2/epochs.csv",
+      "sha256": "d7480e60e19cffda7c072d725e8d7edcdfb5d701ecb595fe945e98638e36dd9f",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold2/summary.json",
+      "sha256": "f610fc32557d2fbc5afc0f7a3d53049a751f469c5135260a895bfab44ed29ab6",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold3/epochs.csv",
+      "sha256": "5fcc50d6de16d128129fafb5987f7520f9d2b7a09b172ef7e2166aedaafdc2d2",
+      "bytes": 571,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl3t_s44/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl3t_s44/fold3/summary.json",
+      "sha256": "e3c4aa2d99028546d137e553e6731cd3e219d21727cfb46499772061406be6c2",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold0/epochs.csv",
+      "sha256": "e7c6a69aa97129b8063bdaf2572395f1fb302b96b097c2ba9f8a534facc97865",
+      "bytes": 568,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold0/summary.json",
+      "sha256": "6e792430eca05af48c603bd5f160f947b5abef21d27e0fe825270cff56512f68",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold1/epochs.csv",
+      "sha256": "85e12b264296c73d47cbfa0e6449cfad8d3b0c9ea2709a331c5cb371f381002a",
+      "bytes": 568,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold1/summary.json",
+      "sha256": "2522cb85b78041a014f274007bfc92c442104010f90ce48da623be90513c12c5",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold2/epochs.csv",
+      "sha256": "f4273574c7da4e69fa647d83f6e8c6541b16dc1724ac559a5247a9f75028a63f",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold2/summary.json",
+      "sha256": "60b21b28d2c03c42390dbde825998d3014de9f2df7bfd2eb66f4c7ae6fcabd50",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold3/epochs.csv",
+      "sha256": "f2c9c3c30f2193ed40413430afe5cfb7c0b16adfa4a26cf8704948e5bd467c8d",
+      "bytes": 571,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl4t_s45/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl4t_s45/fold3/summary.json",
+      "sha256": "8fd95532e8e4b8f9d7bb9d0a217c410147cb646412707a4ab4194e308196c886",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/fold0/epochs.csv",
+      "sha256": "77ec0ce08e9c04e25c25099ff092cbf591de503e4d668c9e1ff76f3b23c67f28",
+      "bytes": 567,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/fold0/summary.json",
+      "sha256": "7818efaf192109e001de924a1d6bf01dee7f160da2eba5f7084a3c3ff93a0beb",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/fold2/epochs.csv",
+      "sha256": "87eb2f1f962df6a3e25b1ae5e37a596140af56002471a17b556aabb25081467b",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s42/fold2/summary.json",
+      "sha256": "f3ae065990301ef58751610866033459460cdc32061dc251fed7cd3779d03e47",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/fold0/epochs.csv",
+      "sha256": "b1232abe50fc214cdf27de7cc2db4f261141fe7a9d006277394e4ec08e7f416b",
+      "bytes": 567,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/fold0/summary.json",
+      "sha256": "17acb0c86b02fe28a1460db98d8f49efcea33d8a6f74cbae5b195827f6fb5abc",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/fold2/epochs.csv",
+      "sha256": "8a5e5aca7017a0f779bde26387924c5d2473322094cb6923b40fa0c066ac3aee",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl5_s43/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl5_s43/fold2/summary.json",
+      "sha256": "53e963da9676adfc35ef1da84c4e72d5c0a02bfcb629dcc989a580e2e76e28ea",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold0/epochs.csv",
+      "sha256": "884b1a2e71903024448b1980af01e7f00124285f5bc03726a004a3bc65cffbb3",
+      "bytes": 570,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold0/summary.json",
+      "sha256": "85e37fe5a4a38e536ea2798e5709ca3a1e0837e211a82d1fff3db06f1c4a8c78",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold1/epochs.csv",
+      "sha256": "aef20421861ea181f6c6790557c2680e744ff8a47bdd0cd317e6016f4c5cc676",
+      "bytes": 567,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold1/summary.json",
+      "sha256": "46f093a81ebf66809af92d21a6367d2cfa26cd966d7f99c87482abc37b25fdcd",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold2/epochs.csv",
+      "sha256": "9ff1f2756f30aea19ddc67893afddad996d79cd788ab0e2e66a67ad37603fdd9",
+      "bytes": 564,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold2/summary.json",
+      "sha256": "61c56be7755b045aef53260677d59a59c743196beb4063bdec18dad3822827a2",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold3/epochs.csv",
+      "sha256": "d000fb10f91d5e863782c6b4fde2882d9a3a08496c3b02b946f1c8ff5d5cd622",
+      "bytes": 568,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/pl7t_s48/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/pl7t_s48/fold3/summary.json",
+      "sha256": "3afad4173a76c6538cb09c50f2ed2fc2e3de914f393e24cc58386a7104e86676",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/fold0/epochs.csv",
+      "sha256": "02fdcca4402df5aeb6c87a7db31497bfec238c0d4b83e0cdc03be786bcdc14c9",
+      "bytes": 550,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/fold0/summary.json",
+      "sha256": "28977b33cd68babd00699a97ea615946f234df769a97965b14f7700a2c6965bf",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/fold2/epochs.csv",
+      "sha256": "2888f323b8e9374f53f62d5032bd704bde5a56190fca23561a80591ed6004951",
+      "bytes": 560,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r1536_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r1536_s42/fold2/summary.json",
+      "sha256": "634c8f8e06e4ede9612cee99ed232bc73875fb8684ba906ceb00d25f33aa7ef7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold0/epochs.csv",
+      "sha256": "92b55c27fdef2e427ae49392518e47654bd5f74a4e8b4586989b2889c7bb396c",
+      "bytes": 565,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold0/summary.json",
+      "sha256": "1abe38caade3b47e0e1d748d5071ec918752e7d5e4f5ce714082fd01c11f7cf6",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold1/epochs.csv",
+      "sha256": "9a0ed283d925870b839cdadb6681375507e44006cfda7c8d09f8fa47e59843f0",
+      "bytes": 570,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold1/summary.json",
+      "sha256": "69262db27e90be544662d96ff3bca645ac202c4b6365b6b1a32d9342f59c51a2",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold2/epochs.csv",
+      "sha256": "419553ff4b0644c9a646b0e8c3504d0164cd3220ca80379520fd83c03366db38",
+      "bytes": 566,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold2/summary.json",
+      "sha256": "45da95a4f01d51f65c0736bc9c1fc2cb9ae5fdcf6fe541e367edc548824e2925",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold3/epochs.csv",
+      "sha256": "5825336df6f6edeaeeee55d69b0132cb5cf47bf8f14dbdd215d80791f4c9b99d",
+      "bytes": 567,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/r15_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/r15_s42/fold3/summary.json",
+      "sha256": "3e9c4d17f71b1dfd75d2b27923b32af1b14c2affe9c9708c81799bd37f5edb03",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/fold0/epochs.csv",
+      "sha256": "b19f006a1bb58d631bee7ba769f64fdbf955ed8045756f28f0c34ac4ba136535",
+      "bytes": 561,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/fold0/summary.json",
+      "sha256": "0d234b3a127bcd40560a99358d768802f973f3736ba65c056379778aa295f402",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/fold2/epochs.csv",
+      "sha256": "7a5de87321e8692a1836f9cd91adb172be2d2ce6456bef63f4e525a4a8d378c5",
+      "bytes": 562,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/readpool5_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/readpool5_s42/fold2/summary.json",
+      "sha256": "dc839d4d49edb2096f49f438c4ed34a3989df3487d68b121f9d63fed3cb1df3f",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold0/epochs.csv",
+      "sha256": "5ecd02c0131c10865fe7c0f1a7bfc6445aeb51c327592b42794d57489f4cb7fb",
+      "bytes": 1298,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold0/summary.json",
+      "sha256": "13230bbacdb5b71e499b9b82c7c949ee35b1fba1c1fce46fe7022e876fcae5d1",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold1/epochs.csv",
+      "sha256": "95dea4c2d54e894814d816cb61ab9e1d2601f6e0811f35109315d150fb933157",
+      "bytes": 1303,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold1/summary.json",
+      "sha256": "b893fdbf8ef53dca03480ff1faf046c9de0fa59dccae8c122abdbf9a6b4a5f29",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold2/epochs.csv",
+      "sha256": "421dcc267d7e1e07b2c5a9240dfcb3b51413967c8ff0bfe31a5ac70a5f8fef8f",
+      "bytes": 1304,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold2/summary.json",
+      "sha256": "d7b63566a753df04a9d70a0d1dd2d3899fee30cbecaa0d38470fc0b4c3fd8d0a",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold3/epochs.csv",
+      "sha256": "e80e4643598d494168daf02197fba6f4728e2187eb28e38bd83423a1c6a403eb",
+      "bytes": 1303,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12a_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12a_s42/fold3/summary.json",
+      "sha256": "c36260e0b66aa8615cede9260e30ddbaf96cb577e1cc5895c26671c88d2743d2",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold0/epochs.csv",
+      "sha256": "ea05914d513c01b809063630a5779951a2b221dba6bda1bf5d8dd678a45992ea",
+      "bytes": 1301,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold0/summary.json",
+      "sha256": "40939b83c843ca89e95bbf8cc915352d1199f57b1b429ada1ca60de756d3dce7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold1/epochs.csv",
+      "sha256": "633679429860bb77ea58cd4d4eb74deb3fa89c45407c37047ff7392ce9ff1dbb",
+      "bytes": 1305,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold1/summary.json",
+      "sha256": "7d28dfbd4b2ab85a668be58b1c91235217d1f7af9081e1234d29b89f9ccb3363",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold2/epochs.csv",
+      "sha256": "9de13afb52da3857a5560f1d8b366e76082911d5ef085c5b3eceb8c18594c9c2",
+      "bytes": 1307,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold2/summary.json",
+      "sha256": "d314a6560520101d72007503305a9751b44196f7d691e7c90ea76ece227856d8",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold3/epochs.csv",
+      "sha256": "73e62063dcc809c5da5d48537f697f90b92fa477d10d768629c6c1d4958525b3",
+      "bytes": 1297,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12b_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12b_s42/fold3/summary.json",
+      "sha256": "ed4446b51aef4ec0d8135b21429fc76e454f3ca6c660f19ebb679cdcd235866a",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/fold0/summary.json",
+      "sha256": "7334e810a4ff8ba5f950453c1c4271b994619dae2d9ea87883905fe246e162f6",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/fold1/summary.json",
+      "sha256": "47db5dbdbfd59a93cc1eaa109a6e3e5089a3bcdb1bac4708795315a0df9849ff",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/fold2/summary.json",
+      "sha256": "b7e75912f6f2d5cc8d73bccf36287f538a2a2ae8fcf970799f4f72874fe3286d",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/x2h12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/x2h12_s42/fold3/summary.json",
+      "sha256": "8cc84e6cd3f4030e50893bb4492fe017874372afa3ce6eb54c1c9017dfd3d9be",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold0/epochs.csv",
+      "sha256": "3bba3e0732aae7ff0ea2c1ca37da5fb64b0dc91d888eac72410204861686f32a",
+      "bytes": 1288,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold0/summary.json",
+      "sha256": "526ed2ba72f4fdb04f3c152abcf3ce5786dc4340d105733f238f3892a6ed5aa8",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold1/epochs.csv",
+      "sha256": "ef3082dc4576bafb6d0ce88572a2a7802741211376f554ebce543945e790c724",
+      "bytes": 1286,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold1/summary.json",
+      "sha256": "2e61d5c9f3cee74e43a76a6ff01cbb0983dc25ccbad19e43735c3158a350dcf6",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold2/epochs.csv",
+      "sha256": "40bdfcf7cdcb26e7cce5a21d4550038392ab4aaf7f8b4e4a6a1d2d201a4f7be2",
+      "bytes": 1297,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold2/summary.json",
+      "sha256": "7191178fbdbbbe89323ac8276fdd441e9eebb5877691ffced89f52eed9ca5b4a",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold3/epochs.csv",
+      "sha256": "60806a01752f13adf08a34e31bb4aa78e6220e776835f1539e82df82d0b0d923",
+      "bytes": 1293,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12a_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12a_s42/fold3/summary.json",
+      "sha256": "2782e430cfddb2e580be28816c90877115d69d28af0493a2c67e53e33da183f2",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold0/epochs.csv",
+      "sha256": "34f57bd3bbc80259d92fc6f808267291a932d4fd79fd97e125746f7068c59815",
+      "bytes": 1288,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold0/summary.json",
+      "sha256": "cb731723aaebb79cf622f8ff5ab72484c01c5942d1ce9a3f6b9e315799073d0f",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold1/epochs.csv",
+      "sha256": "68b3579819dcf23daae2d6bd4525026e30f412c221e98c7031e3d7837396226e",
+      "bytes": 1288,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold1/summary.json",
+      "sha256": "57da9f8c15b14cdffebf8aa4763052acc021524bfe662567f5f9d05c0e21ef55",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold2/epochs.csv",
+      "sha256": "3568bd4c28e9cd4390e8e1bac0284801a4fda5c71216daff4d5c86b8f7f17866",
+      "bytes": 1299,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold2/summary.json",
+      "sha256": "7260fe024b7d7b289b1abcec9d3664a0167e3f011aa15547652320f8bd49b638",
+      "bytes": 257,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold3/epochs.csv",
+      "sha256": "02974f9b53c620b670e3e4171d05432784b81ce6a628cdc633b4c4e2f762be12",
+      "bytes": 1299,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12b_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12b_s42/fold3/summary.json",
+      "sha256": "a8c13d1c1fcea5bab50df8b23f3c887de2c38ddbaf759adc556f057467f153b7",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/fold0/summary.json",
+      "sha256": "b5385c66244dbb15c48ad95af8cf8e7a6b6b2c87d798062bc57c8098d0ecb69c",
+      "bytes": 98,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/fold1/summary.json",
+      "sha256": "f2dc9511cb9781c3dd0e3e62f43d68a07ec823aa6ce2148a69113689b6a7ddc6",
+      "bytes": 98,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/fold2/summary.json",
+      "sha256": "08a26901cc50f14a1a5414456a2c3e7a4e141fc84dce28d17acfcf434c13b752",
+      "bytes": 98,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xcnxs12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xcnxs12_s42/fold3/summary.json",
+      "sha256": "3f746138f0c65a4a9a702cd28a1212bdf7c9c6b89d597b6bb6c0aeaa628fcf96",
+      "bytes": 98,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold0/epochs.csv",
+      "sha256": "abb3b835b9becd6d620d61d418b0cdf0000ae0e6163d9289b43492ec83ebd5f1",
+      "bytes": 1303,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold0/summary.json",
+      "sha256": "e96fc497a4e91827f7eb6f1424ee1788a6dc42b32a7aaf5c637b0681d1f370af",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold1/epochs.csv",
+      "sha256": "ff470977f35dca8cb13240ae9cc2a99712b27084ca598498c574845b94819c0b",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold1/summary.json",
+      "sha256": "a834b5a24caf1f96a2b28562a5cb459d245e8717b33e3b2baedf386a7bbef38f",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold2/epochs.csv",
+      "sha256": "930f4cc51cdfeac65ee14a7e3e237620308747f03a7a365af0f2a082160085b4",
+      "bytes": 1291,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold2/summary.json",
+      "sha256": "709957f2f7d5b3211f7541093c3c54ddaad181c4b892c8396dce4ac3707b2d64",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold3/epochs.csv",
+      "sha256": "9665276a1e85e6487ecde5e83eb17e020427aa8c3a313f5d8505df32bdff8000",
+      "bytes": 1306,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12a_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12a_s42/fold3/summary.json",
+      "sha256": "cc4edd179f556baf045db954da7a6a721ed96e47ccd0b600b6fc3f48d3cd81a0",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold0/epochs.csv",
+      "sha256": "244317eccffcc453b82cbcabfb9643be9d725afda822e151fbc81999e41b7b0f",
+      "bytes": 1302,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold0/summary.json",
+      "sha256": "4b81abed48cffb4d33a5a62345d0de121bd0d54f84f071053271a1eb1d816a07",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold1/epochs.csv",
+      "sha256": "5e4d9ed7eea4c7463ecc4bcb311e67be799f83938b0fa5e070c165937b482444",
+      "bytes": 1308,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold1/summary.json",
+      "sha256": "43c4696d8377c2483cd35537e54805523b6893b5af7ab04c268961ec0c0cb1a4",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold2/epochs.csv",
+      "sha256": "603b579e7dfb05d4efd46e98d2e64ab09d3467502b517d9302617ffee1a2d0e6",
+      "bytes": 1307,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold2/summary.json",
+      "sha256": "ab154a8fb7568b1a624118844e23b0b644acf6fb1093848ca8f6930134a3477d",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold3/epochs.csv",
+      "sha256": "d6e7fec61af6b530920a0ea92ced5474a5a3f6d81726622900c915e7d1b8c23d",
+      "bytes": 1302,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12b_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12b_s42/fold3/summary.json",
+      "sha256": "c3f162680c63d53b5e4a29fa42ae342770748cd2cd80957e2162dc8a7a643dc4",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/fold0/summary.json",
+      "sha256": "670268a71a22af83378e9e47894a8fd9330ab23059382416dc0d02e775368116",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/fold1/summary.json",
+      "sha256": "434d4674bf8d623f3a69a107ededc8b278e94327fc67bafaa032de251b28840a",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/fold2/summary.json",
+      "sha256": "41cd45f3b4e1de6785d2b984d019c67645d6a955119c1e66ec3f58572d8c6d36",
+      "bytes": 92,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xh12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xh12_s42/fold3/summary.json",
+      "sha256": "19b3170c4cd6a631a0beabf45ae28746fe4d6045b32a0f5259b1c5782b9094aa",
+      "bytes": 92,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold0/epochs.csv",
+      "sha256": "721f2579402f971bf82579bd92b8ca41608cbc7bf7bbbe997cbcb410aefab7e5",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold0/summary.json",
+      "sha256": "551c5d8c168761829d120087a582b05ac96618663639f0889f77eca4ceec6c24",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold1/epochs.csv",
+      "sha256": "0210ec34fbae6c62d9c7bd3721281c11ed623120c330aadc7dd8437ff61c743f",
+      "bytes": 1303,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold1/summary.json",
+      "sha256": "9ac172d1f2257f7f242a48f19f8a9fd73b9f5a734cb017d25fbc955aec72ac60",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold2/epochs.csv",
+      "sha256": "d5918777a7e51815bbb578bf417441b81feb68c05f1aae773cb24fa56e320f15",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold2/summary.json",
+      "sha256": "622c140b5b03903b7dccb2cfceade00eab335a5b5bd5e3377882eaea30ff58a2",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold3/epochs.csv",
+      "sha256": "546b5759400ab23f3cb08b6befc4e1653da64f34d09007c7b700767badaf3e4f",
+      "bytes": 1298,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12a_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12a_s42/fold3/summary.json",
+      "sha256": "d3bfb01aa285472602583ca3f9d36548062ab4f7209d57417dc44e8210cc7a02",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold0/epochs.csv",
+      "sha256": "b6eddcd02f286dc5081db5a56a778d6f4e7f288902214b8632e7de01c34bf40a",
+      "bytes": 1306,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold0/summary.json",
+      "sha256": "3d736b8d8601ee1728620bfc8548a44e9cfed6563ceb1b572ff18ba66dbf3f05",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold1/epochs.csv",
+      "sha256": "a7d4e4bf2ebe5f5e948ae0b8769e7d2adaf9067fe414712d813c99e6806bb5e4",
+      "bytes": 1302,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold1/summary.json",
+      "sha256": "e59630168852c1b19e7a43ab7f570069b5d53f194517debce2337017450c261e",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold2/epochs.csv",
+      "sha256": "254105a9c41f194b8ed1f2ecb48bdddf5f4bf81e4b4a2edfa24366789a0f7e5f",
+      "bytes": 1302,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold2/summary.json",
+      "sha256": "b11b10c67c0291ede4b89120b98ce8655094b07e94fa5fd855e7f1a5c16f3814",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold3/epochs.csv",
+      "sha256": "25ea80d389a771f0ac0ab922bc19c2251671926cc569f5a2d1b582bf917c978d",
+      "bytes": 1295,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12b_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12b_s42/fold3/summary.json",
+      "sha256": "68fb1da98926f29cc4baa467ff49232caed7c894efffde34ca38365258d0027f",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/fold0/summary.json",
+      "sha256": "8a8596f7effb34cd040dfa7e74a14c10bfb626c95693ef39267b8a14e7294f5e",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/fold1/summary.json",
+      "sha256": "5959b7c8d1bc6bed2fb18dba61ec6b8428ce178b52bb14715a8719c4b2c5ac03",
+      "bytes": 92,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/fold2/summary.json",
+      "sha256": "4d4b11814ed70ff6f5ceb0e42db3dc1846ca372d5495cf6849bb2f037c598140",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xk12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xk12_s42/fold3/summary.json",
+      "sha256": "435dab8aae15d0ff6827322c35c83ec9c55259e2464e2086a057e3efe7fdc9b7",
+      "bytes": 92,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold0/epochs.csv",
+      "sha256": "80a29b4501e0bab74c2a6576b8133c4570b5a6cbaa3b1e378780f1d960a65426",
+      "bytes": 1285,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold0/summary.json",
+      "sha256": "e704d58e07fb4d9e84aff11374320322224d29da07072066d318e542a74cd865",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold1/epochs.csv",
+      "sha256": "b5fd89aac3cdae3750fede6e683a70940cbce2d8312f2a91e123aa65fb4c9566",
+      "bytes": 1284,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold1/summary.json",
+      "sha256": "3735dfb3bc8b85f50ec4c0031889f106b996c55d22664f2e07ea15d8e05ee60e",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold2/epochs.csv",
+      "sha256": "ddf42e0ecef29a18d3d6693b9a80792c793cf329df9b88cfd8a55274c19ec493",
+      "bytes": 1295,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold2/summary.json",
+      "sha256": "755ccb79328d0de079b9bfb64e19169242b64881c3b0c2ada233e1409d3721be",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold3/epochs.csv",
+      "sha256": "6167a6f89e8be5f02b57444200bd52408dd8a66f26f9a66b8a4fae850e42a74b",
+      "bytes": 1301,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12a_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12a_s42/fold3/summary.json",
+      "sha256": "3bf15f75c40b7fa9a7c5f5d3d61eddf12395aade7a3d8136f6bcf60c83d02ce1",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold0/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold0/epochs.csv",
+      "sha256": "5cc1e3c0ee04aad644d7fe9883b98c9a0c22ff241f2ad908e2d12470bc41fcfd",
+      "bytes": 1290,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold0/summary.json",
+      "sha256": "c957a67a9ada771fb4b9fd6079016a8da097d725676c309b69d53e6babe2ff0e",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold1/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold1/epochs.csv",
+      "sha256": "f94aaf4cd8f63f70344f3e6ebf776bfab2972c83c6d33ff245455c60c43ab2a2",
+      "bytes": 1287,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold1/summary.json",
+      "sha256": "f0de20de00d6b4f852572e377f0067e24736a8bfd0e29cb46f99c45d14ba9de0",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold2/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold2/epochs.csv",
+      "sha256": "c9793992a0d188dc0fbb197d326cde7f2d1b5fd6ae7848bc20a3b359acd976f2",
+      "bytes": 1300,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold2/summary.json",
+      "sha256": "963abd0eef6974557133dc074b79ffc78fc62154cea099c8e039d3b4f479ab40",
+      "bytes": 259,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold3/epochs.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold3/epochs.csv",
+      "sha256": "83fb4b4f242183066ae90cb58c1951ad3943b707607bd59a3daa80ab600da2a0",
+      "bytes": 1296,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12b_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12b_s42/fold3/summary.json",
+      "sha256": "34662345670e31061531cb0c2900be521d5502915f358dff6570f00d252e2548",
+      "bytes": 258,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/fold0/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/fold0/summary.json",
+      "sha256": "6f0d1c4a5a5f2b7b19343319ec3f60c1843191445024e3b74d86c0002eff82ec",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/fold1/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/fold1/summary.json",
+      "sha256": "a5176ae6a6ad740070ec18557dedf46e11fa369281a365a8edc58fe206282d5e",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/fold2/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/fold2/summary.json",
+      "sha256": "8960df9dfff500ac93bf8e6357abcc3fb16ee8f848ff6d8fae4346e276d48992",
+      "bytes": 93,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/runs/xks12_s42/fold3/summary.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/runs/xks12_s42/fold3/summary.json",
+      "sha256": "7c37f1a325253856d16a05ef6f7406b4b655fe03c8823ffb209bcad82da7b57b",
+      "bytes": 94,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/EXPERIMENT_LOG.md",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/EXPERIMENT_LOG.md",
+      "sha256": "acb685bdb08cfc05fa2c4be6bff51454239ca0a0f577342dbf81d02efc0b586c",
+      "bytes": 33800,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/experiments/fast/results.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/results.csv",
+      "sha256": "bb88fca6ce9f4b61ded30b13a8a9e08b782f1d71b843ccebad2b5bb9dc6e1896",
+      "bytes": 9052,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/ENVIRONMENT.txt",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/ENVIRONMENT.txt",
+      "sha256": "f48b478d325cbb64a4b6299da32e8739e3fac1d4bc2a76ff233135819590a8ad",
+      "bytes": 176,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/pip_freeze_pytorch_env.txt",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/pip_freeze_pytorch_env.txt",
+      "sha256": "fa119a7cde8a54263c4f4fcc97aca38b133efac0ae46a2226a971cf5cf01894d",
+      "bytes": 17748,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/RUN_INDEX.csv",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/RUN_INDEX.csv",
+      "sha256": "8fa1f3ad68be7c02ac8788d33e6cee1cbc2374da0d056d90cb660b2622260d35",
+      "bytes": 6589,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/PRETRAINED_WEIGHTS.sha256",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/PRETRAINED_WEIGHTS.sha256",
+      "sha256": "5eec2eb43dfc96ff4415a878ad8ea2d2417386dd637132f535d1e02e9dddd288",
+      "bytes": 989,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/aggregate_ensembles/final_2x2_tiny_small_pseudo.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/submissions/final_2x2_tiny_small_pseudo.json",
+      "sha256": "e5ae84bf2e2df5f73ecc9248ea4c7033f2798896ede1716a231e4752f50fc2f5",
+      "bytes": 965,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "aws/aggregate_ensembles/interim_xh12_cnxs12.json",
+      "source": "aws_export/snap_or_retake_finished_experiments_20261209_1923/experiments/fast/submissions/interim_xh12_cnxs12.json",
+      "sha256": "bb29b6fed3e6f1bb917fddd31db0f7b11e9d0b282cff36c788b8a7803a425ffa",
+      "bytes": 152,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/environment/Dockerfile.training",
+      "source": "rtx_export/shared/environment/Dockerfile.training",
+      "sha256": "158fb6ddbad533af5b4b8bf8542e6d6ef8552cdb3fb778e786d73bfa4e186e6d",
+      "bytes": 1558,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/environment/installed_packages.txt",
+      "source": "rtx_export/shared/environment/installed_packages.txt",
+      "sha256": "2b6bb8b5db6f2cf0be53f31a29a398650149f67fd64aa80da00565101cd44d62",
+      "bytes": 3962,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/environment/requirements.training.txt",
+      "source": "rtx_export/shared/environment/requirements.training.txt",
+      "sha256": "b9af6cc1c1a77b06e49e81dbe48080f867919686a13b67e17601bfc1b94b8e92",
+      "bytes": 374,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "rtx5000/environment/training_versions.json",
+      "source": "rtx_export/shared/environment/training_versions.json",
+      "sha256": "e56221500f57f79230c4b0eb77040672647499da82a0896411a4fa5b63fa60b3",
+      "bytes": 10268,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "analysis/verify_evidence.py",
+      "source": "verify_evidence.py",
+      "sha256": "85bb4fc5253f8c50524143b52a21a224fcd1b5565aa6a88cc438ec05efef3cf4",
+      "bytes": 12962,
+      "copy": "byte-for-byte"
+    },
+    {
+      "path": "analysis/teacher_imitation_checks.json",
+      "source": "teacher_imitation_checks.json",
+      "sha256": "9ca7da61b9055aa393b0ca89c0f3a873751b3c23ff869b9172c7e56a2640b958",
+      "bytes": 509,
+      "copy": "byte-for-byte"
+    }
+  ]
+}
