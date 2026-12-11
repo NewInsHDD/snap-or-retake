@@ -1,10 +1,10 @@
-﻿# Experiment log
+# Selected experiment history
 
 ## Experimental workflow
 
 The initial experiments were conducted sequentially, with each new configuration building on the results of earlier experiments. As training became more computationally expensive, I parallelized several research directions across my local PC, Kaggle notebooks, AWS and an RTX5000 server. Limited GPU availability, training duration and occasional execution interruptions made a strictly sequential workflow impractical within the project deadline.
 
-The later experiments therefore form several related research branches rather than a single chronological sequence. Each investigation has its own comparison baseline and motivation. The table is organized thematically to make these relationships easier to follow, while retaining dates where available. Several runs were concurrent: table adjacency does not imply checkpoint inheritance or use of the preceding row's results. Original identifiers and execution provenance are preserved in the private evidence inventory.
+The later experiments therefore form several related research branches rather than a single chronological sequence. Each investigation has its own comparison baseline and motivation. The table is organized thematically to make these relationships easier to follow, while retaining dates where available. Several runs were concurrent: table adjacency does not imply checkpoint inheritance or use of the preceding row's results. The table presents selected experiments and related analyses, rather than every attempted run.
 
 The same `group_strict` validation protocol was retained throughout the standard four-fold experiments. Differences in execution environments, numerical precision and training implementations are identified where they limit the interpretation of a comparison.
 
@@ -29,7 +29,7 @@ table, marked "no", and the next step builds on the last one that did.
 
 The instructor-approved grouping of related changes and the qualifying development chain are explained at the end; these clarifications do not replace the requirements above.
 
-Detailed historical commands and configuration/implementation distinctions are in [docs/REPRODUCING.md](docs/REPRODUCING.md). A configuration link can be a historical record rather than a file accepted by the current training runner.
+Supported final-solution commands and historical configuration/implementation distinctions are in [docs/REPRODUCING.md](docs/REPRODUCING.md). A configuration link can be a historical record rather than a file accepted by the current training runner.
 
 | # | change | why I expected it to help | config | fold 0 | fold 1 | fold 2 | fold 3 | out-of-fold | kept? |
 |---|---|---|---|---|---|---|---|---|---|
@@ -116,19 +116,19 @@ The OOF score evaluates held-out fold models, not a separate ensemble score.
 **Step 4 (2026-11-19):** Final-block fine-tuning, ImageNet IMAGENET1K_V1; same gray1024 inputs, normalization and pooling as step3. Earlier blocks and all BatchNorm statistics frozen; final block LR 2e-5, head LR 2e-3, encoder microbatch 2, batch 32, seed 42, 12 epochs, last epoch kept. Fresh ImageNet initialization as in step3, not additional training on step3 checkpoints. OOF 0.145403 versus step3 0.180420; keep. Full outputs: models/resnet18_lastblock1024_20261119.
 
 **Step 4 submission:**
-`submissions/resnet18_lastblock1024_20261119_folds.csv`, the per-image mean of the four final fold models. Submission verification is recorded in the reproduction guide. Public RMSE was **0.16477** on 2026-11-19 after manual upload.
+`submissions/resnet18_lastblock1024_20261119_folds.csv`, the per-image mean of the four final fold models. Public RMSE was **0.16477** on 2026-11-19 after manual upload.
 
 Step 4 lowers pooled RMSE by about 19.4% versus step 3 and improves all four folds. The validated chain is reference -> step 2 -> step 3 -> step 4. Fold 0 shows some late overfitting, but the predetermined last epoch is kept for every fold; no best-epoch selection was used.
 
 **Step 5 (2026-11-20):** Last-two-stage fine-tuning, ImageNet IMAGENET1K_V1; same gray1024 inputs, normalization and pooling as step4. Stem/layer1/layer2 and all BatchNorm statistics frozen; layer3/layer4 LR 2e-5, head LR 2e-3, encoder microbatch 2, batch 32, seed 42, 12 epochs, last epoch kept. Fresh ImageNet initialization as in step4, not additional training on step4 checkpoints. OOF 0.139482 versus step4 0.145403; keep. Full outputs: models/resnet18_lasttwo1024_20261120.
 
-**Step 5 submission:** `submissions/resnet18_lasttwo1024_20261120_folds.csv`, averaging the four final fold models. Submission verification is recorded in the reproduction guide. Public RMSE was **0.15292** on 2026-11-20 after manual upload.
+**Step 5 submission:** `submissions/resnet18_lasttwo1024_20261120_folds.csv`, averaging the four final fold models. Public RMSE was **0.15292** on 2026-11-20 after manual upload.
 
 Step 5 improves all four folds and reduces pooled RMSE by about 4.1% versus step 4. The validated chain is reference -> step 2 -> step 3 -> step 4 -> step 5.
 
 **Step 6 (2026-11-24):** Last-three-stage fine-tuning, ImageNet IMAGENET1K_V1; same gray1024 inputs, normalization and pooling as step5. Stem/layer1 and all BatchNorm statistics frozen; layer2/layer3/layer4 LR 2e-5, head LR 2e-3, encoder microbatch 2, batch 32, seed 42, 12 epochs, last epoch kept. Fresh ImageNet initialization as in step5, not additional training on step5 checkpoints. OOF 0.135669 versus step5 0.139482; keep. Full outputs: models/resnet18_lastthree1024_20261124.
 
-**Step 6 submission:** `submissions/resnet18_lastthree1024_20261124_folds.csv`, averaging the four final fold models. Public RMSE was **0.14586** on 2026-11-24, improving on the previous best of 0.15292. Submission verification is recorded in the reproduction guide.
+**Step 6 submission:** `submissions/resnet18_lastthree1024_20261124_folds.csv`, averaging the four final fold models. Public RMSE was **0.14586** on 2026-11-24, improving on the previous best of 0.15292.
 
 Pooled OOF RMSE improved from 0.139482 to 0.135669, with gains on all four folds. The kept chain is reference -> step 2 -> step 3 -> step 4 -> step 5 -> step 6. The public score is recorded as a separate check; keep decisions use OOF RMSE.
 
@@ -143,7 +143,7 @@ The four-model submission `submissions/resnet18_all1024_fp16_20261126_folds.csv`
 
 **Step 9 result (2026-11-27):** Fixed 50/50 per-image ensemble of step 6 ResNet-18 and step 8 EfficientNet-B0. Averaging the corresponding held-out fold predictions reduced pooled OOF RMSE to **0.126785** on 1,794 scoreable images, improving all four folds versus step 6 (about 6.5% lower overall). Keep this ensemble; step 8 remains rejected as a standalone replacement. No blend-weight search was used. The submission averages the two existing four-fold prediction files, giving equal contributions from eight models; all 1,628 rows passed checks. The OOF score evaluates fold-paired ensembles, not a separate OOF estimate of the eight-model test ensemble. Public RMSE was **0.14064** on 2026-11-27, improving on the previous best of 0.14586. Submission: `submissions/resnet18_efficientnet_b0_50_50_20261127.csv`.
 
-**Step 10 result (2026-11-27):** ImageNet ConvNeXt-Tiny with stem and first stage frozen, remaining stages and pretrained final LayerNorm fine-tuned; mean/max regression pooling and stochastic depth disabled. Same grayscale 1024, strict folds, seed 42, effective batch 32, microbatch 2, head LR 2e-3, encoder LR 2e-5, 12 epochs and last-epoch policy; explicit FP16 with gradient scaling. All four folds completed with zero skipped optimizer updates. Independently verified OOF RMSE was **0.127716**, improving on the best single ResNet model's 0.135669 on folds 1, 2 and 3, but still slightly above the step 9 ensemble's 0.126785. Retain step 9 as the selected ensemble; at that date, ConvNeXt was the best standalone candidate. Submission verification is recorded in the reproduction guide. Public RMSE was **0.15** (rounded), worse than the step 9 ensemble's 0.14064. Full outputs and the source/config records are saved under `models/convnext_tiny_tail1024_fp16_20261127/` and its run notes.
+**Step 10 result (2026-11-27):** ImageNet ConvNeXt-Tiny with stem and first stage frozen, remaining stages and pretrained final LayerNorm fine-tuned; mean/max regression pooling and stochastic depth disabled. Same grayscale 1024, strict folds, seed 42, effective batch 32, microbatch 2, head LR 2e-3, encoder LR 2e-5, 12 epochs and last-epoch policy; explicit FP16 with gradient scaling. All four folds completed with zero skipped optimizer updates. Independently verified OOF RMSE was **0.127716**, improving on the best single ResNet model's 0.135669 on folds 1, 2 and 3, but still slightly above the step 9 ensemble's 0.126785. Retain step 9 as the selected ensemble; at that date, ConvNeXt was the best standalone candidate. Public RMSE was **0.15** (rounded), worse than the step 9 ensemble's 0.14064. Full outputs and the source/config records are saved under `models/convnext_tiny_tail1024_fp16_20261127/` and its run notes.
 
 **Step 11 result (2026-11-27):** Fixed equal-thirds per-image average of
 step 6 ResNet, step 8 EfficientNet and step 10 ConvNeXt. Corresponding
@@ -158,8 +158,7 @@ Independently recomputed OOF RMSE worsened from **0.127716 to 0.132926**, with
 all four folds worse. Replacing only the ConvNeXt component in the unchanged
 equal-thirds ensemble also worsened OOF from **0.121766 to 0.122754**.
 Do not keep this LR change; retain the original ConvNeXt and step 11 ensemble.
-Submission verification is recorded in the reproduction guide; no public
-score is recorded for this candidate.
+No public score is recorded for this candidate.
 
 **Step 13 result (2026-12-01):** Increased only the ConvNeXt input/cache
 resolution from 1024 to 1536, rebuilding the cache from raw images and using
@@ -265,7 +264,7 @@ Original-plus-horizontal-mirror TTA slightly improved the original row 32 standa
 
 ## Semi-supervised learning, generalization and teacher imitation
 
-This research branch investigates why apparently better validation can fail to improve the public score. It is a completed investigation separate from the final deployed rectified-DINO/CNN ensemble model. Pseudo-labeling, generalization and teacher imitation are the proposed defence topic.
+This research branch investigates why apparently better validation can fail to improve the public score. It is a completed investigation separate from the final deployed rectified-DINO/CNN ensemble model. The analysis below examines pseudo-labeling, generalization and teacher imitation.
 
 ### Document diversity and preliminary pseudo-labels
 
@@ -286,7 +285,7 @@ The later matched design used seed 42 throughout and crossed backbone {ConvNeXt-
 - the pseudo-labelled Tiny model (row 43): Tiny with pseudo labels, 0.112753.
 - the pseudo-labelled Small model (row 44): Small with pseudo labels, 0.112301.
 
-The common long recipe used 1024 px, 12 epochs, LR 0.0001, weight decay 0.01, effective batch 32 and the same strict folds. In this AWS runner, labeled and pseudo-labeled examples are concatenated before batching, so the student performs more optimizer updates per epoch than its supervised counterpart. The observed gains cannot be attributed exclusively to pseudo-label supervision. Tiny used physical microbatch 8 and Small 4. Channels-last, GPU-cached pixels/augmentation and compilation were also used. The four cells form a matched comparison; implementation differences limit direct comparison with earlier results. Source hashes were recorded, but not every historical runner revision was preserved, which limits exact retraining.
+The common long recipe used 1024 px, 12 epochs, LR 0.0001, weight decay 0.01, effective batch 32 and the same strict folds. In this cached-input runner, labeled and pseudo-labeled examples are concatenated before batching, so the student performs more optimizer updates per epoch than its supervised counterpart. The observed gains cannot be attributed exclusively to pseudo-label supervision. Tiny used physical microbatch 8 and Small 4. Channels-last, GPU-cached pixels/augmentation and compilation were also used. The four cells form a matched comparison; implementation differences limit direct comparison with earlier results. Source hashes were recorded, but not every historical runner revision was preserved, which limits exact retraining.
 
 The predeclared equal four-member ensemble scored 0.111493 locally. Both its original submission and its checkpoint-replay submission scored 0.12519 publicly, worse than 0.12461 for the preceding CNN blend. OOF improvement therefore did not establish a public gain. This ensemble remains a positive strict-OOF research result, not a retained final submission.
 
@@ -336,9 +335,17 @@ The final blends combine that CNN with the rectified DINOv2 in row 50. The 75/25
 - Row 52: `0.80 * RectifiedDINO + 0.20 * CNN`; OOF 0.097115, public 0.10719.
 - Row 53: `0.90 * RectifiedDINO + 0.10 * CNN`; OOF 0.098188, public 0.10705.
 
-The intended final selections are DINO90/CNN10 and DINO75/CNN25. The lowest-OOF option is not the best-public option; the two candidates retain these complementary selection criteria. Both improve on the rectified DINO standalone, while their relative ranking differs between local OOF and the public leaderboard. Public scores identify submitted predictions and are not substituted for validation scores.
+The selected final submissions are DINO90/CNN10 and DINO75/CNN25. The lowest-OOF option is not the best-public option; the two selected blends reflect these complementary selection criteria. Both improve on the rectified DINO standalone, while their relative ranking differs between local OOF and the public leaderboard. Public scores identify submitted predictions and are not substituted for validation scores.
 
-Both selections use the same 16 final regressor checkpoints: four per model, plus frozen SAM2 preprocessing weights and the exact image-only preprocessing and model construction. Their 1,628-image ordering and ensemble formulas were checked against the recorded prediction files. Complete replay from raw photographs remains part of final integration and verification.
+Both selected submissions use the same 16 final regressor checkpoints: four per model, plus frozen SAM2 preprocessing weights and the exact image-only preprocessing and model construction. Complete raw-image replay and its numerical limits are summarized below; the reproduction guide records the original and replayed CSV hashes.
+
+## Full inference verification
+
+On 2026-12-11, a fresh Git-bundle checkout of commit `08364a37920a3fe70cecd54e219dfcadc5ef4dfe` built both Docker environments, verified all 17 original weight files by SHA-256, and generated both complete 1,628-image submissions offline from raw photographs and fresh caches. Original prediction CSVs were used only afterwards for verification.
+
+DINO75/CNN25 differed on 35 rows: maximum absolute difference 1.1102230246251565e-16 and RMS difference 1.2305464939284878e-17. DINO90/CNN10 differed on 13 rows: the same maximum absolute difference and RMS difference 7.752198751854236e-18. Every differing value was one float64 ULP apart. Strict zero-tolerance comparisons failed and the CSV hashes were not identical; numerical reproduction succeeded to floating-point precision. The precise historical operation responsible for the last-bit differences was not established, and the implementation/checkpoints were not altered to force a match.
+
+This verification reproduced inference from the original checkpoints. Separate training smoke tests preceded it; full training from scratch was not repeated. [The reproduction guide](docs/REPRODUCING.md#full-inference-reproduction) preserves original/replayed hashes and the detailed comparison. Row 53 remains the final table entry, with DINO90/CNN10 OOF RMSE 0.098188.
 
 ## Validated development chain
 
